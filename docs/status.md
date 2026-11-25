@@ -52,8 +52,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
 
 ## Next
 1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
-2. Find the menu/battle text and the source of the choice "行く／行かない" (not in the area scripts, not SJIS in
-   BOOT.BIN: maybe onmem.bin or a graphic).
+2. Extract the text in the area code modules: "行く／行かない" is SJIS in `area_01_dbg.prx` (0x23aa8), next to
+   "宝箱があります。開けますか？" and NPC shouts (0x2157c..). jpscan real-string counts look like a few to a few
+   hundred a module (area_05: shop names, weekday notices). PRX: strings move only within relocs (`relocs.py`).
+   Then menu/battle text: jpscan finds many SJIS runs in onmem.bin, battle.bin, battles.bin, subs.bin, syss.bin
+   (mostly noise; not sorted yet).
 3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 4. System text in BOOT.BIN (~1050 strings), onmem.bin, minigame modules; graphics survey.
 5. Glossary from the script, then translate in batches (only after the width gate).
