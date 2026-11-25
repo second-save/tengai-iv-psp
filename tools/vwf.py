@@ -151,7 +151,9 @@ def width(line, f):
 
 
 def lint(boot):
-    """[(file, id, problem)] for every translated event line too wide or with too many lines."""
+    """[(file, id, problem)] for every translated event or section-0 line too wide or with too many lines.
+    Section 0 (S ids, drawn by 0x49a78: same 352 px clip, checked in-game on S77) pages at each {w}, 3 lines a page;
+    in events {w} is a timing mark, not a page."""
     import glob
     import os
     import script
@@ -159,12 +161,15 @@ def lint(boot):
     out = []
     for p in sorted(glob.glob(os.path.join(script.SCRIPT, '*.csv'))):
         for id_, (_, en) in script.load(os.path.basename(p).replace('.csv', '.bin')).items():
-            if not en or id_[0] != 'E':
+            if not en or id_[0] not in 'ES':
                 continue
-            lines = script.encode(en).rstrip(b'\n\xff').split(b'\n')
-            if len(lines) > LINES:
-                out.append((os.path.basename(p), id_, '%d lines (max %d)' % (len(lines), LINES)))
-            for ln in lines:
+            enc = script.encode(en)
+            pages = enc.split(b'\xff') if id_[0] == 'S' else [enc]
+            for page in pages:
+                lines = page.strip(b'\n\xff').split(b'\n')
+                if len(lines) > LINES:
+                    out.append((os.path.basename(p), id_, '%d lines (max %d)' % (len(lines), LINES)))
+            for ln in enc.replace(b'\xff', b'').split(b'\n'):
                 if width(ln, f) > LINE_PX:
                     out.append((os.path.basename(p), id_, '%d px > %d: %s' % (
                         width(ln, f), LINE_PX, script.decode(ln))))

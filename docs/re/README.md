@@ -63,13 +63,16 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   0x4bed0 exits through a helper (in the blit's spare words) returning the ASCII advance from the width table at
   font+0x700+index; typing loop and 0x49a78 keep x in pixels (kanji +16); the event box clear covers the whole
   line. Verified in-game: ASCII + kanji mixed, 3 lines, JP unchanged. **Width gate: event box line = 352 px**
-  (`work/qa/vwf_en`: about 57 chars of mixed text). 0x49a78's ASCII path is untested (no menu reached yet).
+  (`work/qa/vwf_en`: about 57 chars of mixed text). 0x49a78's ASCII path works (NPC talk, below).
 - **Section 0 path (static, 2026-11-26):** the area loader (0x7f9fc) passes the section-0 pointer (kept at
   0x2092c8, events at 0x2092cc) to 0x90e58, which fills a pointer table at 0x218098 (0x493 slots). Only reader:
   the getter 0x90f64(index). Its 42 callers (0x956d4..0x963a0) follow the pattern
   `if flag(N): 0x19c80(); 0x1a32c(S[idx]); 0x1b134(); 0x19d4c()`. 0x1a32c is a message dispatcher (jump table);
   0x1b134 -> 0x1affc, which calls the string drawer 0x49a78 (0x1b030/0x1b06c/0x1b0a8). So NPC talk probably draws
-  whole pages via 0x49a78 (VWF already patched there), not the typing loop: confirm in-game. In the park scene
+  whole pages via 0x49a78 (VWF already patched there), not the typing loop. **Confirmed in-game (session 4):**
+  store NPC (scene 19, `work/states/talk19.ppst`) -> area-module code calls 0x90f64(0x4d) -> 0x1a32c -> 0x49a78
+  from 0x1a83c; marker `[S77]...` drawn with VWF, clipped at x~428 (starts x 80): same 352 px line. `{w}` = new
+  page, 3 lines a page (`vwf.lint` checks S lines that way). In the park scene
   (hide-and-seek, all 4 kids found) no section-0 string is read: kids use event text. Section 0 = town NPCs, shops.
 - The "行く／行かない" choice (E7.30) shows no marker: it is not in the area scripts nor as SJIS in BOOT.BIN.
 - Relocations: `tools/relocs.py`; `build.patch_code` refuses any patch that changes a relocated word.

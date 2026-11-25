@@ -90,6 +90,19 @@ class Formats(unittest.TestCase):
         boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
         self.assertEqual(build.vwf.lint(boot), [])
 
+    def test_lint_pages(self):
+        """S lines page at {w} (3 lines a page); in E lines {w} is a timing mark."""
+        boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
+        fake = {'S1': ('', 'a\\nb\\nc\\n{w}d\\ne\\nf\\n'), 'S2': ('', 'a\\nb\\nc\\nd\\n'),
+                'E3': ('', 'a\\nb{w}\\nc\\n'), 'E4': ('', 'a\\nb\\nc\\n{w}d\\n'), 'S5': ('', 'W' * 80)}
+        orig = script.load
+        try:
+            script.load = lambda name: fake if name == 'area_01.bin' else {}
+            bad = sorted(i for _, i, _ in build.vwf.lint(boot))
+        finally:
+            script.load = orig
+        self.assertEqual(bad, ['E4', 'S2', 'S5'])
+
     def test_grown_line_moves_sections(self):
         files = build.read_files(ISO, ['BOOT.BIN', 'area_01.bin'])
         rows = dict(script.rows(files['BOOT.BIN'], 'area_01.bin', files['area_01.bin']))

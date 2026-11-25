@@ -46,11 +46,14 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   script [idx] when idx < count, table stride 16); the park leaves 99 = none, so the new map loaded with no player.
   `warp.goto` now writes 0 (`--entry N`, -1 = none). `warp.py SCENE --walk up` adds a control shot: all 29 area_01
   scenes show the player and move (`work/qa/a01w/sheet*.png`). Scene 12 with entry 0 replays the opening card.
+  - Section 0 confirmed in-game: town NPC talk = 0x90f64 -> 0x1a32c -> 0x49a78, VWF works there, same 352 px
+    line, `{w}` pages of 3 lines. `vwf.lint` now checks S lines too (test `test_lint_pages`). Marker build with
+    VWF: `build/markers_vwf.iso` (100-char markers), base state `work/states/park_mkvwf.ppst`.
 
 ## Next
 1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
-2. Then confirm the section-0 renderer in-game (exec watch on 0x90f64 / 0x49a78 while talking to a town NPC) and
-   find the menu/battle text and the source of the choice "行く／行かない".
+2. Find the menu/battle text and the source of the choice "行く／行かない" (not in the area scripts, not SJIS in
+   BOOT.BIN: maybe onmem.bin or a graphic).
 3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 4. System text in BOOT.BIN (~1050 strings), onmem.bin, minigame modules; graphics survey.
 5. Glossary from the script, then translate in batches (only after the width gate).
