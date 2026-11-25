@@ -35,10 +35,23 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     hide-and-seek to the end on the marker build: `work/play/mkf/0082.ppst` = free roam after it (marker ISO).
     Section 0 is the town NPCs and shops, after the mansion trip (E7.30 choice "行く／行かない", unmarked).
 
+  - Debug tool started: `tools/debug/warp.py SCENE` (base state `work/states/park.ppst` from `--make-base`, the
+    park free roam via `tools/routes/field.txt`). It redirects the vblank-wait call (stub 0xff274, found with
+    `tools/stubs.py`) into the game's change-scene function 0x818bc. Scene ids: `tools/debug/scenes.tsv` (713, from
+    the table at code 0x14cf28: area, map section, event section; a few named). All 29 area_01 scenes reached
+    (`work/qa/a01/sheet*.png`). The `*_dbg.prx` files are the live area code modules, no debug menu anywhere
+    (only a `<BATTLE DEBUG WINDOW>` string).
+
+## Open bug
+- **After a warp the player is missing / not controllable** (NPCs walk, input does nothing), with default,
+  entrance 1/2 and explicit x/y spawn. Mirroring the map-exit caller's pre-writes (0x190d4e, 0x190d58, 0x190e38..3a,
+  0x11def8 = 0x2d3) didn't help. Next ideas: compare RAM around 0x1908fc (leader byte, set to -1 by callers and
+  from the scene table after load) and the struct 0x190e90 between a real door transition and a warp; or warp
+  from a state taken in an ordinary map (not the hide-and-seek event scene 12); or find the exit records in the
+  map section (args scene/dir/entrance/x/y as ints) and copy a real door's values.
+
 ## Next
-1. Debug tool (phase 2) first: reaching town NPCs, menus and battles by playing is slow (voice waits, wandering).
-   `area_XX_dbg.prx` and `*_dbg.prx` on the disc may be leftover debug builds: look at them first. Else a warp
-   by flags/area id from RAM (area loader at 0x7f9fc, area index at 0x1890 of the struct from 0x23e68).
+1. Finish the warp (player control, above), then name scenes per area and write the "regen all states" command.
 2. Then confirm the section-0 renderer in-game (exec watch on 0x90f64 / 0x49a78 while talking to a town NPC) and
    find the menu/battle text and the source of the choice "行く／行かない".
 3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").

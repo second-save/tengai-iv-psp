@@ -8,6 +8,8 @@ Skill: translate-retro-game at `~/.claude/skills/translate-retro-game` (`$SKILL`
 - Extract:  `python3 -X utf8 tools/script.py extract` -> `script/area_XX.csv` (keeps existing `en` cells)
 - Check:    `python3 -X utf8 tools/check.py` (rom hash + unittest; pre-commit hook via `git config core.hooksPath tools/hooks`)
 - Smoke:    `python3 -X utf8 $SKILL/scripts/emu.py build/tengai4_en.iso --out work/qa/smoke --route tools/routes/newgame.txt --smoke`
+- Warp:     `python3 -X utf8 tools/debug/warp.py --make-base` once per build, then `tools/debug/warp.py SCENE
+  [--iso ISO --base STATE --state-out F]` (scene ids in `tools/debug/scenes.tsv`; player control: see status)
 - Emulator: `tools/ppsspp-headless/PPSSPPHeadless` (copied from tengai-makyou-collection-psp's build; env
   `PPSSPP_HEADLESS`). Bash calls outside Claude need `PPSSPP_HEADLESS=$PWD/tools/ppsspp-headless/PPSSPPHeadless`.
 
