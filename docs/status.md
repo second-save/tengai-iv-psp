@@ -11,7 +11,7 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     re-pointed, text-window buffer bumps (`BOOT_PATCHES`), plain-ELF EBOOT.BIN, and the BOOT.BIN **file table**
     (LBA, size) re-pointed for files that moved. With nothing translated the ISO is byte-identical (checked by cmp).
   - `tools/script.py extract` -> `script/area_01..14.csv` (id, jp, en; 11,979 lines; `{w}` / `\n` / `{xHH}`),
-    roundtrip and identity tests in `tests/test_formats.py` (6 tests).
+    roundtrip and identity tests in `tests/test_formats.py` (5 tests).
   - `build.py --markers[=N]`: marker build. Short markers and 70-char markers on every line both boot to the first
     dialogue (`work/qa/mk70`). The old "80-char crash" was the file table, not a line limit.
   - Engine spike notes in `docs/re/README.md` §Engine: text reader, typing loop, glyph blit (4bpp, 4 px steps,
