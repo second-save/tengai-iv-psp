@@ -1,6 +1,7 @@
 """Warp to any scene from a base state: the debug tool (phase 2).
 
-    warp.py SCENE [--entrance N] [--iso ISO] [--base STATE] [--frames N] [--press K..] [--out DIR] [--state-out F]
+    warp.py SCENE [--entrance N] [--entry N] [--iso ISO] [--base STATE] [--frames N] [--walk K] [--out DIR]
+                  [--state-out F]
     warp.py --make-base [--iso ISO]           cold boot -> NEW GAME -> park free roam (scene 12): the base state
     (the warp needs free roam: during a dialogue the request is stored but not acted on)
 
@@ -42,16 +43,20 @@ def scene(ws):
     return int.from_bytes(ws.mem(SCENE, 4), 'little', signed=True)
 
 
-def goto(run, scene_id, entrance=0, xy=(-1.0, -1.0)):
-    """Make the game call 0x818bc(scene_id, 0, entrance, x, y) at its next vblank wait (-1, -1: default spot)."""
+def goto(run, scene_id, entrance=0, xy=(-1.0, -1.0), entry=0):
+    """Make the game call 0x818bc(scene_id, 0, entrance, x, y) at its next vblank wait (-1, -1: default spot).
+    entry: scene-entry script index (0 = default, -1 = none: no player)."""
     ws = run.ws
     ws.call('cpu.breakpoint.add', address=LOAD + VBLANK_STUB, enabled=True)
     resume(ws)
     while ws.wait('cpu.stepping') and ws.call('cpu.status')['pc'] != LOAD + VBLANK_STUB:
         resume(ws)
     ws.call('cpu.breakpoint.remove', address=LOAD + VBLANK_STUB)
-    # what the map-exit caller (code 0x187a0) writes before it calls 0x818bc
-    for off, data in ((0x190d4e, b'\0'), (0x190d58, b'\0' * 4), (0x190e38, b'\0\0\0'), (0x11def8, b'\xd3\x02')):
+    # what the map-exit caller (code 0x187a0) writes before it calls 0x818bc, plus the scene-entry script index
+    # 0x1908fc (the event callers set it after 0x818bc; the loader 0x15388 runs entry script [idx] if idx < count).
+    # 0 = the scene's own entry: spawns the player. The park leaves 99 (none), which loads the map without a player.
+    for off, data in ((0x190d4e, b'\0'), (0x190d58, b'\0' * 4), (0x190e38, b'\0\0\0'), (0x11def8, b'\xd3\x02'),
+                      (0x1908fc, bytes([entry & 0xff]))):
         ws.call('memory.write', address=LOAD + off, base64=base64.b64encode(data).decode())
     for reg, val in ((4, scene_id), (5, 0), (6, entrance)):  # a0 a1 a2
         ws.call('cpu.setReg', category=0, register=reg, value=val & 0xffffffff)
@@ -66,6 +71,8 @@ def main():
     ap.add_argument('--entrance', type=int, default=0)
     ap.add_argument('--x', type=float, default=-1.0, help='spawn x (map units); -1 = default')
     ap.add_argument('--y', type=float, default=-1.0)
+    ap.add_argument('--entry', type=int, default=0, help='scene-entry script index (0 = default, -1 = none)')
+    ap.add_argument('--walk', help='after the shot, hold this direction 60 frames and shot again (control check)')
     ap.add_argument('--iso', default=ISO)
     ap.add_argument('--base', default=BASE)
     ap.add_argument('--frames', type=int, default=400, help='frames to run after the warp before the shot')
@@ -82,7 +89,7 @@ def main():
     try:
         run.run_to(2)
         before = scene(run.ws)
-        goto(run, a.scene, a.entrance, (a.x, a.y))
+        goto(run, a.scene, a.entrance, (a.x, a.y), a.entry)
         run.base = run.ws.call('cpu.status')['us']
         run.run_to(a.frames)
         now = scene(run.ws)
@@ -90,6 +97,12 @@ def main():
         print('scene %d -> %d (asked %d)  %s' % (before, now, a.scene, shot))
         if a.state_out and now == a.scene:
             run.save_state(a.state_out)
+        if a.walk:
+            run.press({a.walk})
+            run.run_to(a.frames + 60)
+            run.press(set())
+            run.run_to(a.frames + 90)
+            print('after walk', run.shot('scene_%d_walk.png' % a.scene))
         sys.exit(0 if now == a.scene else 1)
     finally:
         run.close()

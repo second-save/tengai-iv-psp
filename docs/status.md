@@ -42,16 +42,13 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     (`work/qa/a01/sheet*.png`). The `*_dbg.prx` files are the live area code modules, no debug menu anywhere
     (only a `<BATTLE DEBUG WINDOW>` string).
 
-## Open bug
-- **After a warp the player is missing / not controllable** (NPCs walk, input does nothing), with default,
-  entrance 1/2 and explicit x/y spawn. Mirroring the map-exit caller's pre-writes (0x190d4e, 0x190d58, 0x190e38..3a,
-  0x11def8 = 0x2d3) didn't help. Next ideas: compare RAM around 0x1908fc (leader byte, set to -1 by callers and
-  from the scene table after load) and the struct 0x190e90 between a real door transition and a warp; or warp
-  from a state taken in an ordinary map (not the hide-and-seek event scene 12); or find the exit records in the
-  map section (args scene/dir/entrance/x/y as ints) and copy a real door's values.
+- 2026-11-26 (session 4): **warp fixed.** 0x1908fc is the scene-entry script index (loader 0x15388 runs entry
+  script [idx] when idx < count, table stride 16); the park leaves 99 = none, so the new map loaded with no player.
+  `warp.goto` now writes 0 (`--entry N`, -1 = none). `warp.py SCENE --walk up` adds a control shot: all 29 area_01
+  scenes show the player and move (`work/qa/a01w/sheet*.png`). Scene 12 with entry 0 replays the opening card.
 
 ## Next
-1. Finish the warp (player control, above), then name scenes per area and write the "regen all states" command.
+1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
 2. Then confirm the section-0 renderer in-game (exec watch on 0x90f64 / 0x49a78 while talking to a town NPC) and
    find the menu/battle text and the source of the choice "行く／行かない".
 3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
