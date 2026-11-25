@@ -129,6 +129,48 @@ def font(boot):
     return f
 
 
+LINE_PX = 352      # event box line (the 4bpp buffer's width); text past it is clipped
+LINES = 3          # event box lines; no Japanese message has more
+NAME_PX = 64       # shortcut: a {x1B}{xNN} name insert counts as 64 px; measure the real names when they are known
+
+
+def width(line, f):
+    """Pixel width of one encoded line (bytes, no \\n) with font f from font()."""
+    px, i = 0, 0
+    while i < len(line):
+        c = line[i]
+        if c == 0x1b:
+            px, i = px + NAME_PX, i + 2
+        elif c < 0x20 or c == 0xff:
+            i += 1
+        elif 0x80 <= c < 0xa0 or c >= 0xe0:
+            px, i = px + 16, i + 2
+        else:
+            px, i = px + f[WIDTHS + c - 0x20], i + 1
+    return px
+
+
+def lint(boot):
+    """[(file, id, problem)] for every translated event line too wide or with too many lines."""
+    import glob
+    import os
+    import script
+    f = font(bytearray(boot))
+    out = []
+    for p in sorted(glob.glob(os.path.join(script.SCRIPT, '*.csv'))):
+        for id_, (_, en) in script.load(os.path.basename(p).replace('.csv', '.bin')).items():
+            if not en or id_[0] != 'E':
+                continue
+            lines = script.encode(en).rstrip(b'\n\xff').split(b'\n')
+            if len(lines) > LINES:
+                out.append((os.path.basename(p), id_, '%d lines (max %d)' % (len(lines), LINES)))
+            for ln in lines:
+                if width(ln, f) > LINE_PX:
+                    out.append((os.path.basename(p), id_, '%d px > %d: %s' % (
+                        width(ln, f), LINE_PX, script.decode(ln))))
+    return out
+
+
 def ranges():
     """Code ranges [start, end) that apply() may change."""
     return [(0x49700, 0x49848), (FONT, FONT + 0xe00)] + [(o, o + 4) for o in EDITS]
@@ -146,3 +188,12 @@ def apply(boot):
         assert struct.unpack_from('<I', boot, CODE + off)[0] == old, 'code %x: not the original instruction' % off
         boot[CODE + off:CODE + off + 4] = mips.asm(ins, off)
     boot[CODE + FONT:CODE + FONT + 0xe00] = font(boot)
+
+
+if __name__ == '__main__':  # vwf.py: list event lines that don't fit (exit 1 if any)
+    import sys
+    import build
+    bad = lint(build.read_files(build.ISO, ['BOOT.BIN'])['BOOT.BIN'])
+    for row in bad:
+        print('%s %s: %s' % row)
+    sys.exit(1 if bad else 0)

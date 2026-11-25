@@ -26,9 +26,12 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   New tools: `mips.py` (assembler), `relocs.py` (build refuses patches on relocated words), `peek.py` (RAM dump
   from a state), `memwatch.py --exec`. Test `test_vwf_font`.
 
+  - Width lint: `python3 -X utf8 tools/vwf.py` lists translated event lines over 352 px or 3 lines (exit 1);
+    `check.py` runs it as `test_event_lines_fit`. Calibrated on the in-game clip. Name inserts `{x1B}{xNN}` count
+    64 px until the real names are measured. Section 0 lines are not linted (their box is not known yet).
+
 ## Next
-1. Width lint: a `vwf.width()` over the font table for `check.py` (event lines <= 352 px, 3 lines a page). Maybe
-   a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
+1. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 2. Find which renderer shows section 0 strings (field/NPC talk?) and the menu/battle text, and whether they share
    0x49700 / 0x4bed0. In the park scene no `[S..]` marker showed yet; talk to an NPC in New Orleans.
 3. Debug tool (phase 2): warp to scenes. `area_XX_dbg.prx` and `*_dbg.prx` modules on the disc may be leftover debug

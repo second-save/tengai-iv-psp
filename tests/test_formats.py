@@ -82,6 +82,13 @@ class Formats(unittest.TestCase):
         w = {c: f[build.vwf.WIDTHS + ord(c) - 0x20] for c in ' ilmMW.A'}
         self.assertEqual(w[' '], build.vwf.SPACE)
         self.assertTrue(w['i'] < w['A'] <= w['m'] and w['l'] <= 3 and w['.'] <= 4, w)
+        self.assertEqual(build.vwf.width(b'ii\x81\x40', f), 2 * w['i'] + 16)   # + a full-width space
+        self.assertEqual(build.vwf.width(b'i\x1b\x0fi\xff', f), 2 * w['i'] + build.vwf.NAME_PX)
+
+    def test_event_lines_fit(self):
+        """Every translated event line fits the box: <= 352 px, <= 3 lines (vwf.py lists them)."""
+        boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
+        self.assertEqual(build.vwf.lint(boot), [])
 
     def test_grown_line_moves_sections(self):
         files = build.read_files(ISO, ['BOOT.BIN', 'area_01.bin'])
