@@ -20,10 +20,15 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     (separate marker widths for S and E lines), `.venv` with capstone for `disasm.py`, `tools/iso9660.py` copied,
     `tools/build_sign_np.sh` copied from the collection repo (not run yet).
 
+- 2026-11-26 (session 3): **VWF done** for event text and the string drawer (`tools/vwf.py`, design in
+  `docs/re/README.md` §Engine): pixel-x transparent blit, widths from the game's own ASCII font re-spaced, mixed
+  ASCII/kanji checked in-game (`work/qa/vwf_en`, `vwf_en2`), JP unchanged. Event line = 352 px (~57 chars).
+  New tools: `mips.py` (assembler), `relocs.py` (build refuses patches on relocated words), `peek.py` (RAM dump
+  from a state), `memwatch.py --exec`. Test `test_vwf_font`.
+
 ## Next
-1. VWF (D5), event text: rewrite the blit at code 0x49700 as a pixel-x OR blitter; ASCII advance from a width table
-   in the typing loop (0x4ba18) and the measure function (0x49ec0); get the ASCII glyph format from 0x4bed0 and draw
-   or measure widths for the table (record the font in `docs/fonts.md`). PRX: no new `jal`/`lui` without reloc slots.
+1. Width lint: a `vwf.width()` over the font table for `check.py` (event lines <= 352 px, 3 lines a page). Maybe
+   a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 2. Find which renderer shows section 0 strings (field/NPC talk?) and the menu/battle text, and whether they share
    0x49700 / 0x4bed0. In the park scene no `[S..]` marker showed yet; talk to an NPC in New Orleans.
 3. Debug tool (phase 2): warp to scenes. `area_XX_dbg.prx` and `*_dbg.prx` modules on the disc may be leftover debug

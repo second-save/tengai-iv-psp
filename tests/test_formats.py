@@ -72,7 +72,16 @@ class Formats(unittest.TestCase):
             script.load = orig
         self.assertEqual(set(repl), {build.SYSDIR + 'BOOT.BIN', build.SYSDIR + 'EBOOT.BIN'})
         diff = [i for i, (a, b) in enumerate(zip(files['BOOT.BIN'], repl[build.SYSDIR + 'BOOT.BIN'])) if a != b]
-        self.assertTrue(all((i - build.CODE) // 4 * 4 in build.BOOT_PATCHES for i in diff))
+        vwf_ranges = build.vwf.ranges()
+        self.assertTrue(all((i - build.CODE) // 4 * 4 in build.BOOT_PATCHES
+                            or any(a <= i - build.CODE < b for a, b in vwf_ranges) for i in diff))
+
+    def test_vwf_font(self):
+        boot = bytearray(build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN'])
+        f = build.vwf.font(boot)
+        w = {c: f[build.vwf.WIDTHS + ord(c) - 0x20] for c in ' ilmMW.A'}
+        self.assertEqual(w[' '], build.vwf.SPACE)
+        self.assertTrue(w['i'] < w['A'] <= w['m'] and w['l'] <= 3 and w['.'] <= 4, w)
 
     def test_grown_line_moves_sections(self):
         files = build.read_files(ISO, ['BOOT.BIN', 'area_01.bin'])

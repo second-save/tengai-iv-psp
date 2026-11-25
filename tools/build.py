@@ -12,7 +12,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arc  # noqa: E402
 import check_rom  # noqa: E402
 import iso9660  # noqa: E402
+import relocs  # noqa: E402
 import script  # noqa: E402
+import vwf  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ISO = os.path.join(ROOT, 'rom', 'tengai4_jp.iso')
@@ -33,9 +35,14 @@ CODE = 0x54  # BOOT.BIN file offset of code offset 0
 
 
 def patch_code(boot):
+    orig = bytes(boot)
     for off, (old, new) in BOOT_PATCHES.items():
         assert struct.unpack_from('<I', boot, CODE + off)[0] == old, 'code %x: not the original instruction' % off
         struct.pack_into('<I', boot, CODE + off, new)
+    vwf.apply(boot)
+    # the PRX loader rewrites relocated words at load time: a patch must leave every one of them as it was
+    hit = [o for o in relocs.relocs(orig) if boot[CODE + o:CODE + o + 4] != orig[CODE + o:CODE + o + 4]]
+    assert not hit, 'code patch overwrites relocated words at %s' % ', '.join(hex(o) for o in hit[:8])
 
 
 def read_files(iso, names):

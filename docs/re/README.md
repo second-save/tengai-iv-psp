@@ -53,9 +53,20 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
 - 0x49700 (0x148 bytes, -O0 code): glyph blit. Copies rect.w u16 per row from the glyph buffer to
   `dest + 2*(y*stride + x)` (stride = win[4]), clipping x < stride. **Overwrites** (lhu/sh), no OR. One u16 = 4
   pixels (4bpp), so x has 4-pixel steps: ASCII cell 8 px, kanji 16 px (shots agree: "[E7.6]" ≈ 8.3 px/char).
-- VWF plan: rewrite 0x49700 in place as a pixel-x OR blitter (x in pixels, shift 4 bits per pixel across 3 u16),
-  make the typing loop and the measure in 0x49ec0 advance by a per-character width table (ASCII path), and give the
-  pixel x to the blitter. Field/NPC text and menus may use other renderers: check each before translation.
+- 0x4bed0(code, buf, type): glyph fetch. Type 0 = kanji (table 0x149080[0], 32 B a glyph), 1 = ASCII
+  ([1], font at code 0x1271f8, 16 B a glyph, index = byte - 0x20 via 0x4bd70, missing -> 0xbf/0xdf). Expands 1bpp
+  to 4bpp with fg 0x1932c8 (6 in dialogue) and bg 0x1932c4 (0). Its 4 callers ignored the return value.
+- 0x49a78(str, dest, x_px, y, stride_px, rows): draws a whole string at once (fill 0x4990c first). 134 callers:
+  menus/labels; in dialogue it draws the ☆ prompt.
+- 0x49eac: event window setup; measures lines (u16 units) only for the box clear rect at 0x4a6a4.
+- **VWF (done 2026-11-26, `tools/vwf.py`):** 0x49700 rewritten as a pixel-x blit that skips colour-0 pixels;
+  0x4bed0 exits through a helper (in the blit's spare words) returning the ASCII advance from the width table at
+  font+0x700+index; typing loop and 0x49a78 keep x in pixels (kanji +16); the event box clear covers the whole
+  line. Verified in-game: ASCII + kanji mixed, 3 lines, JP unchanged. **Width gate: event box line = 352 px**
+  (`work/qa/vwf_en`: about 57 chars of mixed text). 0x49a78's ASCII path is untested (no menu reached yet).
+- Relocations: `tools/relocs.py`; `build.patch_code` refuses any patch that changes a relocated word.
+  Assembler: `tools/mips.py` (subset, checked against capstone by disassembly).
+- `tools/memwatch.py ... ADDR --exec` breaks when code runs (ADDR a code offset); `tools/peek.py` dumps RAM.
 - **Line/buffer limits** (applied by `build.BOOT_PATCHES`; not what the crash was): a text-window config at 0x19808..0x19880
   sets {+0x14 = 0x200, +0x16 = 0x40, +0x18 = 0x160} and allocates 0x2520 bytes (0x197b8); same constants recur at
   0x1a880, 0x1a96c, 0x1a9dc, 0x1b074/0x1b0b0/0x1b0ec, 0x1b3f0, 0x1b450, 0x1b544, 0x1b64c. The machine patch raised

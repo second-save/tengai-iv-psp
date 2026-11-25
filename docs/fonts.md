@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| BOOT.BIN ASCII font (code 0x1271f8, 0xe0 glyphs 8x16 1bpp) | the game's own | game data (patched in place, not shipped as a file) | yes, as a patch | event dialogue and string-drawer ASCII (VWF, `tools/vwf.py`) | glyphs shifted to column 0; width table (ink + 1 px, space 4) written into blank slots 0x70..0x7d |

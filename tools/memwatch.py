@@ -1,6 +1,6 @@
 """Who reads (or writes) a RAM range: break on each access from a PPSSPP state, log the PC and caller, resume.
 
-    memwatch.py ISO STATE ADDR [SIZE] [--write] [--press circle] [--hits 40] [--find TEXT]
+    memwatch.py ISO STATE ADDR [SIZE] [--write | --exec] [--press circle] [--hits 40] [--find TEXT]
 --find TEXT prints where TEXT sits in user RAM first (ADDR may then be given as find+N, e.g. find+3).
 Code offsets: BOOT.BIN loads at 0x08804000, so code offset = PC - 0x08804000 (file offset = that + 0x54).
 """
@@ -35,6 +35,7 @@ def main():
     ap.add_argument('addr')
     ap.add_argument('size', nargs='?', type=lambda s: int(s, 0), default=1)
     ap.add_argument('--write', action='store_true')
+    ap.add_argument('--exec', action='store_true', help='break when code at ADDR runs (ADDR >= 0x08000000 or code offset)')
     ap.add_argument('--press', default='')
     ap.add_argument('--hits', type=int, default=40)
     ap.add_argument('--find')
@@ -54,7 +55,12 @@ def main():
             print('found at', ' '.join(hex(h) for h in hits))
             base = hits[0] if hits else 0
         addr = base + int(a.addr.split('+')[1], 0) if a.addr.startswith('find') else int(a.addr, 0)
-        ws.call('memory.breakpoint.add', address=addr, size=a.size, read=not a.write, write=a.write, enabled=True)
+        if addr < 0x08000000:
+            addr += LOAD
+        if a.exec:
+            ws.call('cpu.breakpoint.add', address=addr, enabled=True)
+        else:
+            ws.call('memory.breakpoint.add', address=addr, size=a.size, read=not a.write, write=a.write, enabled=True)
         if a.press:
             r.press(set(a.press.split('+')))
         seen = {}
