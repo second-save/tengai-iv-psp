@@ -4,7 +4,8 @@ Skill: translate-retro-game at `~/.claude/skills/translate-retro-game` (`$SKILL`
 `PPSSPP_HEADLESS` set in the untracked `.claude/settings.local.json`). Read its SKILL.md before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    not written yet (phase 3/4: `tools/build.py` -> `build/tengai4_en.iso`, checks `rom.sha1` first)
+- Build:    `python3 -X utf8 tools/build.py [--markers[=N]]` -> `build/tengai4_en.iso` (checks `rom.sha1` first)
+- Extract:  `python3 -X utf8 tools/script.py extract` -> `script/area_XX.csv` (keeps existing `en` cells)
 - Check:    `python3 -X utf8 tools/check.py` (rom hash + unittest; pre-commit hook via `git config core.hooksPath tools/hooks`)
 - Smoke:    `python3 -X utf8 $SKILL/scripts/emu.py build/tengai4_en.iso --out work/qa/smoke --route tools/routes/newgame.txt --smoke`
 - Emulator: `tools/ppsspp-headless/PPSSPPHeadless` (copied from tengai-makyou-collection-psp's build; env
@@ -15,7 +16,8 @@ Skill: translate-retro-game at `~/.claude/skills/translate-retro-game` (`$SKILL`
   Translate ISO, reference only, never a base). Extracted files: `work/jp/`, `work/en/` (gitignored).
 - Format notes: `docs/re/README.md`. Rulings: `docs/decisions.md`. Glossary: `glossary.md`. State: `docs/status.md`.
 - Tools: `tools/arc.py` (archives + BOOT.BIN TOCs), `tools/evsec.py` (event dialogue sections),
-  `tools/textsec.py` (section 0 string tables), `tools/toc_scan.py` (finds TOCs).
+  `tools/textsec.py` (section 0 string tables), `tools/toc_scan.py` (finds TOCs), `tools/memwatch.py` (who reads a
+  RAM byte, from a PPSSPP state), `tools/marker_exp.py`. MIPS: `.venv/bin/python` has capstone (docs/re §Engine).
 
 ## Rulings
 - Edit source files only with the file-edit tool (the guard hook blocks sed -i and heredoc writes).

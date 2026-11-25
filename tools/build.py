@@ -1,9 +1,11 @@
 """Build the English ISO: script/*.csv into the area archives, TOCs re-pointed in BOOT.BIN, the patched BOOT.BIN
 written as a plain-ELF EBOOT.BIN (PPSSPP only; release signs it), all swapped into a copy of the Japanese ISO.
 
-  build.py [OUT]      -> build/tengai4_en.iso
+  build.py [--markers[=N]] [OUT]  -> build/tengai4_en.iso   (--markers: every line shows its script id, dot-padded
+                                                             to N chars to test line widths)
 """
 import os
+import struct
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +20,24 @@ DATA = '/PSP_GAME/USRDIR/data/'
 SYSDIR = '/PSP_GAME/SYSDIR/'
 
 
+# Text-window buffer sizes (docs/re/README.md "Line/buffer limits"), the bumps the machine patch made: chars per line
+# 0x40 -> 0x6c, message bytes 0x160 -> 0x200, 0x150 -> 0x1c0, window buffer 0x2520 -> 0xa200. Code offset: (old, new).
+# 0x1a998 is where the machine patch meant to write (it hit 0x1a988, the andi before it, by mistake).
+_LEN = (0x24080160, 0x34080200)
+_TRIO = {0: (0x24060150, 0x340601c0), 8: _LEN}
+BOOT_PATCHES = {0x197b8: (0x24052520, 0x3405a200), 0x19864: (0x24030040, 0x3403006c),
+                0x19874: (0x24030160, 0x34030200), 0x19c24: (0x24062520, 0x3406a200),
+                0x1a82c: _LEN, 0x1a918: _LEN, 0x1a998: _LEN, 0x1b39c: _LEN, 0x1b3fc: _LEN, 0x1b4f0: _LEN, 0x1b5f8: _LEN,
+                **{base + k: v for base in (0x1b020, 0x1b05c, 0x1b098) for k, v in _TRIO.items()}}
+CODE = 0x54  # BOOT.BIN file offset of code offset 0
+
+
+def patch_code(boot):
+    for off, (old, new) in BOOT_PATCHES.items():
+        assert struct.unpack_from('<I', boot, CODE + off)[0] == old, 'code %x: not the original instruction' % off
+        struct.pack_into('<I', boot, CODE + off, new)
+
+
 def read_files(iso, names):
     with open(iso, 'rb') as f:
         ent = {os.path.basename(p): (lba, ln) for p, lba, ln, _ in iso9660.listing(f)}
@@ -29,8 +49,9 @@ def read_files(iso, names):
 
 
 def replacements(files):
-    """{iso path: new bytes} for every file the script changes; {} when nothing is translated."""
+    """{iso path: new bytes} for every file the script changes, plus BOOT.BIN/EBOOT.BIN with the code patches."""
     boot = bytearray(files['BOOT.BIN'])
+    patch_code(boot)
     repl = {}
     for name in (n for n in script.AREAS if n in files):
         data, ents = arc.build(script.apply(files['BOOT.BIN'], name, files[name]))
@@ -43,12 +64,36 @@ def replacements(files):
 
 
 def main():
-    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'build', 'tengai4_en.iso')
+    args = sys.argv[1:]
+    for a in args:
+        if a.startswith('--markers'):
+            script.MARKERS = int(a.partition('=')[2] or 1)
+    args = [a for a in args if not a.startswith('--markers')]
+    out = args[0] if args else os.path.join(ROOT, 'build', 'tengai4_en.iso')
     check_rom.check()
     repl = replacements(read_files(ISO, ['BOOT.BIN'] + script.AREAS))
-    os.makedirs(os.path.dirname(out), exist_ok=True)
-    iso9660.patch(ISO, out, repl)
+    write_iso(repl, out)
     print('%s: %d files replaced' % (out, len(repl)))
+
+
+def write_iso(repl, out):
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+    iso9660.patch(ISO, out, repl)
+    if repl:
+        # the game opens data files by (LBA, size) from a table in BOOT.BIN (~0x115600, 16-byte entries with name
+        # pointers), not by the ISO directory: point every replaced file's entry at where the ISO now has it
+        with open(ISO, 'rb') as f:
+            old = {p: (lba, ln) for p, lba, ln, _ in iso9660.listing(f)}
+        with open(out, 'rb') as f:
+            new = {p: (lba, ln) for p, lba, ln, _ in iso9660.listing(f)}
+        boot = bytearray(repl[SYSDIR + 'BOOT.BIN'])
+        for p in repl:
+            if p.startswith(DATA):
+                key = struct.pack('<2I', *old[p])
+                at = boot.find(key)
+                assert at > 0 and boot.find(key, at + 1) < 0, p + ': file table entry not found once'
+                boot[at:at + 8] = struct.pack('<2I', *new[p])
+        iso9660.patch(out, out, {SYSDIR + 'BOOT.BIN': bytes(boot), SYSDIR + 'EBOOT.BIN': bytes(boot)})
 
 
 if __name__ == '__main__':

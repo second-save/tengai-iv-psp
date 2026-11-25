@@ -20,6 +20,7 @@ import textsec  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT = os.path.join(ROOT, 'script')
 AREAS = ['area_%02d.bin' % i for i in range(1, 15)]
+MARKERS = 0  # build.py --markers[=N]: every line becomes "[id]" padded with dots to N chars, plus its {w} marks
 
 
 def _lead(c):
@@ -93,6 +94,8 @@ def apply(boot, name, data):
 
     def put(id_, orig):
         jp, en = tr.get(id_, ('', ''))
+        if MARKERS:
+            jp, en = decode(orig), ('[%s]' % id_).ljust(MARKERS, '.') + '{w}' * orig.count(b'\xff')
         if not en:
             return orig
         assert encode(jp) == orig, '%s %s: jp column differs from the ISO' % (name, id_)

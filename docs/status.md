@@ -1,30 +1,36 @@
 # Status
 
 ## Current phase
-Phase 1 (recon) done for story text; next is phase 2/3/4 (debug tool, identity build, extraction) and the
-engine spike (VWF, line-length limit).
+Phases 3 (identity build) and 4 (extract) done. Phase 5 engine spike under way: the event-text renderer is mapped,
+the VWF is designed but not written. Phase 2 (debug tool) not started.
 
-## Done (2026-11-25)
-- Repo set up from the fan-translation template: guard hook proven, pre-commit hook path, rom.sha1, headless
-  PPSSPP copy in `tools/ppsspp-headless/`, NEW GAME route `tools/routes/newgame.txt`.
-- Checked for existing English patches: only machine translations exist (the "Engrish Gugule" ISO here).
-- Archive format + BOOT.BIN TOCs cracked; identity rebuild of all 16 archives passes.
-- Event dialogue (`tools/evsec.py`) and section-0 tables (`tools/textsec.py`) parse and repack byte-exact.
-- Marker build (area_01 only, scratch script): event markers show on screen; the JP engine draws ASCII itself.
-- Rulings D1-D6 recorded in `docs/decisions.md`.
+## Done
+- 2026-11-25 (session 1): repo setup, recon, archive/TOC and text formats, rulings D1-D6.
+- 2026-11-25 (session 2):
+  - `tools/build.py` -> `build/tengai4_en.iso`: rom check, `script/*.csv` into the 14 area archives, TOCs
+    re-pointed, text-window buffer bumps (`BOOT_PATCHES`), plain-ELF EBOOT.BIN, and the BOOT.BIN **file table**
+    (LBA, size) re-pointed for files that moved. With nothing translated the ISO is byte-identical (checked by cmp).
+  - `tools/script.py extract` -> `script/area_01..14.csv` (id, jp, en; 11,979 lines; `{w}` / `\n` / `{xHH}`),
+    roundtrip and identity tests in `tests/test_formats.py` (6 tests).
+  - `build.py --markers[=N]`: marker build. Short markers and 70-char markers on every line both boot to the first
+    dialogue (`work/qa/mk70`). The old "80-char crash" was the file table, not a line limit.
+  - Engine spike notes in `docs/re/README.md` §Engine: text reader, typing loop, glyph blit (4bpp, 4 px steps,
+    overwrite), measure function, buffer-size constants, event box clip at 352 px.
+  - Tools: `tools/memwatch.py` (break on RAM reads/writes from a PPSSPP state, log PCs), `tools/marker_exp.py`
+    (separate marker widths for S and E lines), `.venv` with capstone for `disasm.py`, `tools/iso9660.py` copied,
+    `tools/build_sign_np.sh` copied from the collection repo (not run yet).
 
 ## Next
-1. `tools/build.py`: rom check, extract archives from the ISO, rebuild, re-point TOCs, write a plain-ELF EBOOT,
-   patch the ISO; identity test (no edits -> same files) as a pytest.
-2. `tools/extract.py` -> `script/` (one file per area: event messages + section 0 strings, with ids, FF marks
-   shown as a code, e.g. `{w}`), roundtrip test.
-3. Find what section 0 is used for (talk to an NPC in New Orleans with markers on both tables).
-4. Engine spike: find the glyph draw / advance in BOOT.BIN (MIPS) for the VWF; find the line/buffer limit that
-   crashed the 80-char section-0 marker build.
-5. System text in BOOT.BIN (~1050 strings) + onmem.bin + minigame modules; graphics survey (location cards
-   have a Japanese subtitle under the English place name; title logo; opening movie subtitles?).
-6. Debug tool (warp to scenes) before translation QA.
-7. Glossary from the script (characters, places, items), then translate in batches.
+1. VWF (D5), event text: rewrite the blit at code 0x49700 as a pixel-x OR blitter; ASCII advance from a width table
+   in the typing loop (0x4ba18) and the measure function (0x49ec0); get the ASCII glyph format from 0x4bed0 and draw
+   or measure widths for the table (record the font in `docs/fonts.md`). PRX: no new `jal`/`lui` without reloc slots.
+2. Find which renderer shows section 0 strings (field/NPC talk?) and the menu/battle text, and whether they share
+   0x49700 / 0x4bed0. In the park scene no `[S..]` marker showed yet; talk to an NPC in New Orleans.
+3. Debug tool (phase 2): warp to scenes. `area_XX_dbg.prx` and `*_dbg.prx` modules on the disc may be leftover debug
+   builds: look at them first.
+4. System text in BOOT.BIN (~1050 strings), onmem.bin, minigame modules; graphics survey.
+5. Glossary from the script, then translate in batches (only after the width gate).
+6. Release needs a signed EBOOT: run `tools/build_sign_np.sh`, add signing to build.py.
 
 ## Open questions for the user
 - Credits (staff roll in BOOT.BIN): keep Japanese or translate? (default: leave)

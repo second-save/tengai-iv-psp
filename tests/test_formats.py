@@ -62,14 +62,17 @@ class Formats(unittest.TestCase):
                 self.assertEqual(script.encode(script.decode(b)), b, name)
 
     def test_identity_build(self):
-        """Every line 'translated' to its own Japanese: no file changes, so the ISO stays the original."""
+        """Every line 'translated' to its own Japanese: no archive changes, BOOT.BIN only by the code patches."""
         files = build.read_files(ISO, ['BOOT.BIN'] + script.AREAS)
         orig = script.load
         try:
             script.load = lambda name: {i: (jp, jp) for i, jp in script.rows(files['BOOT.BIN'], name, files[name])}
-            self.assertEqual(build.replacements(files), {})
+            repl = build.replacements(files)
         finally:
             script.load = orig
+        self.assertEqual(set(repl), {build.SYSDIR + 'BOOT.BIN', build.SYSDIR + 'EBOOT.BIN'})
+        diff = [i for i, (a, b) in enumerate(zip(files['BOOT.BIN'], repl[build.SYSDIR + 'BOOT.BIN'])) if a != b]
+        self.assertTrue(all((i - build.CODE) // 4 * 4 in build.BOOT_PATCHES for i in diff))
 
     def test_grown_line_moves_sections(self):
         files = build.read_files(ISO, ['BOOT.BIN', 'area_01.bin'])
