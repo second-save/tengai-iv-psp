@@ -5,12 +5,11 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-from skill import SCRIPTS  # noqa: E402
-
-sys.path.insert(0, SCRIPTS)
 import arc  # noqa: E402
+import build  # noqa: E402
 import evsec  # noqa: E402
 import iso9660  # noqa: E402
+import script  # noqa: E402
 import textsec  # noqa: E402
 
 ISO = os.path.join(ROOT, 'rom', 'tengai4_jp.iso')
@@ -53,6 +52,39 @@ class Formats(unittest.TestCase):
                     self.assertEqual(evsec.pack(r), s, name)
                     msgs += len(r)
         self.assertEqual(msgs, 5033)
+
+    def test_script_codec_roundtrip(self):
+        boot = self.read('BOOT.BIN')
+        for name in script.AREAS:
+            secs = arc.sections(boot, name, self.read(name))
+            raw = textsec.parse(secs[0]) + [r[0] for s in secs for r in (evsec.parse(s) or [])]
+            for b in raw:
+                self.assertEqual(script.encode(script.decode(b)), b, name)
+
+    def test_identity_build(self):
+        """Every line 'translated' to its own Japanese: no file changes, so the ISO stays the original."""
+        files = build.read_files(ISO, ['BOOT.BIN'] + script.AREAS)
+        orig = script.load
+        try:
+            script.load = lambda name: {i: (jp, jp) for i, jp in script.rows(files['BOOT.BIN'], name, files[name])}
+            self.assertEqual(build.replacements(files), {})
+        finally:
+            script.load = orig
+
+    def test_grown_line_moves_sections(self):
+        files = build.read_files(ISO, ['BOOT.BIN', 'area_01.bin'])
+        rows = dict(script.rows(files['BOOT.BIN'], 'area_01.bin', files['area_01.bin']))
+        orig = script.load
+        try:
+            script.load = lambda name: {'S1': (rows['S1'], 'x' * 3000 + '\\n')}
+            repl = build.replacements(files)
+        finally:
+            script.load = orig
+        boot = repl[build.SYSDIR + 'EBOOT.BIN']
+        data = repl[build.DATA + 'area_01.bin']
+        secs = arc.sections(boot, 'area_01.bin', data)
+        self.assertEqual(textsec.parse(secs[0])[1], b'x' * 3000 + b'\n')
+        self.assertEqual(secs[1:], arc.sections(files['BOOT.BIN'], 'area_01.bin', files['area_01.bin'])[1:])
 
 
 if __name__ == '__main__':
