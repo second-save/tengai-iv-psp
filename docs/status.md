@@ -30,12 +30,18 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     `check.py` runs it as `test_event_lines_fit`. Calibrated on the in-game clip. Name inserts `{x1B}{xNN}` count
     64 px until the real names are measured. Section 0 lines are not linted (their box is not known yet).
 
+  - Section 0 traced statically to getter 0x90f64 -> dispatcher 0x1a32c -> 0x1affc -> string drawer 0x49a78
+    (`docs/re/README.md` §Engine). Not yet seen in-game: the park scene uses event text only. Played the
+    hide-and-seek to the end on the marker build: `work/play/mkf/0082.ppst` = free roam after it (marker ISO).
+    Section 0 is the town NPCs and shops, after the mansion trip (E7.30 choice "行く／行かない", unmarked).
+
 ## Next
-1. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
-2. Find which renderer shows section 0 strings (field/NPC talk?) and the menu/battle text, and whether they share
-   0x49700 / 0x4bed0. In the park scene no `[S..]` marker showed yet; talk to an NPC in New Orleans.
-3. Debug tool (phase 2): warp to scenes. `area_XX_dbg.prx` and `*_dbg.prx` modules on the disc may be leftover debug
-   builds: look at them first.
+1. Debug tool (phase 2) first: reaching town NPCs, menus and battles by playing is slow (voice waits, wandering).
+   `area_XX_dbg.prx` and `*_dbg.prx` on the disc may be leftover debug builds: look at them first. Else a warp
+   by flags/area id from RAM (area loader at 0x7f9fc, area index at 0x1890 of the struct from 0x23e68).
+2. Then confirm the section-0 renderer in-game (exec watch on 0x90f64 / 0x49a78 while talking to a town NPC) and
+   find the menu/battle text and the source of the choice "行く／行かない".
+3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 4. System text in BOOT.BIN (~1050 strings), onmem.bin, minigame modules; graphics survey.
 5. Glossary from the script, then translate in batches (only after the width gate).
 6. Release needs a signed EBOOT: run `tools/build_sign_np.sh`, add signing to build.py.
