@@ -1,0 +1,29 @@
+# Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse IV (PSP) English translation
+
+Skill: translate-retro-game at `~/.claude/skills/translate-retro-game` (`$SKILL`; env `TRANSLATE_SKILL` and
+`PPSSPP_HEADLESS` set in the untracked `.claude/settings.local.json`). Read its SKILL.md before ROM, text or QA work.
+
+## Commands (run from repo root)
+- Build:    not written yet (phase 3/4: `tools/build.py` -> `build/tengai4_en.iso`, checks `rom.sha1` first)
+- Check:    `python3 -X utf8 tools/check.py` (rom hash + unittest; pre-commit hook via `git config core.hooksPath tools/hooks`)
+- Smoke:    `python3 -X utf8 $SKILL/scripts/emu.py build/tengai4_en.iso --out work/qa/smoke --route tools/routes/newgame.txt --smoke`
+- Emulator: `tools/ppsspp-headless/PPSSPPHeadless` (copied from tengai-makyou-collection-psp's build; env
+  `PPSSPP_HEADLESS`). Bash calls outside Claude need `PPSSPP_HEADLESS=$PWD/tools/ppsspp-headless/PPSSPPHeadless`.
+
+## Paths
+- `rom/tengai4_jp.iso` (symlink to the Caravan JPN dump, sha1 in `rom.sha1`), `rom/tengai4_mt.iso` (Google-
+  Translate ISO, reference only, never a base). Extracted files: `work/jp/`, `work/en/` (gitignored).
+- Format notes: `docs/re/README.md`. Rulings: `docs/decisions.md`. Glossary: `glossary.md`. State: `docs/status.md`.
+- Tools: `tools/arc.py` (archives + BOOT.BIN TOCs), `tools/evsec.py` (event dialogue sections),
+  `tools/textsec.py` (section 0 string tables), `tools/toc_scan.py` (finds TOCs).
+
+## Rulings
+- Edit source files only with the file-edit tool (the guard hook blocks sed -i and heredoc writes).
+- Fresh translation from Japanese; the machine-translated ISO is a map of changed files only (D1).
+- Honorifics dropped; Hepburn + English names; dollars; Jipang; everything in scope; VWF (D2-D5).
+- Keep the count of 0xFF timing marks in every event message (voice/typing timing lists depend on it).
+- Commit as second-save (repo-local git config); publish under the second-save org, only on the user's go.
+- Subagents: `translate-retro-game:<type>` agent types (translator, reviewer, visual-qa, playtester, graphics).
+
+## Status
+`docs/status.md`: done, next, open bugs. Update it at the end of every session.
