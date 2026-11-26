@@ -119,6 +119,10 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     in "Raijin's HP "). M lines without `{w}` whose lines already fit are now kept as written; all batches
     re-merged (27 entries changed, areas 5/8 tables). The Write tool strips trailing spaces: labels that need one
     are fixed with a script.
+- **Area 9 translated** (Detroit/Indianapolis/New York lead-in: Karube's castle, Seiya's death, Yuno's trial and
+  War God's Descent, Yumemi taken; b094-b097, 441 lines). `prxcheck` area 9 (scene 498): its only 2 refs (the
+  fortune-teller choice M2e144/M2e14c) read as non-pointers in RAM, **same on the JP ISO**: that pointer pair is
+  overwritten at runtime in this scene, not a build fault.
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write
