@@ -162,15 +162,18 @@ def has_term(jp, term):
 
 
 def glossary():
-    """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables."""
-    rows = []
+    """[(JP forms, EN forms, avoid forms, required)] from glossary.md's | JP | EN | max | notes | Avoid | tables.
+    Names (## Characters) are not required in the English: Japanese says the name where English says "you"."""
+    rows, section = [], ""
     if not GLOSSARY.exists():
         return rows
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
+        section = line if line.startswith("## ") else section
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if line.startswith("|") and len(cells) >= 2 and cells[0] not in ("JP", "") and not set(cells[0]) <= set("-: "):
             avoid = [x.strip() for x in cells[4].split("/") if x.strip()] if len(cells) > 4 else []
-            rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
+            rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid,
+                         section != "## Characters"))
     return rows
 
 
@@ -193,8 +196,8 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. %d")')
     jp_plain = TOKEN.sub("", jp)
     flat = " ".join(TOKEN.sub(" ", en).split()).lower()  # wrapped lines read as one
-    for jps, ens, avoid in terms:
-        if any(has_term(jp_plain, j) for j in jps) and not any(e.lower() in flat for e in ens):
+    for jps, ens, avoid, required in terms:
+        if required and any(has_term(jp_plain, j) for j in jps) and not any(e.lower() in flat for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]
     for jp_form, en_form in HONORIFICS.items():
@@ -251,7 +254,7 @@ def split(size, only=None):
         rows = [f"{k}\t\t{form(e)}\t{limit_label(e)}\t{e['jp']}" for k, e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for _, e in batch)
-        used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
+        used = [(j, ens[0]) for jpl, ens, *_ in terms for j in jpl if has_term(jps, j)]
         (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
                                                       or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
     print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")

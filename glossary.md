@@ -19,6 +19,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Voices: Raijin terse and earnest. Yumemi gentle, calls him "big brother" (にいさん). Yuno: third person, short
   broken sentences ("Yuno not need it!"). Zengo: archaic samurai formality (でござる -> "I daresay", "indeed",
   "it would seem"; 拙者 -> "I"/"this humble one"; 殿 dropped). Ace: cocky, joking, "pal". Kids: kid talk.
+- Write it the way an English game script would say it, not the way the Japanese is built (user, session 5: the
+  pilot read as translated):
+  - Japanese addresses people by name or title where English says "you": 雷神の師匠 said TO Raijin = "your
+    master", not "Raijin's master". Check who is in the scene and who is spoken to.
+  - Drop sentence-final tags (でしょ/よね/じゃん) unless it is really a question: one "right?" per box at most.
+  - じゃあ/それじゃ/だから at the start are often filler: "Okay,", "So", or nothing; not "Then".
+  - … is a pause only where an English speaker would pause; drop the rest. No "......".
+  - Restructure freely: merge, split or reorder sentences inside a message, as long as the {w} marks still sit at
+    phrase ends and nothing is lost.
+  - Read each scene whole first; after writing, reread the English alone and fix anything stiff.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
