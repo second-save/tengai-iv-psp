@@ -1,41 +1,41 @@
 id,jp,en
-S0,いいか！　雷神！　ここが予言の村だ！\n気を付けろ！　子供たちを　柵の外へ\n出してはいかんぞ！\n,
-S1,もういいかい！\n,
-S2,まぁだだよ！\n,
-S3,もういいかい！\n,
-S4,まぁだだよ！\n,
-S5,もういいかい！\n,
-S6,もういいよ！\n,
-S7,へへへ！　らいじーん！\nオレたちが　どこにかくれてるか\nわかるかい？\n,
-S8,雷神なんかに　見つかりっこないモンね！\n,
-S9,あーん！　見つかっちゃったぁ！\n,
-S10,ちぇ！　つまんねぇの！\n,
-S11,あはは！　やっぱバレた？\n,
-S12,え？　何で分かっちゃったんだろう？\nまいっちゃったなぁ…\n,
-S13,ねぇ雷神！　大きくなったら\n雷神も魔物ハンターに　なるんでしょ？\nそしたら　夢見のこと　守ってね！\n,
-S14,聞いたぞ　らいじーん！　おまえの先生って\nレッド・ベアなんだろ？\nあの有名な魔物ハンターの…\n,
-S15,ボクたち　お父さんも　お母さんも\n魔物に殺されちゃったけど…友達がいるから\nさみしくなんて　ないもん！　ね！　雷神！\n,
-S16,柵の外は　魔物でいっぱいだけど\n雷神が　いるから　安心さ！　だって雷神\n魔物ハンターだもんね！　見習いだけど…\n,
-S17,どこ行くの？　雷神？\nまだ全員　見つかってないよ！\n,
-S18,あーあー！　みんな　つかまっちゃった。\nねぇねぇ！　次は　誰が鬼？\n,
-S19,かくれんぼ　あきちゃった！\nちがうことして　遊ぼうよ！\n,
-S20,それじゃ　丘の上にある洋館を\n探検しようよ！　あそこ　オバケが出るって\nうわさなんだ！\n,
-S21,えー！　オバケぇ？\n,
-S22,ウソに決まってるだろ？　そんなの…\n,
-S23,ウソじゃないさ！\nじゃあ　この写真　見てみろよ！\n,
-S24,なんか…こわそうな人…\n,
+S0,いいか！　雷神！　ここが予言の村だ！\n気を付けろ！　子供たちを　柵の外へ\n出してはいかんぞ！\n,"Listen up, Raijin! This is the Village of the Prophecy!\nStay sharp! Don't let the children get outside\nthe fence!\n"
+S1,もういいかい！\n,Ready or not?\n
+S2,まぁだだよ！\n,Not yet!\n
+S3,もういいかい！\n,Ready or not?\n
+S4,まぁだだよ！\n,Not yet!\n
+S5,もういいかい！\n,Ready or not?\n
+S6,もういいよ！\n,Ready!\n
+S7,へへへ！　らいじーん！\nオレたちが　どこにかくれてるか\nわかるかい？\n,Heh heh heh! Raaaijin! Bet you can't guess where\nwe're hiding!\n
+S8,雷神なんかに　見つかりっこないモンね！\n,No way Raijin's ever gonna find us!\n
+S9,あーん！　見つかっちゃったぁ！\n,Awww! You found meee!\n
+S10,ちぇ！　つまんねぇの！\n,Tch! This is boring!\n
+S11,あはは！　やっぱバレた？\n,Ahaha! Knew you'd find me!\n
+S12,え？　何で分かっちゃったんだろう？\nまいっちゃったなぁ…\n,"Huh? How'd you figure it out? Aw, man...\n"
+S13,ねぇ雷神！　大きくなったら\n雷神も魔物ハンターに　なるんでしょ？\nそしたら　夢見のこと　守ってね！\n,"Hey, Raijin! When you grow up, you're gonna be a\nmonster hunter too, right? Then you'll protect\nYumemi, okay?\n"
+S14,聞いたぞ　らいじーん！　おまえの先生って\nレッド・ベアなんだろ？\nあの有名な魔物ハンターの…\n,"I heard, Raaaijin! Your teacher... is Red Bear, right? THE\nfamous monster hunter...\n"
+S15,ボクたち　お父さんも　お母さんも\n魔物に殺されちゃったけど…友達がいるから\nさみしくなんて　ないもん！　ね！　雷神！\n,"We lost our moms and dads to monsters, but... we've\ngot friends, so we're not lonely one bit! Right, Raijin?\n"
+S16,柵の外は　魔物でいっぱいだけど\n雷神が　いるから　安心さ！　だって雷神\n魔物ハンターだもんね！　見習いだけど…\n,"There's monsters all over outside the fence, but we're\nsafe with Raijin here! 'Cause Raijin's a monster hunter!\nWell, an apprentice...\n"
+S17,どこ行くの？　雷神？\nまだ全員　見つかってないよ！\n,"Where're you going, Raijin? You haven't found\neverybody yet!\n"
+S18,あーあー！　みんな　つかまっちゃった。\nねぇねぇ！　次は　誰が鬼？\n,"Aww, man! Everybody got caught. Hey, hey!\nWho's ""it"" next?\n"
+S19,かくれんぼ　あきちゃった！\nちがうことして　遊ぼうよ！\n,I'm sick of hide-and-seek! Let's play something else!\n
+S20,それじゃ　丘の上にある洋館を\n探検しようよ！　あそこ　オバケが出るって\nうわさなんだ！\n,Then let's go explore the old mansion up on the hill!\nWord is it's haunted!\n
+S21,えー！　オバケぇ？\n,Whaaat! Ghosts?\n
+S22,ウソに決まってるだろ？　そんなの…\n,That's gotta be made up! Come on...\n
+S23,ウソじゃないさ！\nじゃあ　この写真　見てみろよ！\n,It's not made up! Then take a look at this photo!\n
+S24,なんか…こわそうな人…\n,He looks kinda... scary...\n
 S25,それより　足下…ほら…\n,
-S26,あっ！　影が…写ってない…\n,
-S27,ト…トリックだよ！　…そんなの…\n,
-S28,そんなに言うなら　本物を見せてあげるよ！\n,
-S29,言ったな！　ウソだったら　ひどいぞ！\n,
-S30,決まった！　それじゃ行こう！　雷神！\n,
-S31,えー！　お願いだよ！　雷神！\nキミがいないと　心細いよ！\n,
-S32,やったー！\n魔物ハンターが付いてりゃ　百人力だ！\n,
-S33,まだ　見習いだけどね！\n,
-S34,あっ！　気にしないで！　雷神！\nそれじゃ　出撃前に　みんなで\n記念写真　撮ろうよ！\n,
-S35,突撃！　オバケ屋敷ぃ！\n,
-S36,おーー！\n,
+S26,あっ！　影が…写ってない…\n,Ah! He's got... no shadow...\n
+S27,ト…トリックだよ！　…そんなの…\n,I-It's a trick! ...That's all it is...\n
+S28,そんなに言うなら　本物を見せてあげるよ！\n,"If you're so sure, I'll show you the real thing!\n"
+S29,言ったな！　ウソだったら　ひどいぞ！\n,"Oh, you're on! And if you're lying, you'll be sorry!\n"
+S30,決まった！　それじゃ行こう！　雷神！\n,"It's settled! Let's go! You too, Raijin!\n"
+S31,えー！　お願いだよ！　雷神！\nキミがいないと　心細いよ！\n,"Aww! Please, Raijin! I'll be scared without you!\n"
+S32,やったー！\n魔物ハンターが付いてりゃ　百人力だ！\n,"All riiight! With a monster hunter along, we're\nunbeatable!\n"
+S33,まだ　見習いだけどね！\n,Even if he's only an apprentice!\n
+S34,あっ！　気にしないで！　雷神！\nそれじゃ　出撃前に　みんなで\n記念写真　撮ろうよ！\n,"Oh! Don't mind him, Raijin! Okay, before we move out,\nlet's all take a picture together!\n"
+S35,突撃！　オバケ屋敷ぃ！\n,Charge! Haunted mansiooon!\n
+S36,おーー！\n,Yeaaah!\n
 S37,あ！　お兄ちゃん　雷神っていうんでしょ？\nボク知ってるよ　たしか　こないだ街に来た\n魔物ハンターなんだよね！\n,
 S38,わたし　見たの…東の洋館に…\n白い服を着た…男の人………\n{w}柵のこっち側には　わたしたち子供と\nおじいちゃんたちしか　いないはずなのに…\n,
 S39,よくわかんないけど　柵の向こうには\n『えでんの火』っていうのが\nあるらしいんだ。\n,
@@ -67,9 +67,9 @@ S64,私ね！　たくさん勉強して\n女性初の大統領になるのが�
 S65,『△ボタンを押すとキャンプ画面…』\nレッド・ベアさんが言ってたんだけど…\nそんなボタン　どこ探しても　ないんだ…\n{w}どこかに　落っことしちゃったのかな…\n,
 S66,キャンプメニューの『設定』→『SYS』で\n歩く速さを変えられるんだ！\n便利だよね！！\n,
 S67,もう！　走り回らないでよ！\nホコリが立つじゃない！\n,
-S68,え？　ああ？　なんじゃ？　んあ？\n…ちょっと待て　今　補聴器　付けるでな…\n,
-S69,んあ？　え？　あああ？　…すまぬが雷神！\nもそっと近くに寄ってくれ！\n,
-S70,おおお！　買い物がしたいのか？\nよしよし！　それではメニューを\n見るがよい！\n,
+S68,え？　ああ？　なんじゃ？　んあ？\n…ちょっと待て　今　補聴器　付けるでな…\n,"Eh? Wha? What's that? Hm? ...Hold your horses, lemme\nput my hearing aid in...\n"
+S69,んあ？　え？　あああ？　…すまぬが雷神！\nもそっと近くに寄ってくれ！\n,"Hm? Eh? Whaaat? ...Sorry, Raijin! Come a little\ncloser, sonny!\n"
+S70,おおお！　買い物がしたいのか？\nよしよし！　それではメニューを\n見るがよい！\n,"Ohhh! You want to do some shopping, eh? Good, good!\nThen have a look at my wares!\n"
 S71,何度もすまぬな！　雷神！\nもそっと近くに寄ってくれ！\n,
 S72,お？　お！　おおお！\n買い物がしたいのか？　よしよし！\nそれではメニューを　見るがよい！\n,
 S73,また　くるのじゃぞ！！\n,
@@ -376,46 +376,46 @@ S373,…………そうね…そうよね…\n雷神！　私　わんぱくハ�
 S374,がんばってね！　雷神！　わたしも\n身体が治ったら　すぐに追いかける！\nだから　待っててね！　雷神！\n,
 S375,ボク　もっと強くなるよ！\n雷神みたいに　強くなるんだ！\n死んだ　マグーの分まで　強くなるんだ！\n{w}雷神！　ボクたち！　ずっと友達だよね！\n暗黒教団　倒したら　ここに寄ってね！\nお別れじゃないよ！　ね？　雷神！\n,
 S376,雷神…雷神！！　ああっ！　よかった！\n大丈夫？　もう　ケガはない？\n気を付けてね！　わたし　心配で…\n{w}わたしも　身体が治ったら\nすぐに追いかける！\nだから　待っててね！　雷神！\n,
-E7.0,{w}いいか！　雷神！{w}　{w}ここが予言の村だ！{w}\n{w}気を付けろ！　子供たちを　柵の外へ\n出してはいかんぞ！{w}\n,
-E7.1,もういいかい！{w}\n,
-E7.2,まぁだだよ！{w}\n,
-E7.3,もういいかい！{w}\n,
-E7.4,まぁだだよ！{w}\n,
-E7.5,もういいかい！{w}\n,
-E7.6,もういいよ！{w}\n,
-E7.7,へへへ！　らいじーん！{w}\n{w}オレたちが　どこにかくれてるか{w}\n{w}わかるかい？{w}\n,
-E7.8,雷神なんかに　見つかりっこないモンね！{w}\n,
-E7.9,あーん！{w}　{w}見つかっ{w}{w}ちゃっ{w}{w}たぁ！{w}\n,
-E7.10,ちぇ！{w}　{w}つまんねぇの！{w}\n,
-E7.11,あはは！{w}　{w}やっぱバレた？{w}\n,
-E7.12,え？{w}　{w}何で分かっちゃったんだろう？{w}\n{w}まいっちゃったなぁ…{w}\n,
-E7.13,ねぇ雷神！{w}　{w}大きくなったら{w}\n{w}雷神も{w}{w}魔物ハンターに　なるんでしょ？{w}\n{w}そしたら{w}　{w}夢見のこと　守ってね！{w}\n,
-E7.14,聞いたぞ　らいじーん！{w}　{w}おまえの先生って{w}\n{w}{w}{w}レッド・ベアなんだろ？{w}\n{w}あの有名な魔物ハンターの…{w}\n,
-E7.15,ボクたち{w}　{w}お父さんも　お母さんも{w}\n{w}魔物に殺されちゃったけど…{w}{w}友達がいるから\nさみしくなんて　ないもん！{w}　{w}ね！　雷神！{w}\n,
-E7.16,柵の外は　魔物でいっぱいだけど{w}{w}{w}\n{w}雷神が　いるから　安心さ！{w}　{w}だって雷神\n魔物ハンターだもんね！{w}　{w}見習いだけど…{w}\n,
-E7.17,どこ行くの？　雷神？{w}\n{w}まだ全員　見つかってないよ！{w}\n,
-E7.18,あーあー！{w}　{w}みんな　つかまっちゃった。{w}\n{w}ねぇねぇ！{w}　{w}次は　誰が鬼？{w}\n,
-E7.19,かくれんぼ　あきちゃった！{w}\n{w}ちがうことして　遊ぼうよ！{w}\n,
-E7.20,それじゃ{w}　{w}丘の上にある洋館を\n探検しようよ！{w}　{w}あそこ{w}　{w}オバケが出るって\nうわさなんだ！{w}\n,
-E7.21,えー！{w}　{w}オバケぇ？{w}\n,
-E7.22,ウソに決まってるだろ？{w}　{w}そんなの…{w}\n,
-E7.23,ウソじゃないさ！{w}\n{w}じゃあ{w}　{w}この写真　見てみろよ！{w}\n,
-E7.24,なんか…{w}{w}こわそうな人…{w}\n,
-E7.25,それより　足元…{w}{w}ほら…{w}\n,
-E7.26,あっ！{w}　{w}影が…{w}{w}写ってない…{w}\n,
-E7.27,ト…{w}{w}トリックだよ！　…そんなの…{w}\n,
-E7.28,そんなに言うなら{w}　{w}本物を見せてあげるよ！{w}\n,
-E7.29,言っ{w}{w}たな！{w}　{w}ウソだったら　ひどいぞ！{w}\n,
-E7.30,決まった！{w}　{w}それじゃ行こう！{w}　{w}雷神！{w}\n,
-E7.31,えー！　お願いだよ！　雷神！{w}\n{w}キミがいないと　心細いよ！{w}\n,
-E7.32,やったー！{w}\n{w}魔物ハンターが付いてりゃ{w}　{w}百人力だ！{w}\n,
-E7.33,まだ　見習いだけどね！{w}\n,
-E7.34,あっ！{w}　{w}気にしないで！　雷神！{w}\n{w}それじゃ　出撃前に{w}　{w}みんなで{w}\n{w}記念写真　撮ろうよ！{w}\n,
-E7.35,突撃！{w}　{w}オバケ屋敷ぃ！{w}\n,
-E7.36,おーー！{w}\n,
-E17.0,え？{w}　{w}ああ？{w}　{w}なんじゃ？{w}　{w}んあ？{w}\n{w}…ちょっと待て{w}　{w}今　補聴器　付けるでな…{w}\n,
-E17.1,んあ？{w}　{w}え？{w}　{w}あああ？{w}　{w}…すまぬが雷神！{w}\n{w}もそっと{w}{w}近くに寄ってくれ！{w}\n,
-E17.2,おおお！　買い物がしたいのか？\nよしよし！{w}　{w}それではメニューを\n見るがよい！{w}\n,
+E7.0,{w}いいか！　雷神！{w}　{w}ここが予言の村だ！{w}\n{w}気を付けろ！　子供たちを　柵の外へ\n出してはいかんぞ！{w}\n,"{w}Listen up, Raijin!{w} {w}This is the Village of the Prophecy!{w}\n{w}Stay sharp! Don't let the children get outside\nthe fence!{w}\n"
+E7.1,もういいかい！{w}\n,Ready or not?{w}\n
+E7.2,まぁだだよ！{w}\n,Not yet!{w}\n
+E7.3,もういいかい！{w}\n,Ready or not?{w}\n
+E7.4,まぁだだよ！{w}\n,Not yet!{w}\n
+E7.5,もういいかい！{w}\n,Ready or not?{w}\n
+E7.6,もういいよ！{w}\n,Ready!{w}\n
+E7.7,へへへ！　らいじーん！{w}\n{w}オレたちが　どこにかくれてるか{w}\n{w}わかるかい？{w}\n,Heh heh heh! Raaaijin!{w} {w}Bet you can't guess{w} {w}where\nwe're hiding!{w}\n
+E7.8,雷神なんかに　見つかりっこないモンね！{w}\n,No way Raijin's ever gonna find us!{w}\n
+E7.9,あーん！{w}　{w}見つかっ{w}{w}ちゃっ{w}{w}たぁ！{w}\n,Awww!{w} {w}You{w}{w} found{w}{w} meee!{w}\n
+E7.10,ちぇ！{w}　{w}つまんねぇの！{w}\n,Tch!{w} {w}This is boring!{w}\n
+E7.11,あはは！{w}　{w}やっぱバレた？{w}\n,Ahaha!{w} {w}Knew you'd find me!{w}\n
+E7.12,え？{w}　{w}何で分かっちゃったんだろう？{w}\n{w}まいっちゃったなぁ…{w}\n,"Huh?{w} {w}How'd you figure it out?{w} {w}Aw, man...{w}\n"
+E7.13,ねぇ雷神！{w}　{w}大きくなったら{w}\n{w}雷神も{w}{w}魔物ハンターに　なるんでしょ？{w}\n{w}そしたら{w}　{w}夢見のこと　守ってね！{w}\n,"Hey, Raijin!{w} {w}When you grow up,{w} {w}you're gonna be{w}{w} a\nmonster hunter too, right?{w} {w}Then{w} {w}you'll protect\nYumemi, okay?{w}\n"
+E7.14,聞いたぞ　らいじーん！{w}　{w}おまえの先生って{w}\n{w}{w}{w}レッド・ベアなんだろ？{w}\n{w}あの有名な魔物ハンターの…{w}\n,"I heard, Raaaijin!{w} {w}Your teacher...{w} {w}{w}{w}is Red Bear, right?{w} {w}THE\nfamous monster hunter...{w}\n"
+E7.15,ボクたち{w}　{w}お父さんも　お母さんも{w}\n{w}魔物に殺されちゃったけど…{w}{w}友達がいるから\nさみしくなんて　ないもん！{w}　{w}ね！　雷神！{w}\n,"We{w} {w}lost our moms and dads to monsters,{w} {w}but...{w}{w} we've\ngot friends, so we're not lonely one bit!{w} {w}Right, Raijin?{w}\n"
+E7.16,柵の外は　魔物でいっぱいだけど{w}{w}{w}\n{w}雷神が　いるから　安心さ！{w}　{w}だって雷神\n魔物ハンターだもんね！{w}　{w}見習いだけど…{w}\n,"There's monsters all over outside the fence,{w}{w}{w} {w}but we're\nsafe with Raijin here!{w} {w}'Cause Raijin's a monster hunter!{w}\n{w}Well, an apprentice...{w}\n"
+E7.17,どこ行くの？　雷神？{w}\n{w}まだ全員　見つかってないよ！{w}\n,"Where're you going, Raijin?{w} {w}You haven't found\neverybody yet!{w}\n"
+E7.18,あーあー！{w}　{w}みんな　つかまっちゃった。{w}\n{w}ねぇねぇ！{w}　{w}次は　誰が鬼？{w}\n,"Aww, man!{w} {w}Everybody got caught.{w} {w}Hey, hey!{w} {w}Who's\n""it"" next?{w}\n"
+E7.19,かくれんぼ　あきちゃった！{w}\n{w}ちがうことして　遊ぼうよ！{w}\n,I'm sick of hide-and-seek!{w} {w}Let's play something else!{w}\n
+E7.20,それじゃ{w}　{w}丘の上にある洋館を\n探検しようよ！{w}　{w}あそこ{w}　{w}オバケが出るって\nうわさなんだ！{w}\n,Then{w} {w}let's go explore the old mansion up on the hill!{w}\n{w}Word is{w} {w}it's haunted!{w}\n
+E7.21,えー！{w}　{w}オバケぇ？{w}\n,Whaaat!{w} {w}Ghosts?{w}\n
+E7.22,ウソに決まってるだろ？{w}　{w}そんなの…{w}\n,That's gotta be made up!{w} {w}Come on...{w}\n
+E7.23,ウソじゃないさ！{w}\n{w}じゃあ{w}　{w}この写真　見てみろよ！{w}\n,It's not made up!{w} {w}Then{w} {w}take a look at this photo!{w}\n
+E7.24,なんか…{w}{w}こわそうな人…{w}\n,He looks kinda...{w}{w} scary...{w}\n
+E7.25,それより　足元…{w}{w}ほら…{w}\n,"Never mind that, look at his feet...{w}{w} See...{w}\n"
+E7.26,あっ！{w}　{w}影が…{w}{w}写ってない…{w}\n,Ah!{w} {w}He's got...{w}{w} no shadow...{w}\n
+E7.27,ト…{w}{w}トリックだよ！　…そんなの…{w}\n,I-{w}{w}It's a trick! ...That's all it is...{w}\n
+E7.28,そんなに言うなら{w}　{w}本物を見せてあげるよ！{w}\n,"If you're so sure,{w} {w}I'll show you the real thing!{w}\n"
+E7.29,言っ{w}{w}たな！{w}　{w}ウソだったら　ひどいぞ！{w}\n,"Oh,{w}{w} you're on!{w} {w}And if you're lying, you'll be sorry!{w}\n"
+E7.30,決まった！{w}　{w}それじゃ行こう！{w}　{w}雷神！{w}\n,"It's settled!{w} {w}Let's go!{w} {w}You too, Raijin!{w}\n"
+E7.31,えー！　お願いだよ！　雷神！{w}\n{w}キミがいないと　心細いよ！{w}\n,"Aww! Please, Raijin!{w} {w}I'll be scared without you!{w}\n"
+E7.32,やったー！{w}\n{w}魔物ハンターが付いてりゃ{w}　{w}百人力だ！{w}\n,"All riiight!{w} {w}With a monster hunter along,{w} {w}we're\nunbeatable!{w}\n"
+E7.33,まだ　見習いだけどね！{w}\n,Even if he's only an apprentice!{w}\n
+E7.34,あっ！{w}　{w}気にしないで！　雷神！{w}\n{w}それじゃ　出撃前に{w}　{w}みんなで{w}\n{w}記念写真　撮ろうよ！{w}\n,"Oh!{w} {w}Don't mind him, Raijin!{w} {w}Okay, before we move out,{w}\n{w}let's all{w} {w}take a picture together!{w}\n"
+E7.35,突撃！{w}　{w}オバケ屋敷ぃ！{w}\n,Charge!{w} {w}Haunted mansiooon!{w}\n
+E7.36,おーー！{w}\n,Yeaaah!{w}\n
+E17.0,え？{w}　{w}ああ？{w}　{w}なんじゃ？{w}　{w}んあ？{w}\n{w}…ちょっと待て{w}　{w}今　補聴器　付けるでな…{w}\n,"Eh?{w} {w}Wha?{w} {w}What's that?{w} {w}Hm?{w} {w}...Hold your horses,{w} {w}lemme\nput my hearing aid in...{w}\n"
+E17.1,んあ？{w}　{w}え？{w}　{w}あああ？{w}　{w}…すまぬが雷神！{w}\n{w}もそっと{w}{w}近くに寄ってくれ！{w}\n,"Hm?{w} {w}Eh?{w} {w}Whaaat?{w} {w}...Sorry, Raijin!{w} {w}Come a{w}{w} little\ncloser, sonny!{w}\n"
+E17.2,おおお！　買い物がしたいのか？\nよしよし！{w}　{w}それではメニューを\n見るがよい！{w}\n,"Ohhh! You want to do some shopping, eh? Good, good!{w}\n{w}Then have a look at my wares!{w}\n"
 E24.0,誰かいる！{w}　{w}今{w}　{w}窓に影が映った！{w}\n,
 E24.1,夢見！？{w}\n{w}どこに行ってたんだ！{w}　{w}心配…{w}\n,
 E24.2,にいさん…{w}{w}にいさん…{w}{w}にいさん…{w}\n{w}にいさん…{w}{w}にいさんにいさん…{w}{w}にいさーん{w}\n{w}…にいさんにいさんにいさーーーん！！{w}\n,
