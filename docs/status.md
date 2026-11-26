@@ -49,14 +49,22 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   - Section 0 confirmed in-game: town NPC talk = 0x90f64 -> 0x1a32c -> 0x49a78, VWF works there, same 352 px
     line, `{w}` pages of 3 lines. `vwf.lint` now checks S lines too (test `test_lint_pages`). Marker build with
     VWF: `build/markers_vwf.iso` (100-char markers), base state `work/states/park_mkvwf.ppst`.
+  - **Module text extracted**: `tools/prxtext.py` finds the strings in `area_XX_dbg.prx` as relocation targets
+    (pointer words, lui+lo pairs) on SJIS text; 524 rows `M<vaddr>` added to `script/area_XX.csv` (310 in area 5:
+    shops, bank, casino, store hours; choices like M23a4c/M23a54 "行く／行かない"; `{x03}` messages = treasure chests,
+    locked doors). Build: strings repacked into their pool, overflow goes past the segment end (`prxtext.grow`:
+    .bss becomes file zeros, filesz = memsz grows); every reference re-pointed. Keep `{x03}`, `%d`/`%s`, `{x0D}`,
+    `{w}` (build asserts). `tools/prxcheck.py ISO STATE AREA` follows every reference in RAM after the PSP loader
+    relocated it: 434 refs in areas 1/2/3/5 of the marker build all hit their text (areas 2/3 grown). Grown modules
+    play the same as the originals (`work/qa/growmk/cmp.png`). Not yet seen on screen (no route to a menu yet).
+    Missed on purpose: ~30 jpscan hits that are code noise; "……" at area_01 0x1efc8 and "　×　"/"　＝　" in area 5
+    are not reference targets (check if they show up in-game).
 
 ## Next
 1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
-2. Extract the text in the area code modules: "行く／行かない" is SJIS in `area_01_dbg.prx` (0x23aa8), next to
-   "宝箱があります。開けますか？" and NPC shouts (0x2157c..). jpscan real-string counts look like a few to a few
-   hundred a module (area_05: shop names, weekday notices). PRX: strings move only within relocs (`relocs.py`).
-   Then menu/battle text: jpscan finds many SJIS runs in onmem.bin, battle.bin, battles.bin, subs.bin, syss.bin
-   (mostly noise; not sorted yet).
+2. See an `M` marker on screen and measure the menu/choice box widths (area 5 shops: warp to scenes 238..287
+   and talk to a shopkeeper), then add M rows to the width lint. Then menu/battle text: jpscan finds many SJIS
+   runs in onmem.bin, battle.bin, battles.bin, subs.bin, syss.bin (mostly noise; not sorted yet).
 3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 4. System text in BOOT.BIN (~1050 strings), onmem.bin, minigame modules; graphics survey.
 5. Glossary from the script, then translate in batches (only after the width gate).

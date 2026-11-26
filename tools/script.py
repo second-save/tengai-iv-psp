@@ -1,6 +1,7 @@
 """Story script: area_XX.bin text <-> script/area_XX.csv (columns id, jp, en; UTF-8).
 
-ids: `S<n>` = section 0 string n (tools/textsec.py); `E<sec>.<n>` = event section <sec>, message n (tools/evsec.py).
+ids: `S<n>` = section 0 string n (tools/textsec.py); `E<sec>.<n>` = event section <sec>, message n (tools/evsec.py);
+`M<vaddr>` = a string in the area's code module area_XX_dbg.prx (tools/prxtext.py; keep its {x03}, %d/%s, {x0D}).
 Text codes: `\\n` line break, `{w}` a 0xFF timing mark, `{xHH}` any other byte that is not Shift-JIS text.
 An empty `en` cell means "keep the Japanese".
     decode(bytes) -> str        encode(str) -> bytes        (roundtrip exact)
@@ -15,6 +16,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arc  # noqa: E402
 import evsec  # noqa: E402
+import prxtext  # noqa: E402
 import textsec  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,6 +77,38 @@ def rows(boot, name, data):
     return out
 
 
+def prx_name(name):
+    """area_01.bin -> area_01_dbg.prx, the area's code module (its menus, choices and shop text: `M<vaddr>` ids)."""
+    return name.replace('.bin', '_dbg.prx')
+
+
+def prx_rows(prx):
+    return [('M%x' % va, decode(b)) for va, b in prxtext.strings(prx)]
+
+
+def apply_prx(name, prx):
+    """The module with every translated `M` line put in (prxtext.apply moves strings and re-points references)."""
+    tr = load(name)
+    new = {}
+    for va, orig in prxtext.strings(prx):
+        id_ = 'M%x' % va
+        jp, en = tr.get(id_, ('', ''))
+        if MARKERS:
+            jp = decode(orig)  # marker: "[id]" plus the original's codes and printf fields, in order
+            codes = re.findall(r'\{w\}|\{x[0-9A-F]{2}\}|%[-0-9]*[a-zA-Z]', jp)
+            lead = codes.pop(0) if jp.startswith('{x03}') else ''
+            en = lead + '[%s]' % id_ + ''.join(codes)
+        if not en:
+            continue
+        assert encode(jp) == orig, '%s %s: jp column differs from the ISO' % (name, id_)
+        b = encode(en)
+        for code in (b'\xff', b'%', b'\x03', b'\x0d'):
+            assert b.count(code) == orig.count(code), '%s %s: keep the %r codes (%d)' % (
+                name, id_, code, orig.count(code))
+        new[va] = b
+    return prxtext.apply(prx, new)
+
+
 def path(name):
     return os.path.join(SCRIPT, name.replace('.bin', '.csv'))
 
@@ -127,7 +161,7 @@ def extract(iso):
             with open(path(name), 'w', encoding='utf-8', newline='') as out:
                 w = csv.writer(out, lineterminator='\n')
                 w.writerow(['id', 'jp', 'en'])
-                for id_, jp in rows(boot, name, read(name)):
+                for id_, jp in rows(boot, name, read(name)) + prx_rows(read(prx_name(name))):
                     w.writerow([id_, jp, old.get(id_, ('', ''))[1]])
 
 

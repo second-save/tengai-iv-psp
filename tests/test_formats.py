@@ -63,10 +63,11 @@ class Formats(unittest.TestCase):
 
     def test_identity_build(self):
         """Every line 'translated' to its own Japanese: no archive changes, BOOT.BIN only by the code patches."""
-        files = build.read_files(ISO, ['BOOT.BIN'] + script.AREAS)
+        files = build.read_files(ISO, ['BOOT.BIN'] + script.AREAS + [script.prx_name(n) for n in script.AREAS])
         orig = script.load
         try:
-            script.load = lambda name: {i: (jp, jp) for i, jp in script.rows(files['BOOT.BIN'], name, files[name])}
+            script.load = lambda name: {i: (jp, jp) for i, jp in script.rows(files['BOOT.BIN'], name, files[name])
+                                        + script.prx_rows(files[script.prx_name(name)])}
             repl = build.replacements(files)
         finally:
             script.load = orig
@@ -89,6 +90,24 @@ class Formats(unittest.TestCase):
         """Every translated event line fits the box: <= 352 px, <= 3 lines (vwf.py lists them)."""
         boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
         self.assertEqual(build.vwf.lint(boot), [])
+
+    def test_prx_strings_move(self):
+        """A longer string moves (here past the old segment end: the pool has no room); each reference (lui/lo pair
+        or pointer word) of every string still reaches its text."""
+        import prxtext
+        name = 'area_05_dbg.prx'
+        prx = build.read_files(ISO, [name])[name]
+        old = dict(prxtext.strings(prx))
+        va = next(v for v, b in old.items() if b == 'はい'.encode('cp932'))
+        new = prxtext.apply(prx, {va: b'Yes, of course I will'})
+        refs_old, refs_new = prxtext.refs(prx), prxtext.refs(new)
+        base = prxtext._ph(new)[0]
+        for v, b in old.items():  # every reference site of every string reaches the right text
+            want = b'Yes, of course I will' if v == va else b
+            for _, at, _ in refs_old[v]:
+                to = [t for t, lst in refs_new.items() if at in {a for _, a, _ in lst}]
+                self.assertEqual(len(to), 1)
+                self.assertEqual(new[base + to[0]:new.index(b'\0', base + to[0])], want, hex(at))
 
     def test_lint_pages(self):
         """S lines page at {w} (3 lines a page); in E lines {w} is a timing mark."""

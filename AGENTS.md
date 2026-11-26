@@ -18,7 +18,7 @@ Skill: translate-retro-game at `~/.claude/skills/translate-retro-game` (`$SKILL`
   Translate ISO, reference only, never a base). Extracted files: `work/jp/`, `work/en/` (gitignored).
 - Format notes: `docs/re/README.md`. Rulings: `docs/decisions.md`. Glossary: `glossary.md`. State: `docs/status.md`.
 - Tools: `tools/arc.py` (archives + BOOT.BIN TOCs), `tools/evsec.py` (event dialogue sections),
-  `tools/textsec.py` (section 0 string tables), `tools/toc_scan.py` (finds TOCs), `tools/memwatch.py` (who reads a
+  `tools/textsec.py` (section 0 string tables), `tools/prxtext.py` + `prxcheck.py` (area module text, M ids), `tools/toc_scan.py` (finds TOCs), `tools/memwatch.py` (who reads a
   RAM byte or runs a PC, from a PPSSPP state), `tools/peek.py` (RAM dump), `tools/marker_exp.py`, `tools/vwf.py`
   (VWF code + font patch), `tools/mips.py` (assembler), `tools/relocs.py` (PRX relocs; patches must not touch them). MIPS: `.venv/bin/python` has capstone (docs/re §Engine).
 
