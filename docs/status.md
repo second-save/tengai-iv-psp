@@ -108,6 +108,9 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   (`%2d %3d x %2d = %5d`): space-aligned columns, VWF spaces are narrow. `{x1B}` + one parameter character
   (`.`, `!`, `"`, `#`, `$`...) are number/name inserts: kept together. Puns adapted (Dracula "D" = "Dumpy",
   Mu's riddles replaced where the Japanese pun can't carry, "fathead" for スマート).
+- **Area 6 translated** (Texas/Mexico: Magoo and the Alamo, Sun Crusaders, General Custer, Dr. M's betrayal, Skull
+  Beat/Death in Dallas, Flame Tequila, Magoo's death; b067-b075, 1005 lines). The one invalid stray byte in the
+  original (`{x98}t`, E306.7) is dropped in English (`batches.FREE`). `prxcheck` area 6: 5 refs OK.
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

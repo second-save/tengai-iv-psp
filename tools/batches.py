@@ -28,7 +28,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 # ---- ADAPTER: this game's text format ----
 TOKEN = re.compile(r"\{w\}|\{x[0-9A-F]{2}\}|%[-0-9]*[a-zA-Z]|\\n")  # must survive translation
-FREE = {"\\n"}  # merge wraps the lines itself
+FREE = {"\\n", "{x98}"}  # merge wraps the lines itself; x98 = one invalid stray byte in area_06 E306.7
 VARIABLE = r"%[-0-9]*[ds]"  # a number or name the game prints in
 HONORIFICS = {}  # D2: honorifics dropped
 LINES = 3
