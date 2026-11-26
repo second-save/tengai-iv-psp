@@ -56,7 +56,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ロウ・ドッグ | Low Dog | | Yuno's childhood friend, now works for the whites ("Dog the Cleaner") | |
 | キャンディ | Candy | | idol singer, Dark Cult; キャンディタウン = Candy Town | |
 | フレアフォックス | Flare Fox | | night monster near Anchorage, spirit type (swords don't work) | |
-| 都来 | Torai | | arms dealer from San Francisco, brash; calls Raijin アニキ "boss". Reading not confirmed | |
+| 都来 | Torai | | arms dealer from San Francisco, brash; calls Raijin アニキ "boss". Full name ワン・モア・都来 "One More Torai" (= "one more try"), so Torai is right | |
 | デナリ | Denali | | legendary buffalo, sealed in ice (area 2) | |
 | アシモト | Mr. Ashimoto | | stingy Jipang merchant, "ござんす" -> old-timey peddler talk | |
 

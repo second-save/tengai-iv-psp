@@ -95,6 +95,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   translated (the Ann/Jenny/Alisa letters repeat in 8 areas) and prints the rest; new English goes in
   `bNNN.add.tsv` (check/merge read both). `prxcheck` area 3: 74 refs OK. Puns adapted, not kept literally (Zengo's
   ゲイ/芸 = "gay" in the old sense; Manto's ござる/猿 = "presume"/"primate"; shiritori = stuck on X).
+- **Area 4 translated** (California: San Francisco/Japantown/Chinatown, Alcatraz, Hollywood and Ron Terry, Geisha
+  Robo vs King Manto, Yumemi joins, epilogue lines; b029-b048, 1952 lines with twins). Torai confirmed by his full
+  name ワン・モア・都来 = "One More Try". `{x1B}\n` in shop lines is a number insert (byte 0x0A is its parameter):
+  kept mid-page, never at a page end (wrap strips page-end `\n`). `prxcheck` now tries more code windows to find the
+  module (area 4's first window was not unique): area 4 33 refs OK.
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

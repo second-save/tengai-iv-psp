@@ -33,16 +33,19 @@ def main():
         orig = f.read(ln)
     base_off = prxtext._ph(prx)[0]
     rl = {va for va, _ in prxtext.relocs(prx)}
-    # a 64-byte code window with no relocated word: the same bytes in RAM give the load base
-    win = next(va for va in range(0x100, 0x10000, 4) if not any(va + k in rl for k in range(0, 64, 4)))
-    key = prx[base_off + win:base_off + win + 64]
+    # 64-byte code windows with no relocated word: one found exactly once in RAM gives the load base
+    wins = [va for va in range(0x100, 0x10000, 4) if not any(va + k in rl for k in range(0, 64, 4))]
     r = psp.Run(os.environ['PPSSPP_HEADLESS'], iso, 'work/qa/prxcheck', state=state)
     try:
         r.run_to(1)
         ram = b''.join(r.ws.mem(a, 0x100000) for a in range(RAM, RAM_END, 0x100000))
-        at = ram.find(key)
-        assert at >= 0 and ram.find(key, at + 1) < 0, 'module %s not found once in RAM (is the state in area %d?)' % (
-            name, area)
+        for win in wins[:200]:
+            key = prx[base_off + win:base_off + win + 64]
+            at = ram.find(key)
+            if at >= 0 and ram.find(key, at + 1) < 0:
+                break
+        else:
+            raise AssertionError('module %s not found once in RAM (is the state in area %d?)' % (name, area))
         load = RAM + at - win
         print('%s loaded at %08x' % (name, load))
 
