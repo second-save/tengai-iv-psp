@@ -113,6 +113,12 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   original (`{x98}t`, E306.7) is dropped in English (`batches.FREE`). `prxcheck` area 6: 5 refs OK.
 - **Area 7 translated** (Mexico: Bob the Jamaican bobsled coach, Romero's museum, zombies, Belladonna, Scar Wolf =
   Balam and Yuno's farewell; b076-b086, 1076 lines). `prxcheck` area 7: 6 refs OK.
+- **Area 8 translated** (Minnesota/Chicago: chicken curse on Zengo, Kamon the robot, Dr. M's six traps, DEVO,
+  Lulu, Rushmore; b087-b093, 746 lines). `prxcheck` area 8: 24 refs OK.
+  - **Fix**: `batches.wrap` re-flowed module labels and tables (collapsed column spaces, dropped trailing spaces
+    in "Raijin's HP "). M lines without `{w}` whose lines already fit are now kept as written; all batches
+    re-merged (27 entries changed, areas 5/8 tables). The Write tool strips trailing spaces: labels that need one
+    are fixed with a script.
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

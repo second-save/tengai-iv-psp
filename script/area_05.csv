@@ -1442,7 +1442,7 @@ M6dc18,入金,Deposit
 M6dc20,引き出し,Withdraw
 M6dc2c,残高確認,Balance
 M6dc38,やめる,Leave
-M6dc6c,口座金額 %07d\n－－－－－－－－\n所持金額  %06d,Account %07d\n----------------\nOn hand %06d
+M6dc6c,口座金額 %07d\n－－－－－－－－\n所持金額  %06d,Account %07d\n----------------\nOn hand  %06d
 M6e484,プレイ,Play
 M6e48c,ルール,Rules
 M6e494,やめる,Leave
@@ -1467,31 +1467,31 @@ M6e684,ハンターギルド,Hunter Guild
 M6e694,教会,Church
 M6e69c,噴水公園,Fountain park
 M6e6a8,もみの木,Fir tree
-M6e760,日本料理店　　 $,Japanese rest. $
-M6e774,フランス料理店 $,French rest. $
-M6e788,中華料理店　　 $,Chinese rest. $
-M6e79c,大衆酒場　　　 $,Bar $
-M6e7b0,プレゼント屋　 $,Gift shop $
-M6e7c4,宝石屋　　　　 $,Jeweler $
-M6e7d8,土産屋　　　　 $,Souvenir shop $
-M6e7ec,道具屋　　　　 $,Item shop $
-M6e800,別荘　　　　　 $,Villa $
-M6e814,ハンターギルド $,Hunter Guild $
-M6e828,教会　　　　　 $,Church $
-M6e83c,噴水公園　　　 $,Fountain park $
-M6e850,もみの木　　　 $,Fir tree $
-M6e864,取り壊し　　　 $,Tear down $
+M6e760,日本料理店　　 $,Japanese rest.   $
+M6e774,フランス料理店 $,French rest.     $
+M6e788,中華料理店　　 $,Chinese rest.    $
+M6e79c,大衆酒場　　　 $,Bar              $
+M6e7b0,プレゼント屋　 $,Gift shop        $
+M6e7c4,宝石屋　　　　 $,Jeweler          $
+M6e7d8,土産屋　　　　 $,Souvenir shop    $
+M6e7ec,道具屋　　　　 $,Item shop        $
+M6e800,別荘　　　　　 $,Villa            $
+M6e814,ハンターギルド $,Hunter Guild     $
+M6e828,教会　　　　　 $,Church           $
+M6e83c,噴水公園　　　 $,Fountain park    $
+M6e850,もみの木　　　 $,Fir tree         $
+M6e864,取り壊し　　　 $,Tear down        $
 M6e9fc,買う,Buy
 M6ea04,売る,Sell
 M6ea0c,相場を見る,Market prices
 M6ea18,説明,Explain
 M6ea20,やめる,Leave
-M6ea44,所持数　値段,Held Price
-M6ea54,食品証書　　%2d　 %3d　×　%2d　＝　 %5d,Food %2d %3d x %2d = %5d
-M6ea80,木材証書　　%2d　 %3d　×　%2d　＝　 %5d,Lumber %2d %3d x %2d = %5d
-M6eaac,電子証書　　%2d　 %3d　×　%2d　＝　 %5d,Electronics %2d %3d x %2d = %5d
-M6ead8,鉄鋼証書　　%2d　 %3d　×　%2d　＝　 %5d,Steel %2d %3d x %2d = %5d
-M6eb04,娯楽証書　　%2d　 %3d　×　%2d　＝　 %5d,Leisure %2d %3d x %2d = %5d
+M6ea44,所持数　値段,Held   Price
+M6ea54,食品証書　　%2d　 %3d　×　%2d　＝　 %5d,Food         %2d   %3d x %2d =  %5d
+M6ea80,木材証書　　%2d　 %3d　×　%2d　＝　 %5d,Lumber       %2d   %3d x %2d =  %5d
+M6eaac,電子証書　　%2d　 %3d　×　%2d　＝　 %5d,Electronics  %2d   %3d x %2d =  %5d
+M6ead8,鉄鋼証書　　%2d　 %3d　×　%2d　＝　 %5d,Steel        %2d   %3d x %2d =  %5d
+M6eb04,娯楽証書　　%2d　 %3d　×　%2d　＝　 %5d,Leisure      %2d   %3d x %2d =  %5d
 M6eb40,－－－－－,-----
 M6eb4c,雷神様いくつ買われますか,"How many will you buy, Raijin?"
 M6eb90,雷神様いくつ売られますか,"How many will you sell, Raijin?"
@@ -1613,10 +1613,10 @@ M6f884,カーソルを合わせ○ボタンを押して下さい！,Move the cur
 M6f8b0,売り上げ,Sales
 M6f8bc,やめる,Leave
 M6f8d0,買う,Buy
-M6f910,花の種　　　１００＄,Flower seeds $100
-M6f928,レコード　　３００＄,Record $300
-M6f940,時計　　　　５００＄,Watch $500
-M6f958,香水　　　１０００＄,Perfume $1000
+M6f910,花の種　　　１００＄,Flower seeds     $100
+M6f928,レコード　　３００＄,Record           $300
+M6f940,時計　　　　５００＄,Watch            $500
+M6f958,香水　　　１０００＄,Perfume         $1000
 M6f970,何も買わない,Nothing
 M6f980,日曜日　定休日,Sunday: closed
 M6f990,月曜日　定休日,Monday: closed
@@ -1712,7 +1712,7 @@ M702b4,最近つかれ気味なんだ,I've been kind of tired lately
 M702cc,そんな事ないよ,Not really
 M702e8,いいよ,Okay
 M702f0,ダメだ,No
-M70320,貸し出し  %06d\n－－－－－－－－\n所持金額  %06d,Lent %06d\n----------------\nOn hand %06d
+M70320,貸し出し  %06d\n－－－－－－－－\n所持金額  %06d,Lent     %06d\n----------------\nOn hand  %06d
 M704ac,駆け引きの基本,Basic tactics
 M704bc,勝つための法則,Rules for winning
 M704d8,飲食店について,About restaurants

@@ -82,7 +82,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 火の一族 | Fire Clan | | | |
 | 審判の十二使徒 | Twelve Apostles of Judgment | | | |
 | ドル | dollar / $ | | "$5" or "5 dollars" | |
-| エデンの火 | Fire of Eden | | | |
+| エデンの火 | Fire of Eden / Fires of Eden | | split into six fires (Alaska, California, Arizona, Texas, Mexico, Minnesota) | |
 | 赤き民 | Red Folk | | Red Bear's people; their elders speak in clipped sentences | |
 | 封印の書 | Book of Seals | | | |
 | 真実の書 | Book of Truth | | | |

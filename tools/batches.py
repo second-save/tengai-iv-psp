@@ -97,6 +97,9 @@ def wrap(entry, en):
     import build
     lim = build.vwf.LINE_PX
     paged = entry["id"][0] in "SM"
+    if entry["id"][0] == "M" and "{w}" not in en and all(px(s) <= lim for s in en.split("\\n")):
+        # module text is often a menu or table: its spacing is layout, so keep lines that already fit
+        return en + "\\n" if entry["jp"].endswith("\\n") and not en.endswith("\\n") else en
     body = re.sub(r"(\\n)+$", "", en.strip())
     out = []
     for page in body.split("{w}") if paged else [body]:
