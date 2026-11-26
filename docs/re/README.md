@@ -74,6 +74,12 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   from 0x1a83c; marker `[S77]...` drawn with VWF, clipped at x~428 (starts x 80): same 352 px line. `{w}` = new
   page, 3 lines a page (`vwf.lint` checks S lines that way). In the park scene
   (hide-and-seek, all 4 kids found) no section-0 string is read: kids use event text. Section 0 = town NPCs, shops.
+- **NPC talk types one char per call (session 5)**: putc 0x1a7e4(c1, c2) draws a 1-2 byte string at the cursor
+  (x 0x190e0e, y 0x190e0c) through 0x49a78, then did `x += strlen*8`: English came out monospaced (8 px cells) and
+  clipped ("back [when]"), which the session-4 marker check missed. printf 0x1a874 has the same tail. Now both set
+  x to the drawer's end x (v1, kept at 0x10(sp) across the relocated `jal strlen`), and the drawer's pre-draw clear
+  (0x4990c, x in 4 px units) rounds x up so it no longer eats the previous glyph's right edge (`vwf.EDITS`).
+  Checked: `work/qa/a01en/uz.png` (S77, store scene 19: left 12, down 8, circle).
 - The "行く／行かない" choice (E7.30) shows no marker: it is not in the area scripts nor as SJIS in BOOT.BIN.
   It is module text (M ids, `tools/prxtext.py`). **Choice line (session 5)**: BOOT 0x728b4(list) takes a
   NULL-terminated array of string pointers in the module (`prxtext.choices`) and draws "a / b / c" on one line under

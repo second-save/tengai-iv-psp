@@ -105,6 +105,9 @@ EDITS = {
     0x49d8c: (0x26310004, 'addiu s1, s1, 16'),
     0x49e08: (0x7c111620, 'sh s1, 0x2b8(sp)'), 0x49e0c: (0xa7a202b8, 'addu s1, s1, v0'),
     0x49e5c: (0x26310002, 'nop'),
+    # its pre-draw clear (0x4990c, x in 4 px units) rounds x up, not down: it must not eat the previous glyph's
+    # right edge when NPC talk draws one char per call
+    0x49c10: (0x24020004, 'addiu v0, v1, 3'), 0x49c14: (0x00031083, 'sra v0, v0, 2'),
     0x49e74: (0x03c01021, 'move v1, s1'),  # also return the end x in v1 (v0 stays 0: fp was always 0, v0 is 0 here)
     # choice line 0x728b4 ("a / b / c", options drawn via 0x1a968): x in px, next option at the drawn end x
     0x72964: (0x24110001, 'addiu s1, zero, 8'),
@@ -114,6 +117,12 @@ EDITS = {
     0x72a14: (0x00101880, 'move s1, v1'), 0x72a18: (0x8fa20020, 'b 0x72a88'),
     0x72a6c: (0x00101880, 'move s1, v1'), 0x72a70: (0x8fa20020, 'b 0x72a88'),
     0x72adc: (0x00000000, 'move s1, v1'), 0x72ae0: (0x02228821, 'nop'),  # separator: its jal is relocated, keep it
+    # cursor x (0x190e0e) after putc 0x1a7e4 (NPC talk types one char per call) and printf 0x1a874: the drawn end
+    # x instead of x + strlen*8; v1 is kept at 0x10(sp) across the strlen call (its jal is relocated, kept)
+    0x1a83c: (0x27a4001c, 'sh v1, 0x10(sp)'), 0x1a844: (0x00000000, 'addiu a0, sp, 0x1c'),
+    0x1a848: (0x000218c0, 'lh a0, 0x10(sp)'), 0x1a84c: (0x7c032620, 'nop'), 0x1a858: (0x00642021, 'nop'),
+    0x1a928: (0x27a40014, 'sh v1, 0x10(sp)'), 0x1a930: (0x00000000, 'addiu a0, sp, 0x14'),
+    0x1a934: (0x000218c0, 'lh a0, 0x10(sp)'), 0x1a938: (0x7c032620, 'nop'), 0x1a944: (0x00642021, 'nop'),
 }
 
 

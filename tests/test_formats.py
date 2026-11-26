@@ -91,6 +91,13 @@ class Formats(unittest.TestCase):
         files = build.read_files(ISO, ['BOOT.BIN'] + [script.prx_name(n) for n in script.AREAS])
         self.assertEqual(build.vwf.lint(files.pop('BOOT.BIN'), files), [])
 
+    def test_shipped_english(self):
+        """Every translated line passes batches.py check (codes, glossary, box) and wrapping it again changes nothing."""
+        import batches
+        self.assertEqual(batches.main(['check']), 0)
+        idx = batches.index()
+        self.assertEqual([k for k, e in idx.items() if e['en'] and batches.wrap(e, e['en']) != e['en']], [])
+
     def test_lint_choices(self):
         """A choice list that fits one line in Japanese must fit it in English; lists already too long (vertical
         menus) are only checked per option."""

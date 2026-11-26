@@ -6,6 +6,8 @@ Skill: translate-retro-game at `~/.claude/skills/translate-retro-game` (`$SKILL`
 ## Commands (run from repo root)
 - Build:    `python3 -X utf8 tools/build.py [--markers[=N]]` -> `build/tengai4_en.iso` (checks `rom.sha1` first)
 - Extract:  `python3 -X utf8 tools/script.py extract` -> `script/area_XX.csv` (keeps existing `en` cells)
+- Translate: `tools/batches.py split --only 'area_02:'` -> `work/tl/bNNN.tsv`; write `bNNN.out.tsv`; `batches.py check|merge
+  bNNN` (wraps to 352 px, fills S twins). Terms: `tools/terms.py`. Glossary `glossary.md` is binding.
 - Check:    `python3 -X utf8 tools/check.py` (rom hash + unittest; pre-commit hook via `git config core.hooksPath tools/hooks`)
 - Smoke:    `python3 -X utf8 $SKILL/scripts/emu.py build/tengai4_en.iso --out work/qa/smoke --route tools/routes/newgame.txt --smoke`
 - Warp:     `python3 -X utf8 tools/debug/warp.py --make-base` once per build, then `tools/debug/warp.py SCENE

@@ -71,7 +71,22 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     S219 (area 5 casino rules, 384 px: maybe a wider box), S36 (area 13, literal "xFF" text) and M29530 (area 13,
     literal "0xff" text): the original has typos where a `{w}` was meant; write `{w}` in English.
 
+  - **Translation started.** `tools/batches.py` (the skill's batch tool fitted to the CSVs): split/check/merge,
+    wraps English to 352 px with the VWF widths (no lone last word), S lines that repeat an event line get its
+    English without `{w}`; `test_shipped_english` gates commits. `tools/terms.py` lists recurring terms.
+    `glossary.md` seeded (cast, places, terms; Hepburn without macrons: Yuno, Zengo). **Area 1 fully translated**
+    by the controller as the pilot (b001-b005 in `work/tl/`, 598/598 lines): opening, haunted mansion, Delacroix
+    dream dungeon, New Orleans NPCs. In-game: opening and store NPC talk checked (`work/qa/pilot2`,
+    `work/qa/a01en/uz.png`).
+  - **NPC talk was monospaced** (one char per call, x += 8): fixed in `vwf.EDITS` (docs/re §Engine). Base states
+    are per build: after each build run `warp.py --make-base --iso build/tengai4_en.iso --base work/states/park_en.ppst`.
+
 ## Next
+0. User check of the area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write
+   `docs/style-reference.md` from it, `docs/translator-brief.md` (skill template) and `docs/synopsis.md` (areas are
+   not chapters: area 1 holds the prologue and the later Louisiana/Delacroix arc), and dispatch translator agents
+   area by area (`batches.py split --only 'area_02:'`). Unsure in the glossary: カルベ (Karube?), アリサ, item names
+   (グット丸 = Good Pill must match the BOOT.BIN item table).
 1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
 2. See a vertical choice menu (area 5 lists too long for one line, e.g. M70178..; or the bank 入金 / 引き出し...)
    and the area-5 tables (`日本料理店　　 $`, opening days: pointer arrays without a NULL) and measure them. Then

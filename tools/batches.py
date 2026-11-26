@@ -99,7 +99,8 @@ def wrap(entry, en):
     out = []
     for page in body.split("{w}") if paged else [body]:
         lines = []
-        for forced in page.strip().split("\\n"):
+        for forced in re.sub(r"^(\\n|\s)+|(\\n|\s)+$", "", page).split("\\n"):
+            first = len(lines)
             cur = ""
             for word in forced.split():
                 cand = word if not cur else cur + " " + word
@@ -109,7 +110,7 @@ def wrap(entry, en):
                 else:
                     cur = cand
             lines.append(cur)
-            if len(lines) > 1 and px(lines[-1]) < STUB_PX and " " in lines[-2]:  # no lone last word
+            if len(lines) - first > 1 and px(lines[-1]) < STUB_PX and " " in lines[-2]:  # no lone last word
                 head, word = lines[-2].rsplit(" ", 1)
                 if px(word + " " + lines[-1]) <= lim:
                     lines[-2:] = [head, word + " " + lines[-1]]
@@ -191,8 +192,9 @@ def problems(entry, en, terms):
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. %d")')
     jp_plain = TOKEN.sub("", jp)
+    flat = " ".join(TOKEN.sub(" ", en).split()).lower()  # wrapped lines read as one
     for jps, ens, avoid in terms:
-        if any(has_term(jp_plain, j) for j in jps) and not any(e.lower() in en.lower() for e in ens):
+        if any(has_term(jp_plain, j) for j in jps) and not any(e.lower() in flat for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]
     for jp_form, en_form in HONORIFICS.items():
@@ -282,8 +284,8 @@ def merge(new, overwrite):
                 plan[key] = wrap(r, new[key])
         for s, e in tw.items():
             key = f"{by[e]['file']}:{e}"
-            if key in plan:
-                plan[f"{by[s]['file']}:{s}"] = wrap(by[s], plan[key].replace("{w}", ""))
+            if key in new:  # from the translator's text, not the event line's wrapping
+                plan[f"{by[s]['file']}:{s}"] = wrap(by[s], new[key].replace("{w}", ""))
     changed = 0
     for path, rows, _ in docs():
         for r in rows:

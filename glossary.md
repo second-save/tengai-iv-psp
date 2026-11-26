@@ -32,7 +32,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | スカー・ウルフ | Scar Wolf | | | |
 | ユリワカ | Yuriwaka | | | |
 | デイブ | Dave | | childhood friend from the Village of the Prophecy | |
-| ドラクロア | Delacroix | | 迷宮のドラクロア = Delacroix of the Labyrinth | |
+| ドラクロア | Delacroix | | 迷宮のドラクロア = Delacroix of the Labyrinth; his "Brain Dungeon" (脳内ダンジョン) | |
+| 星夜 / セイヤ | Seiya | | Raijin's second master, polite | |
+| サネトモ | Sanetomo | | broke the seal in the prologue | |
+| サム | Sam | | kid in New Orleans; Yumemi's big brother (お兄ちゃん) in the flashback | |
+| マグー | Magoo | | kid, wrote the letter; dies later | |
+| カルベ | Karube | | Detroit; reading not confirmed, check his scenes | |
+| カスター将軍 | General Custer | | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -41,6 +47,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ジパング | Jipang | | | Zipang |
 | 予言の村 | Village of the Prophecy | | Raijin's home village | |
 | ルイジアナ | Louisiana | | | |
+| ニューオリンズ | New Orleans | | the Village of the Prophecy; "NEW ORIGINS" pun | |
+| わんぱくハウス | Rascal House | | the kids' home in New Orleans | |
+| デトロイト | Detroit | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -49,6 +58,20 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 火の一族 | Fire Clan | | | |
 | 審判の十二使徒 | Twelve Apostles of Judgment | | | |
 | ドル | dollar / $ | | "$5" or "5 dollars" | |
+| エデンの火 | Fire of Eden | | | |
+| 赤き民 | Red Folk | | Red Bear's people; their elders speak in clipped sentences | |
+| 封印の書 | Book of Seals | | | |
+| 真実の書 | Book of Truth | | | |
+| 火の紋章 | Fire Crest | | the birthmark on Raijin's shoulder | |
+| ハンターの鉄則 | Hunter's Rule | | "Hunter's Rule Number One" | |
+| 暗黒教団 | Dark Cult | | | |
+| アーロンの剣 | Sword of Aaron | | | |
+| マナの壷 | Urn of Mana | | | |
+| 炎の石版 | Flame Tablet | | | |
+| グット丸 | Good Pill | | recovery item; check against the item table (BOOT.BIN) | |
+| 合体奥義 | combo art | | | |
 
 ## Decisions from earlier batches
-- (none yet)
+- b001-b005 (area 1, translated by the controller as the pilot): お兄ちゃん said to Raijin by small kids -> "mister";
+  real brands kept (Imuraya, Akiyama Foods); menu names in NPC hints ("Settings" -> "SYS", Triangle button) must
+  match the menu translation when BOOT.BIN is done.
