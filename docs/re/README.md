@@ -75,6 +75,15 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   page, 3 lines a page (`vwf.lint` checks S lines that way). In the park scene
   (hide-and-seek, all 4 kids found) no section-0 string is read: kids use event text. Section 0 = town NPCs, shops.
 - The "行く／行かない" choice (E7.30) shows no marker: it is not in the area scripts nor as SJIS in BOOT.BIN.
+  It is module text (M ids, `tools/prxtext.py`). **Choice line (session 5)**: BOOT 0x728b4(list) takes a
+  NULL-terminated array of string pointers in the module (`prxtext.choices`) and draws "a / b / c" on one line under
+  the message (seen: shop scene 253, 買う / 売り上げ / やめる, `work/qa/shopjp/d.png`). Each option goes through 0x1a968
+  (str, x, y) -> 0x49a78; x was a column (`x = s1*8`, `s1 += strlen`), separator " / " at 0x14abcc. Options start at
+  x 8 (screen 88) and clip at the 352 px line. VWF patch (`vwf.EDITS`): 0x49a78 also returns its end x in v1 (v0
+  stays 0: its `move v0, fp` returned fp, always 0); the routine keeps x in px and puts the next option at that end
+  x. Japanese choices are 8 px tighter per separator (VWF space). Lists too long for one line in Japanese
+  (e.g. area 5 感情を捨てた　不動の心 / …) must use another (vertical) menu: not seen yet. The selected option shows
+  no colour change in headless shots, same on the JP build.
 - Relocations: `tools/relocs.py`; `build.patch_code` refuses any patch that changes a relocated word.
   Assembler: `tools/mips.py` (subset, checked against capstone by disassembly).
 - `tools/memwatch.py ... ADDR --exec` breaks when code runs (ADDR a code offset); `tools/peek.py` dumps RAM.

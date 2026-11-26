@@ -60,11 +60,23 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     Missed on purpose: ~30 jpscan hits that are code noise; "……" at area_01 0x1efc8 and "　×　"/"　＝　" in area 5
     are not reference targets (check if they show up in-game).
 
+- 2026-11-26 (session 5): **M text on screen.** All 83 area-5 scenes warped on the marker build
+  (`work/qa/a05/sheet*.png`, states `work/states/a05/N.ppst`). Shop scene 253 (talk to the shopkeeper: left 22, up
+  40, circle x3) shows `[M70088] / [M70090] / [M7009c]`. The choice line routine (BOOT 0x728b4, docs/re §Engine)
+  spaced options by byte count; now VWF-spaced (`vwf.EDITS`, checked with long English: no gaps, clip at 432).
+  `vwf.lint(boot, prxs)` checks M lines (352 px, `{x0D}` = line, `{w}` = page) and choice lists that fit one line in
+  Japanese (`prxtext.choices`, options + " / " <= 344 px); test `test_lint_choices`. A base state is per build: the
+  file table in RAM points to that ISO's sectors (a state from another build crashes on warp).
+  - Japanese lines the lint would flag if kept as they are (translate around them): S512 (area 4, 4 lines),
+    S219 (area 5 casino rules, 384 px: maybe a wider box), S36 (area 13, literal "xFF" text) and M29530 (area 13,
+    literal "0xff" text): the original has typos where a `{w}` was meant; write `{w}` in English.
+
 ## Next
 1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
-2. See an `M` marker on screen and measure the menu/choice box widths (area 5 shops: warp to scenes 238..287
-   and talk to a shopkeeper), then add M rows to the width lint. Then menu/battle text: jpscan finds many SJIS
-   runs in onmem.bin, battle.bin, battles.bin, subs.bin, syss.bin (mostly noise; not sorted yet).
+2. See a vertical choice menu (area 5 lists too long for one line, e.g. M70178..; or the bank 入金 / 引き出し...)
+   and the area-5 tables (`日本料理店　　 $`, opening days: pointer arrays without a NULL) and measure them. Then
+   menu/battle text: jpscan finds many SJIS runs in onmem.bin, battle.bin, battles.bin, subs.bin, syss.bin (mostly
+   noise; not sorted yet).
 3. Maybe a nicer custom 8x16 font later (the game's glyphs are a bit tight: "WMW").
 4. System text in BOOT.BIN (~1050 strings), onmem.bin, minigame modules; graphics survey.
 5. Glossary from the script, then translate in batches (only after the width gate).

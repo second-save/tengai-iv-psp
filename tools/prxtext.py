@@ -125,6 +125,24 @@ def strings(prx):
     return out
 
 
+def choices(prx):
+    """[[vaddr, ...]]: NULL-terminated arrays of string pointers = choice lists (BOOT 0x728b4 lays one out as
+    "a / b / c" on one line; lists too long for that in Japanese go to a vertical menu)."""
+    strs = {va for va, _ in strings(prx)}
+    at = {va: t for t, lst in refs(prx).items() if t in strs for kind, va, _ in lst if kind == 'w32'}
+    out = []
+    for va in sorted(at):
+        if va - 4 in at:
+            continue
+        run = []
+        while va in at:
+            run.append(at[va])
+            va += 4
+        if word(prx, va) == 0:
+            out.append(run)
+    return out
+
+
 def slots(prx):
     """{vaddr: size}: each string's bytes, its NUL and the NUL padding after it (up to the next string or data)."""
     base = _ph(prx)[0]

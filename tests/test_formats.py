@@ -87,9 +87,30 @@ class Formats(unittest.TestCase):
         self.assertEqual(build.vwf.width(b'i\x1b\x0fi\xff', f), 2 * w['i'] + build.vwf.NAME_PX)
 
     def test_event_lines_fit(self):
-        """Every translated event line fits the box: <= 352 px, <= 3 lines (vwf.py lists them)."""
-        boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
-        self.assertEqual(build.vwf.lint(boot), [])
+        """Every translated line fits its box: <= 352 px, <= 3 lines, choice lists on one line (vwf.py lists them)."""
+        files = build.read_files(ISO, ['BOOT.BIN'] + [script.prx_name(n) for n in script.AREAS])
+        self.assertEqual(build.vwf.lint(files.pop('BOOT.BIN'), files), [])
+
+    def test_lint_choices(self):
+        """A choice list that fits one line in Japanese must fit it in English; lists already too long (vertical
+        menus) are only checked per option."""
+        name = 'area_05_dbg.prx'
+        files = build.read_files(ISO, ['BOOT.BIN', name])
+        boot, prx = files['BOOT.BIN'], files[name]
+        strs = dict(script.prx_rows(prx))
+        fake = {i: (jp, '') for i, jp in strs.items()}
+        fake['M70088'] = (strs['M70088'], 'Buy goods from the shop ABC')    # 買う / 売り上げ / やめる: 1 line
+        fake['M70090'] = (strs['M70090'], 'Hear about the sales figures XYZ')
+        fake['M70178'] = (strs['M70178'], 'Long ' * 20)                     # in a vertical list: one option
+        fake['M70190'] = (strs['M70190'], 'Long ' * 5)                      # same list, fits
+        orig = script.load
+        try:
+            script.load = lambda n: fake if n == 'area_05.bin' else {}
+            bad = sorted((i, msg.split()[0]) for _, i, msg in build.vwf.lint(boot, {name: prx}))
+        finally:
+            script.load = orig
+        self.assertEqual([b[0] for b in bad], ['M70088', 'M70178'])
+        self.assertEqual(bad[0][1], 'choice')
 
     def test_prx_strings_move(self):
         """A longer string moves (here past the old segment end: the pool has no room); each reference (lui/lo pair

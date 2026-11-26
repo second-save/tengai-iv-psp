@@ -105,6 +105,15 @@ EDITS = {
     0x49d8c: (0x26310004, 'addiu s1, s1, 16'),
     0x49e08: (0x7c111620, 'sh s1, 0x2b8(sp)'), 0x49e0c: (0xa7a202b8, 'addu s1, s1, v0'),
     0x49e5c: (0x26310002, 'nop'),
+    0x49e74: (0x03c01021, 'move v1, s1'),  # also return the end x in v1 (v0 stays 0: fp was always 0, v0 is 0 here)
+    # choice line 0x728b4 ("a / b / c", options drawn via 0x1a968): x in px, next option at the drawn end x
+    0x72964: (0x24110001, 'addiu s1, zero, 8'),
+    0x729a4: (0x001110c0, 'move v0, s1'), 0x729fc: (0x001110c0, 'move v0, s1'),
+    0x72a54: (0x001110c0, 'move v0, s1'), 0x72ab4: (0x001110c0, 'move v0, s1'),
+    0x729bc: (0x00101880, 'move s1, v1'), 0x729c0: (0x8fa20020, 'b 0x72a88'),  # skip strlen
+    0x72a14: (0x00101880, 'move s1, v1'), 0x72a18: (0x8fa20020, 'b 0x72a88'),
+    0x72a6c: (0x00101880, 'move s1, v1'), 0x72a70: (0x8fa20020, 'b 0x72a88'),
+    0x72adc: (0x00000000, 'move s1, v1'), 0x72ae0: (0x02228821, 'nop'),  # separator: its jal is relocated, keep it
 }
 
 
@@ -150,21 +159,42 @@ def width(line, f):
     return px
 
 
-def lint(boot):
+CHOICE_PX = 344    # choice line: options start at x 8 of the same 352 px line (seen in-game, shop scene 253)
+CHOICE_SEP = b' / '  # BOOT 0x14abcc, drawn between options
+
+
+def lint(boot, prxs=None):
     """[(file, id, problem)] for every translated event or section-0 line too wide or with too many lines.
     Section 0 (S ids, drawn by 0x49a78: same 352 px clip, checked in-game on S77) pages at each {w}, 3 lines a page;
-    in events {w} is a timing mark, not a page."""
+    in events {w} is a timing mark, not a page. With prxs ({area_XX_dbg.prx: Japanese module}) M lines too: each
+    line <= 352 px ({x0D} breaks a line, {w} a page as in S), and a choice list whose Japanese fits one line must still fit it in English
+    (options + " / " <= CHOICE_PX)."""
     import glob
     import os
+    import prxtext
     import script
     f = font(bytearray(boot))
     out = []
+
+    def line(opts):
+        return sum(width(o, f) for o in opts) + width(CHOICE_SEP, f) * (len(opts) - 1)
     for p in sorted(glob.glob(os.path.join(script.SCRIPT, '*.csv'))):
-        for id_, (_, en) in script.load(os.path.basename(p).replace('.csv', '.bin')).items():
-            if not en or id_[0] not in 'ES':
+        name = os.path.basename(p).replace('.csv', '.bin')
+        tr = script.load(name)
+        prx = (prxs or {}).get(script.prx_name(name))
+        for lst in prxtext.choices(prx) if prx else []:
+            jp = [script.encode(tr.get('M%x' % va, ('', ''))[0]) for va in lst]
+            en = [script.encode(tr.get('M%x' % va, ('', ''))[1]) or j for va, j in zip(lst, jp)]
+            if line(jp) <= CHOICE_PX < line(en):
+                out.append((os.path.basename(p), 'M%x' % lst[0], 'choice line %d px > %d: %s' % (
+                    line(en), CHOICE_PX, script.decode(CHOICE_SEP.join(en)))))
+        for id_, (_, en) in tr.items():
+            if not en or id_[0] not in 'ESM':
                 continue
             enc = script.encode(en)
-            pages = enc.split(b'\xff') if id_[0] == 'S' else [enc]
+            if id_[0] == 'M':
+                enc = enc.replace(b'\r', b'\n')
+            pages = enc.split(b'\xff') if id_[0] in 'SM' else [enc]
             for page in pages:
                 lines = page.strip(b'\n\xff').split(b'\n')
                 if len(lines) > LINES:
@@ -198,7 +228,8 @@ def apply(boot):
 if __name__ == '__main__':  # vwf.py: list event lines that don't fit (exit 1 if any)
     import sys
     import build
-    bad = lint(build.read_files(build.ISO, ['BOOT.BIN'])['BOOT.BIN'])
+    files = build.read_files(build.ISO, ['BOOT.BIN'] + [build.script.prx_name(n) for n in build.script.AREAS])
+    bad = lint(files.pop('BOOT.BIN'), files)
     for row in bad:
         print('%s %s: %s' % row)
     sys.exit(1 if bad else 0)
