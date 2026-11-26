@@ -100,6 +100,14 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   name ワン・モア・都来 = "One More Try". `{x1B}\n` in shop lines is a number insert (byte 0x0A is its parameter):
   kept mid-page, never at a page end (wrap strips page-end `\n`). `prxcheck` now tries more code windows to find the
   module (area 4's first window was not unique): area 4 33 refs OK.
+- **Area 5 translated** (Arizona/Nevada: Las Vegas building game, casino, bank, market, school/letter-girl
+  sponsorship, shops, Phoenix/Tombstone, Appetit, Clinton gang, Ace = Cherry Earps; b049-b066, 1742 lines).
+  `prxcheck` area 5: 349 refs OK. Seen on screen: shop scene 253 (`work/qa/a05en/c.png`, "Buy / Sales / Leave").
+  Not yet seen: the shop schedule screen (S342-type base text + `X: Open/Off` M overlays: if the overlays are
+  drawn at JP positions they may not line up), the building price list (`Japanese rest.   $`) and the market table
+  (`%2d %3d x %2d = %5d`): space-aligned columns, VWF spaces are narrow. `{x1B}` + one parameter character
+  (`.`, `!`, `"`, `#`, `$`...) are number/name inserts: kept together. Puns adapted (Dracula "D" = "Dumpy",
+  Mu's riddles replaced where the Japanese pun can't carry, "fathead" for スマート).
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

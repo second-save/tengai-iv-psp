@@ -187,7 +187,7 @@ def problems(entry, en, terms):
     out = []
     plain = TOKEN.sub("", en)
     if bad := sorted({c for c in plain if not encodable(c) and c != "\n"}):
-        out.append(f"unencodable characters {bad}")
+        return [f"unencodable characters {bad}"]  # the width check below cannot encode them either
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en or "{" in plain or "}" in plain:
         out.append("escape sequence, tab or stray brace in the English")
     want = Counter(t for t in TOKEN.findall(jp) if t not in FREE)
