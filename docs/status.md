@@ -123,6 +123,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   War God's Descent, Yumemi taken; b094-b097, 441 lines). `prxcheck` area 9 (scene 498): its only 2 refs (the
   fortune-teller choice M2e144/M2e14c) read as non-pointers in RAM, **same on the JP ISO**: that pointer pair is
   overwritten at runtime in this scene, not a build fault.
+- **Area 10 translated** (Atlanta/TV Castle: TV Man, Dark Exercises, Tim and Dr. Brown, Magoo's death, Jenny's
+  inventions, Memphis, Madame Villa; b098-b108, 1043 lines). prxcheck area 10 (scene 583): 8 refs, 0 wrong.
+  The hidden-message puzzle (S411 letter grid + S417 arrow grid, read by following the arrows from the top left)
+  is rebuilt in English: "FIRE CLAN PUSH 3RD PILLAR FROM RIGHT" in full-width letters so the 10 columns line up
+  with the arrows. `batches.py` now accepts full-width A-Z/0-9 and the arrows. **Not seen on screen yet.**
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

@@ -142,8 +142,12 @@ def width_problems(entry, en):
     return out
 
 
+PUZZLE = set("←↑→↓。") | {chr(c) for c in range(0xFF10, 0xFF1A)} | {chr(c) for c in range(0xFF21, 0xFF3B)}
+
+
 def encodable(char):
-    return " " <= char <= "~"
+    # ASCII, plus the full-width letters/digits/arrows of the area 10 grid puzzle (16 px cells keep the columns)
+    return " " <= char <= "~" or char in PUZZLE
 # ---- end of ADAPTER ----
 
 

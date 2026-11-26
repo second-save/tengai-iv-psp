@@ -47,6 +47,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サネトモ | Sanetomo | | broke the seal in the prologue | |
 | サム | Sam | | kid in New Orleans; Yumemi's big brother (お兄ちゃん) in the flashback | |
 | マグー | Magoo | | kid, wrote the letter; dies later | |
+| ティム / ビル・ブラウン | Tim / Bill Brown | | Atlanta kid and his father, TV inventor ("Dr. Brown") | |
+| サファリ / ブルック | Safari / Brook | | TV reporters, Atlanta | |
+| アリス / テレス | Aris / Teles | | peddler brothers (Aristoteles pun) | Alice |
+| マダム・ヴィラ | Madame Villa | | | |
+| フランソワーズ | Francoise | | quoted by Madame Villa (no accent: unencodable) | |
 | カルベ | Karube | | Detroit; reading not confirmed, check his scenes | |
 | カスター将軍 | General Custer | | | |
 | ミューリエ | Muriel | | Anchorage elder's granddaughter (area 2) | |
@@ -102,6 +107,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | イーグルの翼 | Eagle Wing | | item, used on the stone stage (石舞台) to reach Yellowstone | |
 | ネコ耳ドール | Cat-Ear Doll | | item | |
 | 魔法の壷 | magic urn | | Yuriwaka's treasure (area 3) | |
+| 腰振る腕輪 | Hip-Shake Bangle | | Jenny's invention, speed | |
+| 生物平気 | Bio-Weapon | | Jenny's invention, avoids encounters (pun on 生物兵器) | |
+| 究極強靭丸 | Ultra Tough Pill | | Jenny's invention, double EXP | |
+| 思い出のカギ | Memory Key | | Magoo's keepsake | |
+| 暗黒体操 | Dark Exercises | | TV Castle; "un, deux, trois" kept French | |
 
 ## Decisions from earlier batches
 - b001-b005 (area 1, translated by the controller as the pilot): お兄ちゃん said to Raijin by small kids -> "mister";
