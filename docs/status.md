@@ -134,6 +134,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   "Mysterious Shadow", ending epilogue and "Far East of Eden" legend; b112-b113, 240 lines with reuse). Warps to
   scenes 539/543/550 run fine, but `prxcheck` finds no area_12 module in RAM there, **same on the JP ISO**:
   M19114-M19584 (act choice, final message) are unchecked until a state in the right scene exists.
+- **Area 13 translated** (PSP side story: Ace loses his mask and becomes Cherry Earps again, Fist of Fury revival;
+  Zengo as "Mister White" with Julia, Ruth and Mika in DC/Baltimore, Beast Tower, Ornis the Jet-Black; b114-b117,
+  388 lines with reuse). prxcheck area 13 (scene 671): 48 refs, 0 wrong. Puns adapted: kata-rosu -> "choked up /
+  chuck roast", kurou/crow -> "eating crow", cat/yatto -> "purr-fectly". Two stray literal "xFF"/"0xff" strings in
+  the JP (S36, M29530) dropped.
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

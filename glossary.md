@@ -51,6 +51,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サファリ / ブルック | Safari / Brook | | TV reporters, Atlanta | |
 | アリス / テレス | Aris / Teles | | peddler brothers (Aristoteles pun) | Alice |
 | マダム・ヴィラ | Madame Villa | | | |
+| チェリー・アープス | Cherry Earps | | Ace without his mask | |
+| ジュリア / ルース / ミカ | Julia / Ruth / Mika | | Zengo's wife and kids (DC); Mika lisps | |
+| ミスターホワイト | Mister White | | Zengo's disguise; 馬鹿殿様 = "Idiot Lord" | |
+| マーチン | Martin | | White House painter, "I have a dream" | |
+| 漆黒のオルニス | Ornis the Jet-Black | | Logos's servant | |
+| ビリー | Billy | | sheriff | |
 | フランソワーズ | Francoise | | quoted by Madame Villa (no accent: unencodable) | |
 | カルベ | Karube | | Detroit; reading not confirmed, check his scenes | |
 | カスター将軍 | General Custer | | | |
@@ -108,6 +114,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ネコ耳ドール | Cat-Ear Doll | | item | |
 | 魔法の壷 | magic urn | | Yuriwaka's treasure (area 3) | |
 | ヒーライフ | Heal Life | | spell, 300 HP to one ally | |
+| ジョスペル / クロック | Dispel / Clock | | spells (area 13) | |
+| 怒りの鉄拳 | Fist of Fury | | Ace's comeback move | |
+| ビース塔 | Beast Tower | | the blackened Washington Monument | |
 | 腰振る腕輪 | Hip-Shake Bangle | | Jenny's invention, speed | |
 | 生物平気 | Bio-Weapon | | Jenny's invention, avoids encounters (pun on 生物兵器) | |
 | 究極強靭丸 | Ultra Tough Pill | | Jenny's invention, double EXP | |
