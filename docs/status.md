@@ -130,6 +130,10 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   with the arrows. `batches.py` now accepts full-width A-Z/0-9 and the arrows. **Not seen on screen yet.**
 - **Area 11 translated** (New Orleans: Rascal House flashbacks, Dave's drug, Zengo leaves, Seiya joins, Yumemi's
   mind / Brain Dungeon, Delacroix; b109-b111, 340 lines with reuse). Area 11 module has no text refs (scene 631).
+- **Area 12 translated** (New York: Norma Jean, red rain, Sanetomo's four acts, Absolute God, Zengo's return as
+  "Mysterious Shadow", ending epilogue and "Far East of Eden" legend; b112-b113, 240 lines with reuse). Warps to
+  scenes 539/543/550 run fine, but `prxcheck` finds no area_12 module in RAM there, **same on the JP ISO**:
+  M19114-M19584 (act choice, final message) are unchecked until a state in the right scene exists.
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write
