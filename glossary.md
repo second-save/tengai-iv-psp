@@ -51,6 +51,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サファリ / ブルック | Safari / Brook | | TV reporters, Atlanta | |
 | アリス / テレス | Aris / Teles | | peddler brothers (Aristoteles pun) | Alice |
 | マダム・ヴィラ | Madame Villa | | | |
+| ジョン / スチュワート / シンシア | John / Stewart / Cynthia | | Salt Lake City; Cynthia = picture-book girl | |
+| プップクプー | Pip-Pip-Poo | | picture-book devil, ends lines "-poo" | |
+| アダム | Adam | | Eden guardian, broken speech ("Me, Adam!") | |
+| アリトー | Alito | | prophet who moves into the Las Vegas villa | |
+| クリス / ドロシー | Chris / Dorothy | | Salt Lake shop; 赤ピース/青ピース = Red/Blue Piece | |
 | チェリー・アープス | Cherry Earps | | Ace without his mask | |
 | ジュリア / ルース / ミカ | Julia / Ruth / Mika | | Zengo's wife and kids (DC); Mika lisps | |
 | ミスターホワイト | Mister White | | Zengo's disguise; 馬鹿殿様 = "Idiot Lord" | |

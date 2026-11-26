@@ -140,12 +140,18 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   chuck roast", kurou/crow -> "eating crow", cat/yatto -> "purr-fectly". Two stray literal "xFF"/"0xff" strings in
   the JP (S36, M29530) dropped.
 
+- **Area 14 translated** (Salt Lake City picture-book story: John's blue disease, Stewart's magic paint, the
+  painted girl {x1B}{x0F}, Cynthia and Pip-Pip-Poo; Adam and the Vimana; Karube's invitation; b118-b123, 613
+  lines with reuse). **The whole event/area script is now translated: 12,517 of 12,517.** prxcheck area 14 (scene
+  645): 5 refs "wrong" (M2cab8-M2e068), **same on the JP ISO**: the module is matched at another address in that
+  scene, not a build fault.
+
 ## Next
-0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write
-   `docs/style-reference.md` from it, `docs/translator-brief.md` (skill template) and `docs/synopsis.md` (areas are
-   not chapters: area 1 holds the prologue and the later Louisiana/Delacroix arc), and dispatch translator agents
-   area by area (`batches.py split --only 'area_02:'`). Unsure in the glossary: カルベ (Karube?), アリサ, item names
-   (グット丸 = Good Pill must match the BOOT.BIN item table).
+0. User's bigger playtest of the full script (asked for after the area-1 rewrite). Then a whole-script
+   consistency pass (names/spells across areas, repeated E/S twins), `docs/style-reference.md`, `docs/synopsis.md`.
+   Unsure in the glossary: カルベ (Karube?), item names (グット丸 = Good Pill must match the BOOT.BIN item table),
+   spell names vs the BOOT.BIN spell table. Not seen on screen: area 10 puzzle grid (S411/S417), area 5 tables,
+   painted girl's name lines in area 14 (E13.25/E19.16 split "My name is" / "...that's me!" around the name).
 1. Name scenes per area and write the "regen all states" command (warp every scene, save a state each).
 2. See a vertical choice menu (area 5 lists too long for one line, e.g. M70178..; or the bank 入金 / 引き出し...)
    and the area-5 tables (`日本料理店　　 $`, opening days: pointer arrays without a NULL) and measure them. Then
