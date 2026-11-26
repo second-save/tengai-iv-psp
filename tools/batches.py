@@ -4,6 +4,8 @@
     python3 -X utf8 tools/batches.py check [bNNN ...]   a batch's .out.tsv; with no batch, all shipped English
     python3 -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, wrap, then write the English into script/
     python3 -X utf8 tools/batches.py wrap "English"     the lines merge would make (pixel widths, VWF font)
+    python3 -X utf8 tools/batches.py reuse bNNN ...      out.tsv from earlier batches' same-JP lines; prints the rest
+                                                          (their English goes in bNNN.add.tsv)
 
 Adapted from the skill's assets/batches.py. Script: script/area_XX.csv (id, jp, en). Batch TSV: id, speaker, form,
 limit, JP; `--only` keeps ids matching REGEX as "area_01:E7\\." etc. Output: work/tl/bNNN.out.tsv, id<TAB>English.
@@ -260,15 +262,38 @@ def split(size, only=None):
     print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
 
 
+def reuse(batch):
+    """Writes bNNN.out.tsv with the lines whose JP an earlier batch already translated (letters and other text
+    repeat across areas), and prints the rest: their English goes in bNNN.add.tsv."""
+    known = {}
+    for p in existing():
+        out = TL / f"{p.stem}.out.tsv"
+        if p.stem != batch and out.exists():
+            en = {r[0]: "\t".join(r[1:]) for r in read_tsv(out)}
+            for r in read_tsv(p):
+                if r[0] in en:
+                    known.setdefault(r[4], en[r[0]])
+    have, todo = [], []
+    for r in read_tsv(TL / f"{batch}.tsv"):
+        (have if r[4] in known else todo).append(r)
+    (TL / f"{batch}.out.tsv").write_text("".join(f"{r[0]}\t{known[r[4]]}\n" for r in have), encoding="utf-8",
+                                         newline="\n")
+    print(f"{batch}: {len(have)} reused, {len(todo)} to translate")
+    for r in todo:
+        print(f"{r[0].split(':')[1]}\t{r[4]}")
+
+
 def check_batch(batch, entries, terms):
     want = [r[0] for r in read_tsv(TL / f"{batch}.tsv")]
-    rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(TL / f"{batch}.out.tsv")]
+    rows = [(r[0], "\t".join(r[1:])) for f in (f"{batch}.out.tsv", f"{batch}.add.tsv") if (TL / f).exists()
+            for r in read_tsv(TL / f)]
+    got = [r[0] for r in rows]
+    rows.sort(key=lambda r: want.index(r[0]) if r[0] in want else len(want))
     bad = []
-    if [r[0] for r in rows] != want:
-        got = [r[0] for r in rows]
+    if sorted(got) != sorted(want):
         dup = sorted(i for i, c in Counter(got).items() if c > 1)
         bad.append(f"ids differ: missing {sorted(set(want) - set(got))[:8]} extra {sorted(set(got) - set(want))[:8]} "
-                   f"duplicate {dup[:8]} (order must match too)")
+                   f"duplicate {dup[:8]}")
     for eid, en in rows:
         if eid in entries:
             bad += [f"{eid}: {p}: {en!r}" for p in problems(entries[eid], en, terms)]
@@ -314,6 +339,10 @@ def main(argv):
     if cmd == "split":
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500,
                      args[args.index("--only") + 1] if "--only" in args else None)
+    if cmd == "reuse":
+        for b in args:
+            reuse(b)
+        return 0
     if cmd == "wrap":
         print(wrap({"id": "E", "jp": ""}, args[0]).replace("\\n", "\n"))
         return 0

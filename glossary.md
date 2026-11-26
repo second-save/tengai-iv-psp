@@ -52,6 +52,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ミューリエ | Muriel | | Anchorage elder's granddaughter (area 2) | |
 | 純銀のブリザード | Sterling Blizzard | | monster ruling Alaska, Ice Palace (アイスパレス) | |
 | アン / ジェニー / アリサ / キャンディ | Ann / Jenny / Alisa / Candy | | letter/gift girls ("Dear Mr. Raijin"); Candy = idol singer | Arisa |
+| チーフ・ブル | Chief Bull | | Seattle chief; broken speech, catchphrase わたしたちウソつかない "We no tell lies!" | |
+| ロウ・ドッグ | Low Dog | | Yuno's childhood friend, now works for the whites ("Dog the Cleaner") | |
+| キャンディ | Candy | | idol singer, Dark Cult; キャンディタウン = Candy Town | |
 | フレアフォックス | Flare Fox | | night monster near Anchorage, spirit type (swords don't work) | |
 | 都来 | Torai | | arms dealer from San Francisco, brash; calls Raijin アニキ "boss". Reading not confirmed | |
 | デナリ | Denali | | legendary buffalo, sealed in ice (area 2) | |
@@ -69,6 +72,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | デトロイト | Detroit | | | |
 | アンカレッジ | Anchorage | | Alaskan fishing village, area 2 | |
 | アラスカ | Alaska | | | |
+| シアトル | Seattle | | Red Folk village in Montana (game geography) | |
+| イエローストーン | Yellowstone | | Yuno's home | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -94,6 +99,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 狩人のスーツ / 狩人のナイフ | Hunter's Suit / Hunter's Knife | | items (check item table) | |
 | 魔法銃 | magic gun | | | |
 | 北の民 | Northern Folk | | Alaska natives | |
+| イーグルの翼 | Eagle Wing | | item, used on the stone stage (石舞台) to reach Yellowstone | |
+| ネコ耳ドール | Cat-Ear Doll | | item | |
+| 魔法の壷 | magic urn | | Yuriwaka's treasure (area 3) | |
 
 ## Decisions from earlier batches
 - b001-b005 (area 1, translated by the controller as the pilot): お兄ちゃん said to Raijin by small kids -> "mister";

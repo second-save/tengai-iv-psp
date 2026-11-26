@@ -90,6 +90,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   Ann/Jenny/Alisa letters, fortune-teller prophecies; b006-b013, 817 lines with S twins). New glossary names (Muriel,
   Sterling Blizzard, Denali, Torai [reading unconfirmed], Flare Fox, letter girls, Zengo Shogetsuin). `prxcheck` on
   area 2: refs OK. Not seen on screen (warp to scene 29: NPC talk did not trigger).
+- **Area 3 translated** (Montana/Oregon: Seattle, Yuno joins, Candy and Candy Town, Portland, Manto at Lake Tahoe,
+  Skull Tank; b014-b028, 1516 lines with twins). `batches.py reuse bNNN` fills lines whose JP an earlier batch
+  translated (the Ann/Jenny/Alisa letters repeat in 8 areas) and prints the rest; new English goes in
+  `bNNN.add.tsv` (check/merge read both). `prxcheck` area 3: 74 refs OK. Puns adapted, not kept literally (Zengo's
+  ゲイ/芸 = "gay" in the old sense; Manto's ござる/猿 = "presume"/"primate"; shiritori = stuck on X).
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write
