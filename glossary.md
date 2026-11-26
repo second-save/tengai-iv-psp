@@ -36,7 +36,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 雷神 | Raijin | | hero, apprentice monster hunter (らいじん) | |
 | 夢見 | Yumemi | | calls Raijin にいさん "big brother" | |
 | 夕能 | Yuno | | ゆうのう; speaks of herself as "Yuno" | Yunou / Yuuno |
-| 禅剛 | Zengo | | ぜんごう; samurai speech | Zengou |
+| 禅剛 | Zengo | | ぜんごう; samurai speech; full name 小月院禅剛 = Zengo Shogetsuin (ties to the 西向く士 month rhyme) | Zengou |
 | エース | Ace | | | |
 | レッド・ベア | Red Bear | | Raijin's teacher, famous monster hunter | |
 | スカー・ウルフ | Scar Wolf | | | |
@@ -49,6 +49,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マグー | Magoo | | kid, wrote the letter; dies later | |
 | カルベ | Karube | | Detroit; reading not confirmed, check his scenes | |
 | カスター将軍 | General Custer | | | |
+| ミューリエ | Muriel | | Anchorage elder's granddaughter (area 2) | |
+| 純銀のブリザード | Sterling Blizzard | | monster ruling Alaska, Ice Palace (アイスパレス) | |
+| アン / ジェニー / アリサ / キャンディ | Ann / Jenny / Alisa / Candy | | letter/gift girls ("Dear Mr. Raijin"); Candy = idol singer | Arisa |
+| フレアフォックス | Flare Fox | | night monster near Anchorage, spirit type (swords don't work) | |
+| 都来 | Torai | | arms dealer from San Francisco, brash; calls Raijin アニキ "boss". Reading not confirmed | |
+| デナリ | Denali | | legendary buffalo, sealed in ice (area 2) | |
+| アシモト | Mr. Ashimoto | | stingy Jipang merchant, "ござんす" -> old-timey peddler talk | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -60,6 +67,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ニューオリンズ | New Orleans | | the Village of the Prophecy; "NEW ORIGINS" pun | |
 | わんぱくハウス | Rascal House | | the kids' home in New Orleans | |
 | デトロイト | Detroit | | | |
+| アンカレッジ | Anchorage | | Alaskan fishing village, area 2 | |
+| アラスカ | Alaska | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -80,6 +89,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 炎の石版 | Flame Tablet | | | |
 | グット丸 | Good Pill | | recovery item; check against the item table (BOOT.BIN) | |
 | 合体奥義 | combo art | | | |
+| 奥義 | art | | 奥義『雷鳴波』 = the art "Thunder Wave" | |
+| 雪割り草 / 雪割り桜 | Snowdrop / Snow Cherry | | Alaskan flowers, items (check item table) | |
+| 狩人のスーツ / 狩人のナイフ | Hunter's Suit / Hunter's Knife | | items (check item table) | |
+| 魔法銃 | magic gun | | | |
+| 北の民 | Northern Folk | | Alaska natives | |
 
 ## Decisions from earlier batches
 - b001-b005 (area 1, translated by the controller as the pilot): お兄ちゃん said to Raijin by small kids -> "mister";

@@ -86,6 +86,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     list the patterns (name -> "you", fewer "right?", no "Then" filler, fewer ellipses, restructure freely). The
     batch glossary check no longer requires character names in the English (it pushed the third-person lines).
 
+- 2026-11-27 (session 6): **Area 2 translated** (Alaska: Anchorage, Fairbanks, Nome, Ice Palace, Red Bear's death,
+  Ann/Jenny/Alisa letters, fortune-teller prophecies; b006-b013, 817 lines with S twins). New glossary names (Muriel,
+  Sterling Blizzard, Denali, Torai [reading unconfirmed], Flare Fox, letter girls, Zengo Shogetsuin). `prxcheck` on
+  area 2: refs OK. Not seen on screen (warp to scene 29: NPC talk did not trigger).
+
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write
    `docs/style-reference.md` from it, `docs/translator-brief.md` (skill template) and `docs/synopsis.md` (areas are
