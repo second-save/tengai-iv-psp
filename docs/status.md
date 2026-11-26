@@ -128,6 +128,8 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   The hidden-message puzzle (S411 letter grid + S417 arrow grid, read by following the arrows from the top left)
   is rebuilt in English: "FIRE CLAN PUSH 3RD PILLAR FROM RIGHT" in full-width letters so the 10 columns line up
   with the arrows. `batches.py` now accepts full-width A-Z/0-9 and the arrows. **Not seen on screen yet.**
+- **Area 11 translated** (New Orleans: Rascal House flashbacks, Dave's drug, Zengo leaves, Seiya joins, Yumemi's
+  mind / Brain Dungeon, Delacroix; b109-b111, 340 lines with reuse). Area 11 module has no text refs (scene 631).
 
 ## Next
 0. User re-check of the rewritten area-1 pilot in-game (voices: Zengo, Yuno, kids, Red Bear). Then write

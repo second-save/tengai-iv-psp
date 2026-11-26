@@ -107,6 +107,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | イーグルの翼 | Eagle Wing | | item, used on the stone stage (石舞台) to reach Yellowstone | |
 | ネコ耳ドール | Cat-Ear Doll | | item | |
 | 魔法の壷 | magic urn | | Yuriwaka's treasure (area 3) | |
+| ヒーライフ | Heal Life | | spell, 300 HP to one ally | |
 | 腰振る腕輪 | Hip-Shake Bangle | | Jenny's invention, speed | |
 | 生物平気 | Bio-Weapon | | Jenny's invention, avoids encounters (pun on 生物兵器) | |
 | 究極強靭丸 | Ultra Tough Pill | | Jenny's invention, double EXP | |
