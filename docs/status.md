@@ -176,8 +176,13 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    save via warps, menus, battles or fleeing. Natural replay from the save (user: "loaded the save and walked
    through"): `work/play/nat` (EN) and the same inputs on JP (`work/play/jpn` + `tools/debug/poke.py` with
    `log.tsv` routes) stay frame-identical up to the parlor-side storage room (scene 5, chest, stair hole); the
-   "pitch black" event E103 and the candelabra pickup not triggered yet. Next: the user's exact route from the save (or a state before the
-   mansion exit), and the JP ISO on Batocera at the same spot.
+   "pitch black" event E103 and the candelabra pickup not triggered yet. 2026-11-27: full natural run from the
+   0:07:38 save (slot 2) on EN, `work/play/sav2`: E103 fires walking RIGHT into the stair hole from its top-left
+   corner; candle = parlor right table, examined from its left side facing right (from above: nothing); party wiped
+   once in the rune room (revive in the hall, S118); coffin E126, exit, eyes cutscene, Red Bear, altar, pinky-promise
+   picture, control back: NO ghost layer, no stuck picture. States: `work/states/en_pitchblack|en_candle|
+   en_basement|en_passedout|en_eek_natural.ppst`. Not reproduced; the user is replaying from a new game on the Mac
+   to catch it with save states.
 -1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
    kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
