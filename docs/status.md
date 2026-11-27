@@ -173,7 +173,10 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    never hidden; later their stale texture address holds sec 150 ("I LOVE RIZING"), drawn over the altar scene while
    the dialogue goes on (not a hang). RAM code/strings/module match today's build (not an old-build state). Copying my
    RAM into theirs (module .bss, 0x18f000-0x193000, sprite table) does not clear it; nothing reproduces from their
-   save via warps, menus, battles or fleeing. Next: the user's exact route from the save (or a state before the
+   save via warps, menus, battles or fleeing. Natural replay from the save (user: "loaded the save and walked
+   through"): `work/play/nat` (EN) and the same inputs on JP (`work/play/jpn` + `tools/debug/poke.py` with
+   `log.tsv` routes) stay frame-identical up to the parlor-side storage room (scene 5, chest, stair hole); the
+   "pitch black" event E103 and the candelabra pickup not triggered yet. Next: the user's exact route from the save (or a state before the
    mansion exit), and the JP ISO on Batocera at the same spot.
 -1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
