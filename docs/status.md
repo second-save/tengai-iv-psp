@@ -146,7 +146,26 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   645): 5 refs "wrong" (M2cab8-M2e068), **same on the JP ISO**: the module is matched at another address in that
   scene, not a build fault.
 
+- 2026-11-27 (session 7): **menus and battles.**
+  - BOOT.BIN text in `script/boot.csv` (`B<vaddr>`, 1992 strings: equipment, items, spells, arts, key items,
+    menu help/labels, places, warp list, guild, field/battle messages, enemies, action table, debug, staff roll).
+    Translated: everything but the staff roll (1775/1992). `tools/boottl.py todo|merge|check|uses`; widths per
+    table (widest Japanese of the same role; equipment name column measured 96 px). Build moves strings and
+    re-points every reference (`prxtext` on BOOT.BIN, `script.BOOT_OPTS`); test `test_boot_strings_move`.
+  - Graphics: onmem.bin section 3 holds the Japanese menu/battle art (menu tabs and sub-buttons, battle commands,
+    HUD names, status/element badges, ATK/DEF/SPD, status-screen banners). `tools/gfxmenu.py` redraws them into
+    `gfx/en/`, the build re-compresses them into the same slots (`tools/lz.py`, `tools/tex.py`, `tools/png.py`).
+  - Seen in-game (cold boot, `tools/debug/poke.py 0x192ad8=01` opens the field menu even in the prologue): all
+    menu tabs, equipment, AI and system settings, status page, HUD, battle message bar ("Raijin's attack fell").
+  - Story renames to fit the 96 px item column: Come Back, Hip Shaker, Heaven's Wrath (glossary updated).
+
 ## Next
+-1. Open from session 7: (a) battle command bar not seen in-game: warped prologue Raijin gets no turns (same on
+   the JP ISO; scene 49 altar fight, `work/states/battle49_pre.ppst`); needs a save with a playable party.
+   (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
+   kanji the font lacks). (c) Title logo (onmem 01_14, 03_05) left Japanese: ask the user. (d) Item list, shop,
+   magic and arts lists not seen with contents (prologue inventory is empty). (e) "御用" on battle.bin lanterns
+   left as a prop.
 0. User's bigger playtest of the full script (asked for after the area-1 rewrite). Then a whole-script
    consistency pass (names/spells across areas, repeated E/S twins), `docs/style-reference.md`, `docs/synopsis.md`.
    Unsure in the glossary: カルベ (Karube?), item names (グット丸 = Good Pill must match the BOOT.BIN item table),

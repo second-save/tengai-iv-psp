@@ -102,6 +102,20 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   misplaced write: ours goes to 0x1a998. What 0x160 is exactly (bytes per message, or the 352 px line width) is not
   proven yet; the bumps boot fine with 70-char markers.
 
+## BOOT.BIN text and graphics (session 7)
+- BOOT.BIN strings are relocation targets like module text (`prxtext`, `script.BOOT_OPTS`): 6 LO16s keep their
+  base register across jumps (all .bss); 4 LO16s at 0x5c73c/0x5c744/0x60c40/0x60c48 form callback addresses
+  (0xaabc/0xaaec) with a `lui v0, 1` the nearest-lui search misses: skipped. The loader's own HI16->next-LO16
+  pairing confirms every other text reference. Tables: items (name, desc), spells (abbr, name, desc; base
+  0x1227fc, 24 bytes; abbr only feeds an existence check at 0x71568), arts (name, desc).
+- Field menu: active while byte 0x192ad8 > 0 (handler table 0x125184). Spell getter 0x2959c.
+- LZ (decoder 0x54c4c, `tools/lz.py`): flag byte, 8 items low bit first; 0 = literal; token 0LLLLLdd dddddddd
+  (len+3, dist 10 bits), 10LLdddd (len+2, dist+1), 11nnnnnn (n+8 raw bytes), 0xff end.
+- Texture packs (onmem.bin, battle.bin sections): 12-byte entries (off, stored, raw), stored != raw = LZ. Texture:
+  32-byte header (`tools/tex.py`), CLUT at +0x20 (8888 or 5551), CLUT4/CLUT8, swizzled 16x8, stored width at
+  +0x18. onmem stays compressed in RAM and is unpacked at boot (cold boot after editing it). onmem section 3 =
+  the menu/battle UI art; battle.bin = spell/art effects; battles/subs/syss.bin = audio.
+
 ## Boot route
 - Title: cursor starts on CONTINUE; `up` then `circle` = NEW GAME. `tools/routes/` holds the route;
   `play.py work/play/mt --route` replays to the first dialogue (~frame 4300).
