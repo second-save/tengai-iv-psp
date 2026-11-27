@@ -105,7 +105,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 火の紋章 | Fire Crest | | the birthmark on Raijin's shoulder | |
 | ハンターの鉄則 | Hunter's Rule | | "Hunter's Rule Number One" | |
 | 暗黒教団 | Dark Cult | | | |
-| アーロンの剣 | Sword of Aaron | | | |
+| アーロンの剣 | Sword of Aaron | | item/menu name (BOOT.BIN, 96 px column): "Aaron's Sword" | |
 | マナの壷 | Urn of Mana | | | |
 | 炎の石版 | Flame Tablet | | | |
 | グット丸 | Good Pill | | recovery item; check against the item table (BOOT.BIN) | |
@@ -122,7 +122,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ジョスペル / クロック | Dispel / Clock | | spells (area 13) | |
 | 怒りの鉄拳 | Fist of Fury | | Ace's comeback move | |
 | ビース塔 | Beast Tower | | the blackened Washington Monument | |
-| 腰振る腕輪 | Hip-Shake Bangle | | Jenny's invention, speed | |
+| 腰振る腕輪 | Hip Shaker | | Jenny's invention, speed (fits the 96 px item column) | Hip-Shake Bangle |
+| カムカムバク | Come Back | | revive item | Come Come Back |
+| 天空の怒り | Heaven's Wrath | | art | Wrath of the Heavens |
 | 生物平気 | Bio-Weapon | | Jenny's invention, avoids encounters (pun on 生物兵器) | |
 | 究極強靭丸 | Ultra Tough Pill | | Jenny's invention, double EXP | |
 | 思い出のカギ | Memory Key | | Magoo's keepsake | |

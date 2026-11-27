@@ -139,27 +139,24 @@ class Formats(unittest.TestCase):
                 self.assertEqual(new[base + to[0]:new.index(b'\0', base + to[0])], want, hex(at))
 
     def test_boot_strings_move(self):
-        """Every BOOT.BIN string replaced by a longer marker: each reference (pointer word or lui/lo pair, the
-        chained tails included) reaches its own marker, and a chained head still runs on into its tail."""
+        """Every BOOT.BIN string replaced by a longer marker: each reference (pointer word or lui/lo pair) reaches
+        its own marker; the skipped LO16s (two callbacks) keep their instruction."""
         import prxtext
         boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
-        opts = dict(unresolved_ok=script.BOOT_UNRESOLVED, keep=script.BOOT_KEEP)
-        old = dict(prxtext.strings(boot, **opts))
-        nxt = prxtext.chains(boot, **opts)
+        o = script.BOOT_OPTS
+        old = dict(prxtext.strings(boot, **o))
         mark = {v: b'<%x:%s>' % (v, b'x' * (len(b) // 2)) for v, b in old.items()}
-        new = prxtext.apply(boot, mark, **opts)
-        refs_old, refs_new = prxtext._refs(boot, opts['unresolved_ok']), prxtext._refs(new, opts['unresolved_ok'])
+        new = prxtext.apply(boot, mark, **o)
+        refs_old = prxtext._refs(boot, o['unresolved_ok'], o['false_lo'])
+        refs_new = prxtext._refs(new, o['unresolved_ok'], o['false_lo'])
         site = {a: t for t, lst in refs_new.items() for _, a, _ in lst}
         base = prxtext._ph(new)[0]
-        self.assertEqual(len(nxt), 2)
         for v in old:
-            want, w = mark[v], v
-            while w in nxt:  # a head runs on into its tail
-                w = nxt[w]
-                want += mark[w]
             for _, at, _ in refs_old[v]:
                 t = site[at]
-                self.assertEqual(new[base + t:new.index(b'\0', base + t)], want, hex(at))
+                self.assertEqual(new[base + t:new.index(b'\0', base + t)], mark[v], hex(at))
+        for va in o['false_lo'] + (0x5c724, 0x60c28):
+            self.assertEqual(prxtext.word(new, va), prxtext.word(boot, va), hex(va))
 
     def test_lz_roundtrip(self):
         import lz

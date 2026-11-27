@@ -1,914 +1,910 @@
 id,jp,en
-B11e014,見習い,
-B11e01c,Ｃ級,
-B11e024,Ｂ級,
-B11e02c,Ａ級,
-B11e034,超Ａ級,
-B11e03c,伝説の魔物,
-B11e060,アン,
-B11e068,ジェニー,
-B11e074,アリサ,
-B11e07c,ぴきぴきっ,
-B11e088,へろへろー,
-B11e094,ほげほげー,
-B11e0a0,めけめけー,
-B11e0ac,ぐげごばー,
-B11e0b8,ぬぺぬぺっ,
-B11e0c4,はぐはぐっ,
-B11e0f0,（未登録）,
-B11e52c,%sに　かかっていた{x0D}毒の効果が　消えました。,
-B11e558,%sに　かかっていた{x0D}酸の効果が　消えました。,
-B11e584,%sの風邪が　治りました。,
-B11e5a0,必殺のツボの効果！{x0D}%sのＨＰが　１になってしまいました。,
-B11e5fc,悶黄パンチ,
-B11e608,防御を忘れて攻めてしまうグローブ,
-B11e62c,ウッド棒,
-B11e638,あすなろの木で出来た棒,
-B11e650,アイアン棒,
-B11e65c,ウッド棒よりも攻撃力が高い鉄の棒,
-B11e680,狩人のナイフ,
-B11e690,北の民・ミューリエがくれたナイフ,
-B11e6b4,北の青剣,
-B11e6c0,刀身が青く塗られた北の民の工芸品,
-B11e6e4,氷河の剣,
-B11e6f0,氷河をも砕くことが出来る強力な剣,
-B11e714,ライトソード,
-B11e724,使う者の精神の力により光を放つ剣,
-B11e748,スターナイフ,
-B11e758,柄の部分に希望の星が描かれた小刀,
-B11e77c,ＢＩＧナイフ,
-B11e78c,食事用のナイフによく似た大型の剣,
-B11e7b0,ヒートソード,
-B11e7c0,熱き心に呼応して敵を切り裂く剣,
-B11e7e0,ボーンナイフ,
-B11e7f0,獣の骨によって装飾を施された剣,
-B11e810,三角の鋭剣,
-B11e81c,流れるように攻撃できる細身の剣,
-B11e83c,聖剣　百合若,
-B11e84c,伝説の火の勇者・百合若の聖剣,
-B11e86c,白銀の剣,
-B11e878,魔を打ち払う力を持った聖剣,
-B11e894,ペンソード,
-B11e8a0,ペンと剣の強さを兼ね備えた剣,
-B11e8c0,アーロンの剣,
-B11e8d0,赤き民が守る３つの秘宝のひとつ,
-B11e8f0,月影の剣,
-B11e8fc,月の力を秘めた剣,
-B11e910,戦士の斧,
-B11e91c,赤き民の戦士だけが持てる斧,
-B11e938,精霊弓,
-B11e940,風の精霊に祝福された弓,
-B11e958,妖狐の斧,
-B11e964,千年生きた妖狐の力が込められた斧,
-B11e988,白鹿の弓,
-B11e994,白鹿の毛が弦に織り込まれた弓,
-B11e9b4,獣王の斧,
-B11e9c0,百獣の魂を宿し攻撃力の上がった斧,
-B11e9e4,試練の斧,
-B11e9f0,赤き民の試練の儀式に使われる斧,
-B11ea10,鬼百合の弓,
-B11ea1c,最強の女戦士に与えられる弓,
-B11ea38,マチュムシュ,
-B11ea48,古代東方より伝わりし秘斧,
-B11ea64,義経の弓,
-B11ea70,火の一族最高の女戦士の武器,
-B11ea8c,モゾウ刀,
-B11ea98,おみやげ用に作られた偽物の剣,
-B11eab8,くされ鎌,
-B11eac4,刃は錆び、柄は腐っている鎌,
-B11eae0,帝釈剣　虎,
-B11eaec,東方のシヴァ・マタに伝わる名刀,
-B11eb0c,贋作　村正,
-B11eb18,刀身に『贋作』と銘の打たれた刀,
-B11eb38,大山鳴動剣,
-B11eb44,東方の諺によって名付けられた剣,
-B11eb64,腹切ソード,
-B11eb70,侍の憧れ・ハラキリの称号を持つ剣,
-B11eb94,への字ソード,
-B11eba4,歌舞伎役者の口をかたどった剣,
-B11ebc4,卒塔婆ソード,
-B11ebd4,ありがたい経文が書かれた剣,
-B11ebf0,肉切り包丁,
-B11ebfc,伝説の名刀ムラサマを鍛えたらしい,
-B11ec20,銀のロザリオ,
-B11ec30,魔を打ち払う純銀製のロザリオ,
-B11ec50,白銀のダーツ,
-B11ec60,祈りを込めて放つダーツの矢,
-B11ec7c,プラチナの杖,
-B11ec8c,持った者の魔力を上げる不思議な杖,
-B11ecb0,聖ブーメラン,
-B11ecc0,神に祝福された小型のブーメラン,
-B11ece0,光の輪具,
-B11ecec,闇を切り裂くチャクラム,
-B11ed04,聖神の刃,
-B11ed10,聖神の精神力が結晶化された刃,
-B11ed30,夢見の小柄,
-B11ed3c,魔力が大幅に上昇する退魔刀,
-B11ed58,ネイクドガン,
-B11ed68,むき出しにされた抜き身の銃,
-B11ed84,立派なガン,
-B11ed90,威力よりも見た目が重視された銃,
-B11edb0,ＧＡガン,
-B11edbc,グレイト・エースと刻印された銃,
-B11eddc,ビリミリ銃,
-B11ede8,多重に撃てるベストセラーの銃,
-B11ee08,ビックガン,
-B11ee14,サイズも威力もビックな銃,
-B11ee30,スーパーガン,
-B11ee40,スーパースターのために作られた銃,
-B11ee64,バンテージ,
-B11ee70,戦う男たちが手に巻く布,
-B11ee88,炎のグローブ,
-B11ee98,心の炎を拳に宿らせるグローブ,
-B11eeb8,Ｎ．Ｃソード,
-B11eec8,北十字星の力を宿した剣,
-B11eee0,七星剣,
-B11eee8,北斗七星の力を宿した剣,
-B11ef00,忍者ブレード,
-B11ef10,ジパングの忍者が使用する刀,
-B11ef2c,馬鹿の腹巻,
-B11ef38,防御力は高いが攻撃の事を忘れた服,
-B11ef5c,狩人のスーツ,
-B11ef6c,魔物ハンターの標準的な装備品,
-B11ef8c,北の防寒着,
-B11ef98,アザラシの皮で作られた防寒着,
-B11efb8,漁師の着流し,
-B11efc8,ジパングの遊び人が着る戦闘服,
-B11efe8,星の革ジャン,
-B11eff8,アメリカ国旗をデザインした革服,
-B11f018,鋼鉄の胸当て,
-B11f028,鋼鉄によって防御力を高めた胸当て,
-B11f04c,稲妻アーマー,
-B11f05c,稲妻の力によって攻撃力も上昇,
-B11f07c,青燕アーマー,
-B11f08c,飛ぶように素早く動ける鎧,
-B11f0a8,炎の革ジャン,
-B11f0b8,燃える炎が描かれた革ジャン,
-B11f0d4,英雄アーマー,
-B11f0e4,英雄のために作られた鎧,
-B11f0fc,聖鎧　百合若,
-B11f10c,伝説の火の勇者・百合若の聖鎧,
-B11f12c,真炎アーマー,
-B11f13c,心に正義の炎を燃やす者が着る鎧,
-B11f15c,月影の胴,
-B11f168,月の力を秘めた胴,
-B11f17c,貫頭衣,
-B11f184,頭からかぶって着るシンプルな服,
-B11f1a4,桃色ドレス,
-B11f1b0,スリットの入った動きやすいドレス,
-B11f1d4,ＢＩＧ子供服,
-B11f1e4,デザインは子供だがサイズは大人用,
-B11f208,山蝶ポンチョ,
-B11f218,蝶の柄をあしらったポンチョ,
-B11f234,絹の貫頭衣,
-B11f240,魔法の絹で織り上げた貫頭衣,
-B11f25c,偶像の衣装,
-B11f268,アイドルが着る派手な衣装,
-B11f284,獣似人衣,
-B11f290,宮廷につかえし女戦士の服,
-B11f2ac,舞闘ドレス,
-B11f2b8,ジパングの舞闘家オクニの服,
-B11f2d4,おやじの紋付,
-B11f2e4,家紋ではなく指紋が付いた着物,
-B11f304,鉄人の作務衣,
-B11f314,サイズが２８号の作務衣,
-B11f32c,白装束,
-B11f334,ハラキリを得意とする侍の礼服,
-B11f354,風天の鎧,
-B11f360,流れ者・寅の鎧。素早さが上がる,
-B11f380,紺屋の白袴,
-B11f38c,あなた色に染まる服,
-B11f3a0,カツオブシ鎧,
-B11f3b0,勝つ男武士と背中に書かれた鎧,
-B11f3d0,ショーグン鎧,
-B11f3e0,ジパング最高のサムライが着る鎧,
-B11f400,白のショール,
-B11f410,レース編みの白い肩掛け,
-B11f428,つぼみの衣装,
-B11f438,花のつぼみをあしらった衣装,
-B11f454,花柄ショール,
-B11f464,ハイビスカスの花模様の肩掛け,
-B11f484,哀悼の黒衣,
-B11f490,悲しみの色で染め上げられた服,
-B11f4b0,聖乙女の鎧,
-B11f4bc,聖乙女が着る伝説の鎧,
-B11f4d4,神夢衣,
-B11f4dc,聖なる光を放つ神の寝衣,
-B11f4f4,ガンマンの服,
-B11f504,西部の男たちが着る標準的な服,
-B11f524,ド派手な礼服,
-B11f534,機能よりも見た目が重視された服,
-B11f554,怒りの赤服,
-B11f560,怒りの力で攻撃力も上昇する服,
-B11f580,ラセーヌ星服,
-B11f590,ラセーヌで作られた合衆国旗の服,
-B11f5b0,アープズボン,
-B11f5c0,ワイアット・アープ愛用のズボン,
-B11f5e0,特製エース服,
-B11f5f0,真のアメリカンヒーローのための服,
-B11f614,陽気なシャツ,
-B11f624,ラブ＆ピースと書かれたシャツ,
-B11f644,森のチョッキ,
-B11f654,自然を愛する者のためのチョッキ,
-B11f674,白雪のマント,
-B11f684,聖なる雪の力が込められたマント,
-B11f6a4,星屑のマント,
-B11f6b4,星々の力を集めて作られたマント,
-B11f6d4,鎖かたびら,
-B11f6e0,ジパングの忍者が愛用する防具,
-B11f700,アザラシの靴,
-B11f710,アザラシの皮で作る北の民の工芸品,
-B11f734,聖靴　百合若,
-B11f744,伝説の火の勇者・百合若の聖靴,
-B11f764,月影の靴,
-B11f770,月の力を秘めた靴,
-B11f784,安全登山靴,
-B11f790,滑り止めが付いた登山用の靴,
-B11f7ac,喜劇の高靴,
-B11f7b8,喜劇役者がはく底の高い靴,
-B11f7d4,孤高の岩靴,
-B11f7e0,孤高の名職人によって作られた岩靴,
-B11f804,織田ブーツ,
-B11f810,ジパングのサムライ信長がはいた靴,
-B11f834,トゲ刺しの靴,
-B11f844,突き出たスパイクで攻撃力も上昇,
-B11f864,鋼鉄の具足,
-B11f870,足を守り、素早さも上昇させる具足,
-B11f894,ヤクの麻靴,
-B11f8a0,ヤクの皮と麻の布で作られた靴,
-B11f8c0,バスケブーツ,
-B11f8d0,上段にエアーの入った運動靴,
-B11f8ec,赤い靴,
-B11f8f4,魔力を下げてしまう呪いの靴,
-B11f910,倫敦ブーツ,
-B11f91c,ロンドン製の愉快なブーツ,
-B11f938,十六針ブーツ,
-B11f948,歯車の針が１６個ついたブーツ,
-B11f968,聖石　百合若,
-B11f978,回復魔法の力が上がる聖石,
-B11f994,愛のマフラー,
-B11f9a4,愛の力で防御力が上がるマフラー,
-B11f9c4,腰振る腕輪,
-B11f9d0,ジェニーの発明品。素早さが上昇,
-B11f9f0,赤いマフラー,
-B11fa00,素早さが上がる真っ赤なマフラー,
-B11fa20,ヘアバンド,
-B11fa2c,防御力が上がる黄色いヘアバンド,
-B11fa4c,力だすき,
-B11fa58,気合いが入り攻撃力が上昇する,
-B11fa78,影の帽子,
-B11fa84,分身が現れ回避力が上昇する帽子,
-B11faa4,ワシの羽飾り,
-B11fab4,聖なる鷲の力で連続攻撃率が上昇,
-B11fad4,炎の石版,
-B11fae0,赤き民の秘宝。消費ＴＰが半分に,
-B11fb00,青ペンダント,
-B11fb10,ＴＰを消費してマヒ等を自動回復,
-B11fb30,赤ペンダント,
-B11fb40,攻撃力は上がるが魔力は下がる,
-B11fb60,猿知恵メット,
-B11fb70,防御力は上がるが魔力は下がる,
-B11fb90,馬鹿力の手袋,
-B11fba0,ダンス教本,
-B11fbac,華麗なステップで素早さが上昇する,
-B11fbd0,生物平気,
-B11fbdc,ザコ敵とのバトルが発生しない,
-B11fbfc,ネコ耳,
-B11fc04,キャンディ親衛隊の証,
-B11fc1c,黒い布,
-B11fc24,秘密の儀式に使われる黒服,
-B11fc40,スモウスーツ,
-B11fc50,装備すると相撲レスラーに変身,
-B11fc70,追風の指輪,
-B11fc7c,追い風を受け素早さが上昇する指輪,
-B11fca0,堅固の指輪,
-B11fcac,精霊の力で守備力が上昇する指輪,
-B11fccc,鋭利の指輪,
-B11fcd8,感覚が研ぎ澄まされて攻撃力が上昇,
-B11fcfc,重圧の指輪,
-B11fd08,攻撃力は上がるが素早さは下がる,
-B11fd28,凝固の指輪,
-B11fd34,防御力は上がるが素早さは下がる,
-B11fd54,高揚の指輪,
-B11fd60,攻撃、防御、素早さが上がる指輪,
-B11fd80,爽快の指輪,
-B11fd8c,攻撃、防御、素早さが大きく上がる,
-B120bcc,みんな,
-B120bd4,%sのＨＰが%d回復した,
-B120bec,%sのＴＰが%d回復した,
-B120c04,%sのＨＰが%d回復したＴＰが%d回復した,
-B120c2c,%sの目がさめた,
-B120c3c,%sは混乱から回復した,
-B120c54,%sは風邪から回復した,
-B120c6c,%sの毒が消えた,
-B120c7c,%sの酸が消えた,
-B120c8c,%sは沈黙から回復した,
-B120ca4,%sは暗闇から回復した,
-B120cbc,魔法の呪いが消えた,
-B120cd0,%sの状態が回復した,
-B120ce4,%sの能力が上った,
-B120cf8,%sは毒に犯された,
-B120d30,ヌガー,
-B120d38,味方１人のＨＰが６回復する飴,
-B120d58,ポップコーン,
-B120d68,味方１人のＨＰが１２回復する菓子,
-B120d8c,コーク,
-B120d94,味方全員のＨＰが６回復する飲み物,
-B120db8,本命チョコ,
-B120dc4,アンのプレゼント。ＨＰ５００回復,
-B120de8,ルルの薬草,
-B120df4,ルルがくれた薬草。ＨＰ１５０回復,
-B120e18,グット丸,
-B120e24,味方１人のＨＰが５０回復する薬,
-B120e44,ベター丸,
-B120e50,味方１人のＨＰが１５０回復する薬,
-B120e74,ベスト丸,
-B120e80,味方１人のＨＰが２５０回復する薬,
-B120ea4,グット丸Ｓ,
-B120eb0,味方全員のＨＰが５０回復する薬,
-B120ed0,ベター丸Ｓ,
-B120edc,味方全員のＨＰが１５０回復する薬,
-B120f00,ベスト丸Ｓ,
-B120f0c,味方全員のＨＰが２５０回復する薬,
-B120f30,雪割り草,
-B120f3c,寒い土地に咲く花。ＨＰ１０回復,
-B120f5c,雪割り桜,
-B120f68,幸運を呼ぶ花。ＨＰ５０回復,
-B120f84,ホウオウの舌,
-B120f94,戦闘中に使うと一定時間体力が回復,
-B120fb8,雪男の水虫,
-B120fc4,ＨＰは完全回復するがＴＰは０に…,
-B120fe8,幸運クッキー,
-B120ff8,食べると色々な良いことが起こる,
-B121018,ぺろぺろ,
-B121024,攻撃と防御が一時的に上昇するが…,
-B121048,スターライト,
-B121058,星の輝きで味方１人のＴＰ２０回復,
-B12107c,ムーンライト,
-B12108c,月の光で味方１人のＴＰが５０回復,
-B1210b0,サンライト,
-B1210bc,陽の光で味方１人のＴＰ１００回復,
-B1210e0,蚊の目玉,
-B1210ec,戦闘中に使うと一定時間ＴＰが回復,
-B121110,蝿の糞,
-B121118,ＴＰは完全回復するがＨＰは１に…,
-B12113c,サクリコーン,
-B12114c,当アイテムは削除,
-B121160,メン子ゼリー,
-B121170,１バンバン,
-B12117c,井村屋肉まん,
-B12118c,あんまん,
-B121198,ピザ肉まん,
-B1211a4,カムカムバク,
-B1211b4,戦闘不能状態を回復する薬,
-B1211d0,ドクケスミン,
-B1211e0,毒（ＨＰ減少）状態を回復する薬,
-B121200,アサメザミン,
-B121210,眠り（行動不能）状態を回復する薬,
-B121234,サンケスミン,
-B121244,酸（ＴＰ減少）状態を回復する薬,
-B121264,シヤベルミン,
-B121274,沈黙（呪文不可）状態を回復する薬,
-B121298,ＥＹＥ救ビー,
-B1212a8,暗闇（命中率低下）を回復する薬,
-B1212c8,シソジン,
-B1212d4,風邪（ＨＰとＴＰ減少）を治す薬,
-B1212f4,リムーブカス,
-B121304,呪い（魔法使用禁止）を回復する薬,
-B121328,太陽の茶,
-B121334,混乱（敵味方攻撃）を回復する薬,
-B121354,ピコハンマー,
-B121364,混乱と沈黙を回復。何度でも使える,
-B121388,超レアチョコ,
-B121398,アリサのチョコ。能力を２５％上昇,
-B1213bc,牛の胆石,
-B1213c8,漢方の力で防御力が１２．５％上昇,
-B1213ec,竜の耳クソ,
-B1213f8,聖なる力で防御力が２５％上昇,
-B121418,青い珊瑚礁,
-B121424,南の風に乗って防御力が２５％上昇,
-B121448,一角獣の角,
-B121454,漢方の力で攻撃力が１２．５％上昇,
-B121478,キリンの爪,
-B121484,聖なる力で攻撃力が２５％上昇,
-B1214a4,究極強靭丸,
-B1214b0,ジェニーの発明品。戦闘経験値２倍,
-B1214d4,未完発割爆弾,
-B1214e4,ジェニーの発明品。敵全体ダメージ,
-B121508,生物チョコ,
-B121514,ジェニーのチョコ。敵全体ダメージ,
-B121538,黒い花ビラ,
-B121544,黒く変色した花。敵全体大ダメージ,
-B121568,爆竹ボム,
-B121574,景気づけの花火。敵全体小ダメージ,
-B121598,レッドストン,
-B1215a8,炎の精霊石。敵１体に炎のダメージ,
-B1215cc,イエロストン,
-B1215dc,雷の精霊石。敵１体に雷のダメージ,
-B121600,サンストーン,
-B121610,光の精霊石。敵１体に光のダメージ,
-B121634,赤いタマゴ,
-B121640,敵１体に炎のダメージを与える卵,
-B121660,青いタマゴ,
-B12166c,敵１体に氷のダメージを与える卵,
-B12168c,黄色いタマゴ,
-B12169c,敵１体に雷のダメージを与える卵,
-B1216bc,固ゆでタマゴ,
-B1216cc,敵１体に投げるハードボイルドな卵,
-B1216f0,金のタマゴ,
-B1216fc,敵１体に光のダメージを与える卵,
-B12171c,くされタマゴ,
-B12172c,賞味期限切れの卵。敵１体を毒に…,
-B121750,七色のタマゴ,
-B121760,七色の魔法効果がランダムで発動,
-B121780,ゲートウェイ,
-B121790,迷宮から脱出できる魔法のゲート,
-B1217b0,アーロンの剣,
-B1217c0,闇の壁をも切り裂く剣,
-B1217d8,愛妻弁当,
-B1217e4,禅剛の妻の愛情が詰まっている弁当,
-B121efc,毛皮,
-B121f08,クリスタル,
-B121f18,ルビー,
-B121f20,時計,
-B121f30,真珠,
-B121f3c,サファイア,
-B121f48,パラライト,
-B121f58,歯車,
-B121f60,黒メノウ,
-B121f6c,アクアマリン,
-B121f7c,竜のウロコ,
-B121f88,ダイヤモンド,
-B121f98,マン桃,
-B121fa0,アンバー,
-B122170,みんな,
-B122178,%sのＨＰが%d回復した,
-B122190,%sの状態が回復した,
-B1221a4,%sの攻撃力が上昇した,
-B1221bc,%sの防御力が上昇した,
-B1221d4,%sの素早さが上昇した,
-B1221ec,現在未対応　高清水\n,
-B122200,治回,
-B122208,ヒーラ,
-B122210,１人のＨＰを約３０回復,
-B122228,癒回,
-B122230,ヒーライ,
-B12223c,１人のＨＰを約１２０回復,
-B122258,快回,
-B122260,ヒーライフ,
-B12226c,１人のＨＰを約３００回復,
-B122288,皆治,
-B122290,ミナヒーラ,
-B12229c,全員のＨＰを約３０回復,
-B1222b4,皆癒,
-B1222bc,ミナヒーライ,
-B1222cc,全員のＨＰを約１２０回復,
-B1222e8,皆快,
-B1222f0,ミナヒーライフ,
-B122300,全員のＨＰを約３００回復,
-B12231c,清人,
-B122324,クリーンマン,
-B122334,１人の必殺/呪い/戦闘不能以外を回復,
-B122358,皆清,
-B122360,ミナクリーン,
-B122370,全員の必殺/呪い/戦闘不能以外を回復,
-B122394,活魂,
-B12239c,ソウルマン,
-B1223a8,１人の戦闘不能を回復,
-B1223c0,見像,
-B1223c8,ミジョン,
-B1223d4,敵１体の弱点を看破する,
-B1223ec,力人,
-B1223f4,パワーマン,
-B122400,１人の攻撃力を上昇させる,
-B12241c,堅人,
-B122424,ハードマン,
-B122430,１人の防御力を上昇させる,
-B12244c,速人,
-B122454,ファストマン,
-B122464,１人の素早さを上昇させる,
-B122480,皆力,
-B122488,ミナパワー,
-B122494,全員の攻撃力を上昇させる,
-B1224b0,皆堅,
-B1224b8,ミナハード,
-B1224c4,全員の防御力を上昇させる,
-B1224e0,皆速,
-B1224e8,ミナファスト,
-B1224f8,全員の素早さを上昇させる,
-B122514,弱人,
-B12251c,ウィークマン,
-B12252c,敵１体の攻撃力を低下させる,
-B122548,軟人,
-B122550,ソフトマン,
-B12255c,敵１体の防御力を低下させる,
-B122578,遅人,
-B122580,スローマン,
-B12258c,敵１体の素早さを低下させる,
-B1225a8,皆弱,
-B1225b0,ミナウィーク,
-B1225c0,敵全体の攻撃力を低下させる,
-B1225dc,皆軟,
-B1225e4,ミナソフト,
-B1225f0,敵全体の防御力を低下させる,
-B12260c,皆遅,
-B122614,ミナスロー,
-B122620,敵全体の素早さを低下させる,
-B12263c,幻霧,
-B122644,ヘッジフォグ,
-B122654,敵全体の命中率を低下させる,
-B122670,魔除,
-B122678,ジョスペル,
-B122684,１人の弱化/強化状態を復帰,
-B1226a0,乱心,
-B1226a8,アップラッパー,
-B1226b8,敵１体を混乱させる　ボス無効,
-B1226d8,精抜,
-B1226e0,バンパイア,
-B1226ec,敵１体のＨＰを吸収する　ボス無効,
-B122710,気抜,
-B122718,サキュバス,
-B122724,敵１体のＴＰを吸収する,
-B12273c,抜魂,
-B122744,バックオン,
-B122750,敵１体を即死させる　ボス無効,
-B122770,天駆,
-B122778,スカイウォーカー,
-B12278c,行った事のある街へ瞬間移動,
-B1227a8,戻脚,
-B1227b0,リターンフット,
-B1227c0,迷宮から脱出,
-B1227d0,運命の輪,
-B1227dc,クロック,
-B1227e8,昼と夜を交換する,
-B122ae4,雷鳴波,
-B122aec,敵全体に雷で小ダメージ,
-B122b04,雷王波,
-B122b0c,敵１体に雷で中ダメージ,
-B122b24,雷神波,
-B122b2c,敵１体に雷で大ダメージ,
-B122b44,雷轟波,
-B122b4c,敵全体に雷で中ダメージ,
-B122b64,雷電波,
-B122b6c,敵１体を行動不能にする　ボス無効,
-B122b90,霊光波,
-B122b98,敵１体に光で中ダメージ,
-B122bb0,ささやかな眠り,
-B122bc0,敵１体を眠らせる　ボス無効,
-B122bdc,天空の怒り,
-B122be8,敵全体に光で中ダメージ,
-B122c00,聖なる祈り,
-B122c0c,敵を撤退させる　ボス無効,
-B122c28,光ある喜び,
-B122c34,１人の武器に光の祝福をさずける,
-B122c54,大地の怒り,
-B122c60,敵全体に大地の力で中ダメージ,
-B122c80,運命の輪,
-B122c8c,魔法に移動したので削除,
-B122ca4,ルーレット,
-B122cb0,６発の弾のどれか１発で勝負,
-B122ccc,ロデオ,
-B122cd4,敵全体に中ダメージ,
-B122ce8,ボイス,
-B122cf0,敵全体を行動不能にする　ボス無効,
-B122d14,ハリケーン,
-B122d20,敵１体に風で中ダメージ,
-B122d38,ラッキー,
-B122d44,回避率が上昇する,
-B122d58,ロープ,
-B122d60,敵１体に縄で中ダメージ＋行動不能,
-B122d84,戦神の太鼓,
-B122d90,自分のレベルを上昇させる,
-B122dac,大地の響き,
-B122db8,敵１体に大地の力で中ダメージ,
-B122dd8,水龍の歌,
-B122de4,敵１体に水龍の力で中ダメージ,
-B122e04,白鷹の舞,
-B122e10,敵全体に白鷹の力で中ダメージ,
-B122e30,虹の輝き,
-B122e3c,全員のＨＰと状態が回復,
-B122e54,戦神降臨,
-B122e60,防御を捨てて戦闘力を上昇させる,
-B122e80,レプリカ,
-B122e8c,分身を作り出し回避率を上昇させる,
-B122eb0,ファイヤーバード,
-B122ec4,火の鳥を作りだし敵全体に中ダメージ,
-B122ee8,玉すだれ,
-B122ef4,弱い敵を吹き飛ばす　ボス無効,
-B122f14,バンザイ,
-B122f20,防御を捨てて敵１体に突撃する,
-B122f40,勧進帳,
-B122f48,悟りを開いて様々な攻撃,
-B122f60,男のフトコロ,
-B122f70,フトコロから何かを取りだして…,
-B122f90,水芸,
-B122f98,敵全体に水の力で中ダメージ,
-B122fb4,紙切り,
-B122fbc,紙切りをして様々な効果が…,
-B122fd8,第１の封印,
-B122fe4,１人のレベルを上昇させる,
-B123000,第２の封印,
-B12300c,敵１体を混乱状態にする　ボス無効,
-B123030,第３の封印,
-B12303c,ＨＰを低い人に合わせる　ボス無効,
-B123060,第４の封印,
-B12306c,敵１体に死を与える　ボス無効,
-B12308c,第５の封印,
-B123098,敵全体に闇の力で中ダメージ,
-B1230b4,第６の封印,
-B1230c0,敵全体に星々の力で大ダメージ,
-B1230e0,カーニバル,
-B1230ec,ラスタ,
-B1230f4,敵か味方の１人に大ダメージ,
-B123110,怒りの鉄拳,
-B12311c,怒りを開放して敵１体に大ダメージ,
-B123140,侍魂,
-B123148,あふれる侍魂で敵１体に大ダメージ,
-B12316c,愛の狩人,
-B123178,雷神＋禅剛　敵全体混乱　ボス無効,
-B12319c,ゲッタウェイ,
-B1231ac,雷神＋夕能　４万＄で大ダメージ,
-B1231cc,レッドサン,
-B1231d8,雷神＋エース　敵全体継続ダメージ,
-B1231fc,スターゲイト,
-B12320c,雷神＋星夜　敵全体にダメージ,
-B12322c,エデンの東,
-B123238,雷神＋夢見　二人以外全員ダメージ,
-B12325c,風と共に去りぬ,
-B12326c,エース＋夢見　敵全体にダメージ,
-B12328c,明日に向って撃て,
-B1232a0,エース＋夕能　敵全マヒ　ボス無効,
-B1232c4,美女と野獣,
-B1232d0,夢見＋禅剛　敵全体ダメージ＋回復,
-B1232f4,俺達に明日はない,
-B123308,禅剛＋夕能　敵全体防御０　ボス無効,
-B12332c,シャイニング,
-B12333c,夢見＋夕能　敵全体に光でダメージ,
-B123360,ピンポイント,
-B123370,敵１体に150％のダメージ,
-B123388,ダブル,
-B123390,２回攻撃,
-B12339c,ソニック,
-B1233a8,敵全体攻撃,
-B1233b4,スモーク,
-B1233c0,命中率50％低下,
-B1233d0,ミス,
-B1233d8,何もなし,
-B1233e4,Ｏｕｃｈ,
-B1233f0,マヒ状態になる,
-B123400,心眼刀,
-B123408,敵の攻撃をそのまま跳ねかえす,
-B123428,どぜうすくい,
-B123438,敵全体を行動不能にする,
-B123450,腹芸,
-B123458,味方全体を行動不能にする,
-B123474,御用堤灯,
-B123480,敵全体の攻撃力が25％低下する,
-B1234a0,獅子舞,
-B1234a8,味方全体の状態が回復する,
-B1234c4,出初式,
-B1234cc,敵の目標になる,
-B1234dc,大和魂,
-B1234e4,味方全員のＨＰが２５％回復,
-B123500,にぎりっぺ,
-B12350c,命中率低下＋火を使うとダメージ,
-B12352c,いなりずし,
-B123538,敵１体をマヒさせる,
-B12354c,恋の耳かき,
-B123558,敵味方全員混乱,
-B123568,梅こけし,
-B123574,敵１体を倒す,
-B123584,怪獣,
-B12358c,ゴジラ、全体攻撃,
-B1235a4,東京タワー、相手の素早さＵＰ,
-B1235c8,みこし、攻撃１ターン休み,
-B1235e8,雪だるま、戦闘中、攻撃力２５％低下,
-B123da8,{x02}{x03}{x05}{x04}{x09}{x06}{x07}{x08}{x01}{w}{x0C}{x0B}\n{x0D}{x12}{x13}{x0F}{x14}{x15}{x16}{x10}{x11}{x0E}{w}雷神たち,
-B123dc0,雷神たち,
-B123dcc,雷神,
-B123dd4,夕能,
-B123ddc,禅剛,
-B123df4,夢見,
-B123dfc,エース,
-B123e04,火門,
-B123e0c,星夜,
-B123e14,ボブ,
-B123e1c,レッドベア,
-B123e28,ビリー,
-B123e30,チェリー,
-B123e6c,ベア,
-B12527c,持物を使います,
-B12528c,アイテムの表示位置を入換えます,
-B1252ac,アイテムを整理します,
-B1252c4,アイテムを捨てます,
-B1252e8,魔法を使います,
-B1252f8,魔法の表示位置を入換えます,
-B12531c,ゲームをセーブします,
-B125334,戦闘時のＡＩ機能を設定します,
-B125354,システムの設定を変更します,
-B125590,道具・武具・宝物の順で整理します,
-B1255b4,ＭＰが足りません,
-B1255c8,呪いの影響のため使用できません,
-B1255e8,ここでは使用できません,
-B125690,誰の奥義を入れ替えますか？,
-B12572c,誰に使いますか？,
-B125740,効果は無かった,
-B125750,どこの装備を変更しますか？,
-B12576c,武具・道具・宝物の順で整理します,
-B125790,宝物・道具・武具の順で整理します,
-B1257c0,整理しました,
-B1257d0,これを捨てることはできません,
-B1257f0,本当に捨てますか？　×キャンセル,
-B125814,誰の装備を変更しますか？,
-B125844,新規セーブする為の\n空き容量が足りません。\nセーブデータ削除に進みますか？\n\n　　○はい　　×いいえ,
-B1258a8,ここではセーブできません,
-B1258c4,キャラクターを選択してください,
-B125948,ＴＰが足りません,
-B12595c,お金が足りないため使用できません,
-B125a8c,アンカレッジ,
-B125a9c,フェアバンクス,
-B125aac,ノーム,
-B125af4,シアトル,
-B125b00,イエローストーン,
-B125b14,ポートランド,
-B125b24,レイク・タホ,
-B125b84,サンフランシスコ,
-B125b98,ロサンゼルス,
-B125ba8,ヨセミテの入口,
-B125bf8,ラスベガス,
-B125c04,モニュメントバレー,
-B125c18,フェニックス,
-B125c28,トゥームストン,
-B125c88,カールズバッド,
-B125c98,ダラス,
-B125ca0,国境の街・テキサス側,
-B125cf8,国境の街・エルパソ,
-B125d0c,メキシコシティ,
-B125d1c,オアハカ,
-B125d68,ラシュモア,
-B125d74,ミズーリ,
-B125d80,ミネアポリス,
-B125d90,セントポール,
-B125da0,ソルトレイクシティ,
-B125e14,デトロイト,
-B125e20,インディアナポリス,
-B125e64,アトランタ,
-B125e70,メンフィス,
-B125eac,ニューオリンズ,
-B125f08,アラスカ,
-B125f14,モンタナ,
-B125f20,カリフォルニア,
-B125f30,アリゾナ,
-B125f3c,テキサス,
-B125f48,メキシコ,
-B125f54,ミネソタ,
-B125f60,ミシガン,
-B125f6c,フロリダ,
-B125f78,ルイジアナ,
-B126254,持物を使います,
-B12626c,魔法を使います,
-B12627c,消費ＭＰ,
-B126288,残りＭＰ,
-B126298,どこへ行きますか？,
-B1262ac,誰の奥義を入れ替えますか？,
-B1262c8,消費ＴＰ,
-B1262d4,残りＴＰ,
-B1262e0,キャラクターを選択してください,
-B126300,自動で攻撃します,
-B126314,自動で奥義を使用します,
-B12632c,自動で回復魔法を使用します,
-B126348,自動で補助魔法を使用します,
-B126364,全員の設定を同一にすることができます,
-B1263a4,雷　神,
-B1263ac,夢　見,
-B1263b4,エース,
-B1263bc,夕　能,
-B1263c4,火　門,
-B1263cc,禅　剛,
-B1263d4,星　夜,
-B1263dc,ボ　ブ,
-B1263e4,ベ　ア,
-B1263ec,ビリー,
-B126428,オートバトル,
-B126438,ＯＮ,
-B126440,奥義,
-B126448,ＯＦＦ,
-B126450,回復魔法,
-B12645c,補助魔法,
-B126468,全員の設定,
-B126474,同じ,
-B12647c,別々,
-B126484,メッセージの速度を変更します,
-B1264a4,歩く速さを変更します,
-B1264bc,カーソルの表示位置設定を変更します,
-B1264e0,戦闘時のアニメーション設定を変更します,
-B126518,メッセージ速度,
-B126528,歩く速度,
-B126534,カーソル記憶,
-B126544,速い,
-B12654c,遅い,
-B126554,普通,
-B12655c,記憶,
-B126564,戻す,
-B12656c,誰の装備を変更しますか？,
-B126588,攻撃力,
-B126590,防御力,
-B126598,素早さ,
-B1265a4,腕装備,
-B1265ac,胴装備,
-B1265b4,脚装備,
-B1265bc,その他,
-B1265dc,＿＿＿＿＿,
-B126600,中国宝くじ,
-B12660c,中華街で使える福引き券,
-B126624,タマゴ,
-B12662c,卵売り少女が売っている卵,
-B126648,赤ピース,
-B126654,赤いジグソーパズルのピース,
-B126670,青ピース,
-B12667c,青いジグソーパズルのピース,
-B126698,黄ピース,
-B1266a4,黄色いジグソーパズルのピース,
-B1266c4,ベアの手紙,
-B1266d0,助けを求めるレッドベアからの手紙,
-B1266f4,バタビアの種,
-B126704,巨大な食人植物の種,
-B126718,イーグルの翼,
-B126728,風を受けて空を飛べる赤き民の秘宝,
-B12674c,ネコ耳ドール,
-B12675c,ネコ耳の付いた可愛らしいコケシ,
-B12677c,都来への手紙,
-B12678c,夢見から預かった都来あての手紙,
-B1267ac,謎のメモ,
-B1267dc,黒いユリ,
-B1267e8,悲しみを吸い込んで成長した黒ユリ,
-B12680c,赤いタンポポ,
-B12681c,死体の上に咲く珍しいタンポポ,
-B12683c,青トカゲの尾,
-B12684c,切り捨てられた恨みがこもる青い尾,
-B126870,黄色い石ケン,
-B126880,囚人たちの垢で黄色く変色した石鹸,
-B1268a4,独房のカギ,
-B1268b0,刑務所にある独房の扉を開く鍵,
-B1268d0,牢屋のカギ,
-B1268dc,未使用,
-B1268e4,聖林新聞,
-B1268f0,ハリウッド新聞。夢見逮捕を報じる,
-B126914,オルゴール,
-B126920,ドナルドと恋人ペグの思い出の品,
-B126940,豚顔のカギ,
-B12694c,カールズバット洞窟の入口を開く鍵,
-B126970,炎のテキーラ,
-B126980,血のように赤く輝く宝石,
-B126998,バケツ,
-B1269a0,画家スチュアートが愛用するバケツ,
-B1269c4,涙のしずく,
-B1269d0,清き心、虹の橋を架ける,
-B1269e8,エッグ・キー,
-B1269f8,『ＤＥＶＯ』と書かれた卵形の鍵,
-B126a18,思い出のカギ,
-B126a28,子供時代の思い出を開く鍵,
-B126a44,マグーの手紙,
-B126a54,少年時代のマグーが書いた手紙,
-B126a74,小型爆弾,
-B126a80,太陽十字軍お手製の爆弾,
-B126a98,神獣の珠,
-B126aa4,心の中の魔物を飼い慣らした証,
-B126ac4,アンの思い出,
-B126ad4,アン・ソロジーの卒業証書,
-B126af0,ジェニー証書,
-B126b00,ジェニー・ミードの卒業証書,
-B126b1c,キス付き証書,
-B126b2c,アリサ・スターの卒業証書,
-B126b48,石の心臓,
-B126b54,いけにえの体内に埋め込んだ石の心臓,
-B126b78,中華爆裂丸,
-B126b84,中国四千年の歴史が凝縮された爆薬,
-B126ba8,桜のカギ,
-B126bb4,桜の花が彫りこまれているカギ,
-B126bd4,闇のカギ,
-B126be0,闇の紋章が描かれているカギ,
-B126bfc,暗黒のカギ,
-B126c08,暗黒の紋章が描かれているカギ,
-B126c28,深淵のカギ,
-B126c34,深淵の紋章が描かれているカギ,
-B126c54,漆黒のカギ,
-B126c60,漆黒の紋章が描かれているカギ,
-B126c80,豹のカギ,
-B126c8c,豹の模様が形取られているカギ,
-B126cac,鷹のカギ,
-B126cb8,鷹の模様が形取られているカギ,
-B126cd8,蛇のカギ,
-B126ce4,蛇の模様が形取られているカギ,
-B126d04,虎のカギ,
-B126d10,虎の模様が形取られているカギ,
-B126d30,狼のカギ,
-B126d3c,狼の模様が形取られているカギ,
-B126d5c,魔獣のカギ,
-B126d68,魔獣の模様が形取られているカギ,
-B149090,んン,
-B1490a8,・…、,
-B1490b4,ー～￥,
+B11e014,見習い,Novice
+B11e01c,Ｃ級,C-Class
+B11e024,Ｂ級,B-Class
+B11e02c,Ａ級,A-Class
+B11e034,超Ａ級,Super A
+B11e03c,伝説の魔物,Legendary
+B11e060,アン,Ann
+B11e068,ジェニー,Jenny
+B11e074,アリサ,Alisa
+B11e07c,ぴきぴきっ,Crackle
+B11e088,へろへろー,Wobble
+B11e094,ほげほげー,Foobar
+B11e0a0,めけめけー,Mekemeke
+B11e0ac,ぐげごばー,Gubbagob
+B11e0b8,ぬぺぬぺっ,Squishy
+B11e0c4,はぐはぐっ,Nomnom
+B11e0f0,（未登録）,(Not set)
+B11e52c,%sに　かかっていた{x0D}毒の効果が　消えました。,The poison on %s{x0D}has worn off.
+B11e558,%sに　かかっていた{x0D}酸の効果が　消えました。,The acid on %s{x0D}has worn off.
+B11e584,%sの風邪が　治りました。,%s's cold is cured.
+B11e5a0,必殺のツボの効果！{x0D}%sのＨＰが　１になってしまいました。,Pressure point of doom!{x0D}%s's HP dropped to 1.
+B11e5fc,悶黄パンチ,Monkey Punch
+B11e608,防御を忘れて攻めてしまうグローブ,"Gloves for all-out attack, no defense"
+B11e62c,ウッド棒,Wood Stick
+B11e638,あすなろの木で出来た棒,A stick made of cypress
+B11e650,アイアン棒,Iron Stick
+B11e65c,ウッド棒よりも攻撃力が高い鉄の棒,"An iron stick, stronger than wood"
+B11e680,狩人のナイフ,Hunter's Knife
+B11e690,北の民・ミューリエがくれたナイフ,A knife from Muriel of the North
+B11e6b4,北の青剣,North Blade
+B11e6c0,刀身が青く塗られた北の民の工芸品,"Northern Folk craft, a blue blade"
+B11e6e4,氷河の剣,Glacier Sword
+B11e6f0,氷河をも砕くことが出来る強力な剣,A mighty sword that splits glaciers
+B11e714,ライトソード,Light Sword
+B11e724,使う者の精神の力により光を放つ剣,Shines with its wielder's spirit
+B11e748,スターナイフ,Star Knife
+B11e758,柄の部分に希望の星が描かれた小刀,Its hilt bears a star of hope
+B11e77c,ＢＩＧナイフ,BIG Knife
+B11e78c,食事用のナイフによく似た大型の剣,A big sword shaped like a table knife
+B11e7b0,ヒートソード,Heat Sword
+B11e7c0,熱き心に呼応して敵を切り裂く剣,"Answers a hot heart, cuts foes"
+B11e7e0,ボーンナイフ,Bone Knife
+B11e7f0,獣の骨によって装飾を施された剣,A sword adorned with beast bones
+B11e810,三角の鋭剣,Delta Blade
+B11e81c,流れるように攻撃できる細身の剣,A slender sword for flowing attacks
+B11e83c,聖剣　百合若,Yuriwaka Blade
+B11e84c,伝説の火の勇者・百合若の聖剣,Holy sword of the fire hero Yuriwaka
+B11e86c,白銀の剣,Silver Sword
+B11e878,魔を打ち払う力を持った聖剣,A holy sword that drives off evil
+B11e894,ペンソード,Pen Sword
+B11e8a0,ペンと剣の強さを兼ね備えた剣,Mighty as both the pen and the sword
+B11e8c0,アーロンの剣,Aaron's Sword
+B11e8d0,赤き民が守る３つの秘宝のひとつ,One of the Red Folk's 3 treasures
+B11e8f0,月影の剣,Lunar Sword
+B11e8fc,月の力を秘めた剣,A sword holding the moon's power
+B11e910,戦士の斧,Warrior's Axe
+B11e91c,赤き民の戦士だけが持てる斧,Only Red Folk warriors may bear it
+B11e938,精霊弓,Spirit Bow
+B11e940,風の精霊に祝福された弓,Blessed by the spirit of the wind
+B11e958,妖狐の斧,Fox Spirit Axe
+B11e964,千年生きた妖狐の力が込められた斧,Holds a 1000-year-old fox's power
+B11e988,白鹿の弓,White Deer Bow
+B11e994,白鹿の毛が弦に織り込まれた弓,Its string is woven with deer hair
+B11e9b4,獣王の斧,Beast King Axe
+B11e9c0,百獣の魂を宿し攻撃力の上がった斧,Beast souls boost its attack power
+B11e9e4,試練の斧,Trial Axe
+B11e9f0,赤き民の試練の儀式に使われる斧,Used in the Red Folk's trial rite
+B11ea10,鬼百合の弓,Tiger Lily Bow
+B11ea1c,最強の女戦士に与えられる弓,Given to the strongest woman warrior
+B11ea38,マチュムシュ,Machumush
+B11ea48,古代東方より伝わりし秘斧,Secret axe of the ancient East
+B11ea64,義経の弓,Genji Bow
+B11ea70,火の一族最高の女戦士の武器,Weapon of the Fire Clan's best woman
+B11ea8c,モゾウ刀,Replica Blade
+B11ea98,おみやげ用に作られた偽物の剣,A fake sword made as a souvenir
+B11eab8,くされ鎌,Rotten Sickle
+B11eac4,刃は錆び、柄は腐っている鎌,"Rusty blade, rotten handle"
+B11eae0,帝釈剣　虎,Indra Tiger
+B11eaec,東方のシヴァ・マタに伝わる名刀,Famed blade of Shiva Mata in the East
+B11eb0c,贋作　村正,"""Muramasa"""
+B11eb18,刀身に『贋作』と銘の打たれた刀,"A blade engraved ""Fake"""
+B11eb38,大山鳴動剣,Mountain Roar
+B11eb44,東方の諺によって名付けられた剣,Named after an Eastern proverb
+B11eb64,腹切ソード,Harakiri Sword
+B11eb70,侍の憧れ・ハラキリの称号を持つ剣,Bears the samurai's dream: Harakiri
+B11eb94,への字ソード,Frown Sword
+B11eba4,歌舞伎役者の口をかたどった剣,Shaped like a kabuki actor's frown
+B11ebc4,卒塔婆ソード,Grave Sword
+B11ebd4,ありがたい経文が書かれた剣,A sword covered in holy sutras
+B11ebf0,肉切り包丁,Butcher Knife
+B11ebfc,伝説の名刀ムラサマを鍛えたらしい,Forged from the famed Murasama?
+B11ec20,銀のロザリオ,Silver Rosary
+B11ec30,魔を打ち払う純銀製のロザリオ,Pure silver rosary that wards evil
+B11ec50,白銀のダーツ,Silver Darts
+B11ec60,祈りを込めて放つダーツの矢,Darts thrown with a prayer
+B11ec7c,プラチナの杖,Platinum Staff
+B11ec8c,持った者の魔力を上げる不思議な杖,A strange staff that raises magic
+B11ecb0,聖ブーメラン,Boomerang
+B11ecc0,神に祝福された小型のブーメラン,A small boomerang blessed by God
+B11ece0,光の輪具,Ring of Light
+B11ecec,闇を切り裂くチャクラム,A chakram that cuts darkness
+B11ed04,聖神の刃,Holy God Blade
+B11ed10,聖神の精神力が結晶化された刃,"A holy god's spirit, crystallized"
+B11ed30,夢見の小柄,Yumemi Dagger
+B11ed3c,魔力が大幅に上昇する退魔刀,"Exorcist blade, greatly raises magic"
+B11ed58,ネイクドガン,Naked Gun
+B11ed68,むき出しにされた抜き身の銃,A gun bared like a drawn blade
+B11ed84,立派なガン,Fancy Gun
+B11ed90,威力よりも見た目が重視された銃,A gun for looks more than power
+B11edb0,ＧＡガン,GA Gun
+B11edbc,グレイト・エースと刻印された銃,"Engraved ""Great Ace"""
+B11eddc,ビリミリ銃,Billimilli Gun
+B11ede8,多重に撃てるベストセラーの銃,"Best-selling gun, fires many shots"
+B11ee08,ビックガン,Big Gun
+B11ee14,サイズも威力もビックな銃,"Big in size, big in power"
+B11ee30,スーパーガン,Super Gun
+B11ee40,スーパースターのために作られた銃,A gun made for a superstar
+B11ee64,バンテージ,Bandages
+B11ee70,戦う男たちが手に巻く布,Cloth fighting men wrap their hands in
+B11ee88,炎のグローブ,Flame Gloves
+B11ee98,心の炎を拳に宿らせるグローブ,Puts the heart's fire in your fists
+B11eeb8,Ｎ．Ｃソード,N.C. Sword
+B11eec8,北十字星の力を宿した剣,Holds the power of the Northern Cross
+B11eee0,七星剣,Seven Stars
+B11eee8,北斗七星の力を宿した剣,Holds the Big Dipper's power
+B11ef00,忍者ブレード,Ninja Blade
+B11ef10,ジパングの忍者が使用する刀,The blade of Jipang's ninja
+B11ef2c,馬鹿の腹巻,Fool's Sash
+B11ef38,防御力は高いが攻撃の事を忘れた服,"Strong defense, forgets about attack"
+B11ef5c,狩人のスーツ,Hunter's Suit
+B11ef6c,魔物ハンターの標準的な装備品,Standard monster hunter gear
+B11ef8c,北の防寒着,North Parka
+B11ef98,アザラシの皮で作られた防寒着,Cold-weather wear made of seal skin
+B11efb8,漁師の着流し,Fisher Kimono
+B11efc8,ジパングの遊び人が着る戦闘服,Battle wear of Jipang's playboys
+B11efe8,星の革ジャン,Star Jacket
+B11eff8,アメリカ国旗をデザインした革服,Leather with a Stars and Stripes design
+B11f018,鋼鉄の胸当て,Steel Plate
+B11f028,鋼鉄によって防御力を高めた胸当て,A breastplate made tough with steel
+B11f04c,稲妻アーマー,Bolt Armor
+B11f05c,稲妻の力によって攻撃力も上昇,Lightning power raises attack too
+B11f07c,青燕アーマー,Swallow Armor
+B11f08c,飛ぶように素早く動ける鎧,Armor that lets you move like flying
+B11f0a8,炎の革ジャン,Flame Jacket
+B11f0b8,燃える炎が描かれた革ジャン,A leather jacket with flames on it
+B11f0d4,英雄アーマー,Hero Armor
+B11f0e4,英雄のために作られた鎧,Armor made for a hero
+B11f0fc,聖鎧　百合若,Yuriwaka Armor
+B11f10c,伝説の火の勇者・百合若の聖鎧,Holy armor of the fire hero Yuriwaka
+B11f12c,真炎アーマー,True Flame
+B11f13c,心に正義の炎を燃やす者が着る鎧,Worn by those with justice's fire
+B11f15c,月影の胴,Lunar Mail
+B11f168,月の力を秘めた胴,Mail holding the moon's power
+B11f17c,貫頭衣,Poncho Robe
+B11f184,頭からかぶって着るシンプルな服,Simple clothes pulled over the head
+B11f1a4,桃色ドレス,Pink Dress
+B11f1b0,スリットの入った動きやすいドレス,A slit dress that's easy to move in
+B11f1d4,ＢＩＧ子供服,BIG Kids' Wear
+B11f1e4,デザインは子供だがサイズは大人用,"Kids' design, grown-up size"
+B11f208,山蝶ポンチョ,Butterfly Wrap
+B11f218,蝶の柄をあしらったポンチョ,A poncho with a butterfly pattern
+B11f234,絹の貫頭衣,Silk Robe
+B11f240,魔法の絹で織り上げた貫頭衣,A robe woven of magic silk
+B11f25c,偶像の衣装,Idol Costume
+B11f268,アイドルが着る派手な衣装,The flashy costume of an idol
+B11f284,獣似人衣,Beastlike Garb
+B11f290,宮廷につかえし女戦士の服,Garb of a court woman warrior
+B11f2ac,舞闘ドレス,Dance Dress
+B11f2b8,ジパングの舞闘家オクニの服,Worn by Jipang's dancer Okuni
+B11f2d4,おやじの紋付,Dad's Crest
+B11f2e4,家紋ではなく指紋が付いた着物,"Kimono with fingerprints, not crests"
+B11f304,鉄人の作務衣,Iron Man Garb
+B11f314,サイズが２８号の作務衣,Work wear in size 28
+B11f32c,白装束,White Robe
+B11f334,ハラキリを得意とする侍の礼服,Formal wear for harakiri experts
+B11f354,風天の鎧,Drifter Mail
+B11f360,流れ者・寅の鎧。素早さが上がる,Wanderer Tora's armor. Speed up
+B11f380,紺屋の白袴,Dyer's Hakama
+B11f38c,あなた色に染まる服,Clothes dyed in your color
+B11f3a0,カツオブシ鎧,Bonito Armor
+B11f3b0,勝つ男武士と背中に書かれた鎧,"""Victorious Warrior"" on its back"
+B11f3d0,ショーグン鎧,Shogun Armor
+B11f3e0,ジパング最高のサムライが着る鎧,Worn by Jipang's finest samurai
+B11f400,白のショール,White Shawl
+B11f410,レース編みの白い肩掛け,A white lace shawl
+B11f428,つぼみの衣装,Bud Dress
+B11f438,花のつぼみをあしらった衣装,A dress decorated with flower buds
+B11f454,花柄ショール,Flower Shawl
+B11f464,ハイビスカスの花模様の肩掛け,A shawl with hibiscus flowers
+B11f484,哀悼の黒衣,Mourning Black
+B11f490,悲しみの色で染め上げられた服,Clothes dyed in the color of sorrow
+B11f4b0,聖乙女の鎧,Maiden Armor
+B11f4bc,聖乙女が着る伝説の鎧,Legendary armor of the holy maiden
+B11f4d4,神夢衣,Divine Gown
+B11f4dc,聖なる光を放つ神の寝衣,"God's sleepwear, shining with light"
+B11f4f4,ガンマンの服,Gunman Wear
+B11f504,西部の男たちが着る標準的な服,Standard wear of men out West
+B11f524,ド派手な礼服,Flashy Tux
+B11f534,機能よりも見た目が重視された服,Clothes for looks more than function
+B11f554,怒りの赤服,Red of Rage
+B11f560,怒りの力で攻撃力も上昇する服,The power of rage raises attack
+B11f580,ラセーヌ星服,Laseine Suit
+B11f590,ラセーヌで作られた合衆国旗の服,A Stars and Stripes suit from Laseine
+B11f5b0,アープズボン,Earp Pants
+B11f5c0,ワイアット・アープ愛用のズボン,Wyatt Earp's favorite pants
+B11f5e0,特製エース服,Ace Special
+B11f5f0,真のアメリカンヒーローのための服,For the true American hero
+B11f614,陽気なシャツ,Cheery Shirt
+B11f624,ラブ＆ピースと書かれたシャツ,"A shirt saying ""Love & Peace"""
+B11f644,森のチョッキ,Forest Vest
+B11f654,自然を愛する者のためのチョッキ,A vest for those who love nature
+B11f674,白雪のマント,Snow Cape
+B11f684,聖なる雪の力が込められたマント,A cape holding holy snow's power
+B11f6a4,星屑のマント,Stardust Cape
+B11f6b4,星々の力を集めて作られたマント,A cape made from the stars' power
+B11f6d4,鎖かたびら,Chain Mail
+B11f6e0,ジパングの忍者が愛用する防具,Armor loved by Jipang's ninja
+B11f700,アザラシの靴,Seal Boots
+B11f710,アザラシの皮で作る北の民の工芸品,"Northern Folk craft, of seal skin"
+B11f734,聖靴　百合若,Yuriwaka Boot
+B11f744,伝説の火の勇者・百合若の聖靴,Holy boots of the fire hero Yuriwaka
+B11f764,月影の靴,Lunar Boots
+B11f770,月の力を秘めた靴,Boots holding the moon's power
+B11f784,安全登山靴,Climbing Boots
+B11f790,滑り止めが付いた登山用の靴,Mountain boots with nonslip soles
+B11f7ac,喜劇の高靴,Clown Shoes
+B11f7b8,喜劇役者がはく底の高い靴,Tall shoes worn by comedians
+B11f7d4,孤高の岩靴,Rock Boots
+B11f7e0,孤高の名職人によって作られた岩靴,Made by a lone master craftsman
+B11f804,織田ブーツ,Oda Boots
+B11f810,ジパングのサムライ信長がはいた靴,Worn by Jipang's samurai Nobunaga
+B11f834,トゲ刺しの靴,Spiked Shoes
+B11f844,突き出たスパイクで攻撃力も上昇,Spikes raise attack too
+B11f864,鋼鉄の具足,Steel Greaves
+B11f870,足を守り、素早さも上昇させる具足,Guard your legs and raise speed
+B11f894,ヤクの麻靴,Yak Sandals
+B11f8a0,ヤクの皮と麻の布で作られた靴,Made of yak hide and hemp cloth
+B11f8c0,バスケブーツ,Hoop Shoes
+B11f8d0,上段にエアーの入った運動靴,Sneakers with air in the soles
+B11f8ec,赤い靴,Red Shoes
+B11f8f4,魔力を下げてしまう呪いの靴,Cursed shoes that lower magic
+B11f910,倫敦ブーツ,London Boots
+B11f91c,ロンドン製の愉快なブーツ,Funny boots made in London
+B11f938,十六針ブーツ,16-Spike Boots
+B11f948,歯車の針が１６個ついたブーツ,Boots with 16 gear spikes
+B11f968,聖石　百合若,Yuriwaka Gem
+B11f978,回復魔法の力が上がる聖石,A holy stone that boosts healing
+B11f994,愛のマフラー,Love Scarf
+B11f9a4,愛の力で防御力が上がるマフラー,The power of love raises defense
+B11f9c4,腰振る腕輪,Hip Shaker
+B11f9d0,ジェニーの発明品。素早さが上昇,Jenny's invention. Speed up
+B11f9f0,赤いマフラー,Red Scarf
+B11fa00,素早さが上がる真っ赤なマフラー,A bright red scarf that raises speed
+B11fa20,ヘアバンド,Headband
+B11fa2c,防御力が上がる黄色いヘアバンド,A yellow headband. Defense up
+B11fa4c,力だすき,Power Sash
+B11fa58,気合いが入り攻撃力が上昇する,Fires you up. Attack up
+B11fa78,影の帽子,Shadow Hat
+B11fa84,分身が現れ回避力が上昇する帽子,Makes a double to dodge attacks
+B11faa4,ワシの羽飾り,Eagle Feather
+B11fab4,聖なる鷲の力で連続攻撃率が上昇,Holy eagle power: more combo hits
+B11fad4,炎の石版,Flame Tablet
+B11fae0,赤き民の秘宝。消費ＴＰが半分に,Red Folk treasure. Halves TP cost
+B11fb00,青ペンダント,Blue Pendant
+B11fb10,ＴＰを消費してマヒ等を自動回復,Uses TP to cure paralysis and such
+B11fb30,赤ペンダント,Red Pendant
+B11fb40,攻撃力は上がるが魔力は下がる,"Raises attack, lowers magic"
+B11fb60,猿知恵メット,Monkey Helmet
+B11fb70,防御力は上がるが魔力は下がる,"Raises defense, lowers magic"
+B11fb90,馬鹿力の手袋,Brute Gloves
+B11fba0,ダンス教本,Dance Manual
+B11fbac,華麗なステップで素早さが上昇する,Graceful steps raise speed
+B11fbd0,生物平気,Bio-Weapon
+B11fbdc,ザコ敵とのバトルが発生しない,No battles with weak enemies
+B11fbfc,ネコ耳,Cat Ears
+B11fc04,キャンディ親衛隊の証,Proof of Candy's Guard
+B11fc1c,黒い布,Black Cloth
+B11fc24,秘密の儀式に使われる黒服,Black robes for a secret rite
+B11fc40,スモウスーツ,Sumo Suit
+B11fc50,装備すると相撲レスラーに変身,Equip it to become a sumo wrestler
+B11fc70,追風の指輪,Tailwind Ring
+B11fc7c,追い風を受け素早さが上昇する指輪,Rides the tailwind. Speed up
+B11fca0,堅固の指輪,Sturdy Ring
+B11fcac,精霊の力で守備力が上昇する指輪,Spirit power raises defense
+B11fccc,鋭利の指輪,Keen Ring
+B11fcd8,感覚が研ぎ澄まされて攻撃力が上昇,Sharpens the senses. Attack up
+B11fcfc,重圧の指輪,Heavy Ring
+B11fd08,攻撃力は上がるが素早さは下がる,"Raises attack, lowers speed"
+B11fd28,凝固の指輪,Solid Ring
+B11fd34,防御力は上がるが素早さは下がる,"Raises defense, lowers speed"
+B11fd54,高揚の指輪,Uplift Ring
+B11fd60,攻撃、防御、素早さが上がる指輪,"Raises attack, defense and speed"
+B11fd80,爽快の指輪,Bliss Ring
+B11fd8c,攻撃、防御、素早さが大きく上がる,"Greatly raises attack, defense, speed"
+B120bcc,みんな,everyone
+B120bd4,%sのＨＰが%d回復した,%s recovered %d HP
+B120bec,%sのＴＰが%d回復した,%s recovered %d TP
+B120c04,%sのＨＰが%d回復したＴＰが%d回復した,%s recovered %d HP and %d TP
+B120c2c,%sの目がさめた,%s woke up
+B120c3c,%sは混乱から回復した,%s is no longer confused
+B120c54,%sは風邪から回復した,%s got over the cold
+B120c6c,%sの毒が消えた,%s's poison is gone
+B120c7c,%sの酸が消えた,%s's acid is gone
+B120c8c,%sは沈黙から回復した,%s can speak again
+B120ca4,%sは暗闇から回復した,%s can see again
+B120cbc,魔法の呪いが消えた,Magic curse lifted
+B120cd0,%sの状態が回復した,%s recovered
+B120ce4,%sの能力が上った,%s's abilities rose
+B120cf8,%sは毒に犯された,%s was poisoned
+B120d30,ヌガー,Nougat
+B120d38,味方１人のＨＰが６回復する飴,Candy. Restores 6 HP to one ally
+B120d58,ポップコーン,Popcorn
+B120d68,味方１人のＨＰが１２回復する菓子,A snack. Restores 12 HP to one ally
+B120d8c,コーク,Coke
+B120d94,味方全員のＨＰが６回復する飲み物,A drink. Restores 6 HP to all allies
+B120db8,本命チョコ,Love Choco
+B120dc4,アンのプレゼント。ＨＰ５００回復,Ann's gift. Restores 500 HP
+B120de8,ルルの薬草,Lulu's Herb
+B120df4,ルルがくれた薬草。ＨＰ１５０回復,An herb from Lulu. Restores 150 HP
+B120e18,グット丸,Good Pill
+B120e24,味方１人のＨＰが５０回復する薬,Medicine. 50 HP to one ally
+B120e44,ベター丸,Better Pill
+B120e50,味方１人のＨＰが１５０回復する薬,Medicine. 150 HP to one ally
+B120e74,ベスト丸,Best Pill
+B120e80,味方１人のＨＰが２５０回復する薬,Medicine. 250 HP to one ally
+B120ea4,グット丸Ｓ,Good Pill S
+B120eb0,味方全員のＨＰが５０回復する薬,Medicine. 50 HP to all allies
+B120ed0,ベター丸Ｓ,Better Pill S
+B120edc,味方全員のＨＰが１５０回復する薬,Medicine. 150 HP to all allies
+B120f00,ベスト丸Ｓ,Best Pill S
+B120f0c,味方全員のＨＰが２５０回復する薬,Medicine. 250 HP to all allies
+B120f30,雪割り草,Snowdrop
+B120f3c,寒い土地に咲く花。ＨＰ１０回復,Blooms in cold lands. 10 HP
+B120f5c,雪割り桜,Snow Cherry
+B120f68,幸運を呼ぶ花。ＨＰ５０回復,A lucky flower. 50 HP
+B120f84,ホウオウの舌,Fire Tongue
+B120f94,戦闘中に使うと一定時間体力が回復,"In battle, restores HP for a while"
+B120fb8,雪男の水虫,Yeti Fungus
+B120fc4,ＨＰは完全回復するがＴＰは０に…,"Full HP, but TP drops to 0..."
+B120fe8,幸運クッキー,Lucky Cookie
+B120ff8,食べると色々な良いことが起こる,Eat it and all sorts of good happens
+B121018,ぺろぺろ,Lick-Lick
+B121024,攻撃と防御が一時的に上昇するが…,"Raises attack and defense, but..."
+B121048,スターライト,Starlight
+B121058,星の輝きで味方１人のＴＰ２０回復,Starshine. 20 TP to one ally
+B12107c,ムーンライト,Moonlight
+B12108c,月の光で味方１人のＴＰが５０回復,Moonlight. 50 TP to one ally
+B1210b0,サンライト,Sunlight
+B1210bc,陽の光で味方１人のＴＰ１００回復,Sunshine. 100 TP to one ally
+B1210e0,蚊の目玉,Mosquito Eye
+B1210ec,戦闘中に使うと一定時間ＴＰが回復,"In battle, restores TP for a while"
+B121110,蝿の糞,Fly Poop
+B121118,ＴＰは完全回復するがＨＰは１に…,"Full TP, but HP drops to 1..."
+B12113c,サクリコーン,Sacricorn
+B12114c,当アイテムは削除,Item deleted
+B121160,メン子ゼリー,Menko Jelly
+B121170,１バンバン,1 Bang Bang
+B12117c,井村屋肉まん,Imuraya Bun
+B12118c,あんまん,Bean Bun
+B121198,ピザ肉まん,Pizza Bun
+B1211a4,カムカムバク,Come Back
+B1211b4,戦闘不能状態を回復する薬,Revives a fallen ally
+B1211d0,ドクケスミン,Poisonaway
+B1211e0,毒（ＨＰ減少）状態を回復する薬,Cures poison (HP loss)
+B121200,アサメザミン,Wakemin
+B121210,眠り（行動不能）状態を回復する薬,Cures sleep (can't act)
+B121234,サンケスミン,Acidaway
+B121244,酸（ＴＰ減少）状態を回復する薬,Cures acid (TP loss)
+B121264,シヤベルミン,Speakmin
+B121274,沈黙（呪文不可）状態を回復する薬,Cures silence (no spells)
+B121298,ＥＹＥ救ビー,EYE Cure-B
+B1212a8,暗闇（命中率低下）を回復する薬,Cures blind (lower accuracy)
+B1212c8,シソジン,Coldaway
+B1212d4,風邪（ＨＰとＴＰ減少）を治す薬,Cures a cold (HP and TP loss)
+B1212f4,リムーブカス,Remove Curse
+B121304,呪い（魔法使用禁止）を回復する薬,Cures curse (no magic)
+B121328,太陽の茶,Sun Tea
+B121334,混乱（敵味方攻撃）を回復する薬,Cures confusion (hits anyone)
+B121354,ピコハンマー,Toy Hammer
+B121364,混乱と沈黙を回復。何度でも使える,"Cures confusion, silence. Reusable"
+B121388,超レアチョコ,Rare Choco
+B121398,アリサのチョコ。能力を２５％上昇,Alisa's choco. Abilities +25％
+B1213bc,牛の胆石,Ox Gallstone
+B1213c8,漢方の力で防御力が１２．５％上昇,Herbal power. Defense +12.5％
+B1213ec,竜の耳クソ,Dragon Earwax
+B1213f8,聖なる力で防御力が２５％上昇,Holy power. Defense +25％
+B121418,青い珊瑚礁,Blue Lagoon
+B121424,南の風に乗って防御力が２５％上昇,A southern breeze. Defense +25％
+B121448,一角獣の角,Unicorn Horn
+B121454,漢方の力で攻撃力が１２．５％上昇,Herbal power. Attack +12.5％
+B121478,キリンの爪,Kirin Claw
+B121484,聖なる力で攻撃力が２５％上昇,Holy power. Attack +25％
+B1214a4,究極強靭丸,Ultra Tough Pill
+B1214b0,ジェニーの発明品。戦闘経験値２倍,Jenny's invention. Double EXP
+B1214d4,未完発割爆弾,Dud Bomb
+B1214e4,ジェニーの発明品。敵全体ダメージ,Jenny's invention. Hits all foes
+B121508,生物チョコ,Bio Choco
+B121514,ジェニーのチョコ。敵全体ダメージ,Jenny's choco. Hits all foes
+B121538,黒い花ビラ,Black Petals
+B121544,黒く変色した花。敵全体大ダメージ,"Blackened flower. Big hit, all foes"
+B121568,爆竹ボム,Firecracker
+B121574,景気づけの花火。敵全体小ダメージ,"Festive fireworks. Small hit, all"
+B121598,レッドストン,Redstone
+B1215a8,炎の精霊石。敵１体に炎のダメージ,"Fire spirit stone. Fire hit, 1 foe"
+B1215cc,イエロストン,Yellowstone
+B1215dc,雷の精霊石。敵１体に雷のダメージ,Thunder spirit stone. 1 foe
+B121600,サンストーン,Sunstone
+B121610,光の精霊石。敵１体に光のダメージ,Light spirit stone. 1 foe
+B121634,赤いタマゴ,Red Egg
+B121640,敵１体に炎のダメージを与える卵,An egg that burns one foe
+B121660,青いタマゴ,Blue Egg
+B12166c,敵１体に氷のダメージを与える卵,An egg that freezes one foe
+B12168c,黄色いタマゴ,Yellow Egg
+B12169c,敵１体に雷のダメージを与える卵,An egg that shocks one foe
+B1216bc,固ゆでタマゴ,Boiled Egg
+B1216cc,敵１体に投げるハードボイルドな卵,A hard-boiled egg to throw at a foe
+B1216f0,金のタマゴ,Golden Egg
+B1216fc,敵１体に光のダメージを与える卵,An egg of light damage for one foe
+B12171c,くされタマゴ,Rotten Egg
+B12172c,賞味期限切れの卵。敵１体を毒に…,Past its date. Poisons a foe...
+B121750,七色のタマゴ,Rainbow Egg
+B121760,七色の魔法効果がランダムで発動,A random rainbow magic effect
+B121780,ゲートウェイ,Gateway
+B121790,迷宮から脱出できる魔法のゲート,A magic gate out of dungeons
+B1217b0,アーロンの剣,Aaron's Sword
+B1217c0,闇の壁をも切り裂く剣,Cuts even the wall of darkness
+B1217d8,愛妻弁当,Loving Lunch
+B1217e4,禅剛の妻の愛情が詰まっている弁当,Lunch full of Zengo's wife's love
+B121efc,毛皮,Fur
+B121f08,クリスタル,Crystal
+B121f18,ルビー,Ruby
+B121f20,時計,Clock
+B121f30,真珠,Pearl
+B121f3c,サファイア,Sapphire
+B121f48,パラライト,Paralite
+B121f58,歯車,Gear
+B121f60,黒メノウ,Onyx
+B121f6c,アクアマリン,Aquamarine
+B121f7c,竜のウロコ,Dragon Scale
+B121f88,ダイヤモンド,Diamond
+B121f98,マン桃,Man Peach
+B121fa0,アンバー,Amber
+B122170,みんな,everyone
+B122178,%sのＨＰが%d回復した,%s recovered %d HP
+B122190,%sの状態が回復した,%s recovered
+B1221a4,%sの攻撃力が上昇した,%s's attack rose
+B1221bc,%sの防御力が上昇した,%s's defense rose
+B1221d4,%sの素早さが上昇した,%s's speed rose
+B1221ec,現在未対応　高清水\n,Not supported yet (Takashimizu)\n
+B122200,治回,Heal
+B122208,ヒーラ,Heal
+B122210,１人のＨＰを約３０回復,About 30 HP to one ally
+B122228,癒回,Heal+
+B122230,ヒーライ,Heal Plus
+B12223c,１人のＨＰを約１２０回復,About 120 HP to one ally
+B122258,快回,HealL
+B122260,ヒーライフ,Heal Life
+B12226c,１人のＨＰを約３００回復,About 300 HP to one ally
+B122288,皆治,HealA
+B122290,ミナヒーラ,Heal All
+B12229c,全員のＨＰを約３０回復,About 30 HP to all allies
+B1222b4,皆癒,Heal+A
+B1222bc,ミナヒーライ,Heal Plus All
+B1222cc,全員のＨＰを約１２０回復,About 120 HP to all allies
+B1222e8,皆快,HealLA
+B1222f0,ミナヒーライフ,Heal Life All
+B122300,全員のＨＰを約３００回復,About 300 HP to all allies
+B12231c,清人,Clean
+B122324,クリーンマン,Clean Man
+B122334,１人の必殺/呪い/戦闘不能以外を回復,"Cures 1 ally, except doom/curse/KO"
+B122358,皆清,CleanA
+B122360,ミナクリーン,Clean All
+B122370,全員の必殺/呪い/戦闘不能以外を回復,"Cures all, except doom/curse/KO"
+B122394,活魂,Soul
+B12239c,ソウルマン,Soulman
+B1223a8,１人の戦闘不能を回復,Revives one fallen ally
+B1223c0,見像,Mijon
+B1223c8,ミジョン,Mijon
+B1223d4,敵１体の弱点を看破する,Sees one foe's weakness
+B1223ec,力人,Power
+B1223f4,パワーマン,Powerman
+B122400,１人の攻撃力を上昇させる,Raises one ally's attack
+B12241c,堅人,Hard
+B122424,ハードマン,Hardman
+B122430,１人の防御力を上昇させる,Raises one ally's defense
+B12244c,速人,Fast
+B122454,ファストマン,Fastman
+B122464,１人の素早さを上昇させる,Raises one ally's speed
+B122480,皆力,PowA
+B122488,ミナパワー,Power All
+B122494,全員の攻撃力を上昇させる,Raises all allies' attack
+B1224b0,皆堅,HardA
+B1224b8,ミナハード,Hard All
+B1224c4,全員の防御力を上昇させる,Raises all allies' defense
+B1224e0,皆速,FastA
+B1224e8,ミナファスト,Fast All
+B1224f8,全員の素早さを上昇させる,Raises all allies' speed
+B122514,弱人,Weak
+B12251c,ウィークマン,Weakman
+B12252c,敵１体の攻撃力を低下させる,Lowers one foe's attack
+B122548,軟人,Soft
+B122550,ソフトマン,Softman
+B12255c,敵１体の防御力を低下させる,Lowers one foe's defense
+B122578,遅人,Slow
+B122580,スローマン,Slowman
+B12258c,敵１体の素早さを低下させる,Lowers one foe's speed
+B1225a8,皆弱,WeakA
+B1225b0,ミナウィーク,Weak All
+B1225c0,敵全体の攻撃力を低下させる,Lowers all foes' attack
+B1225dc,皆軟,SoftA
+B1225e4,ミナソフト,Soft All
+B1225f0,敵全体の防御力を低下させる,Lowers all foes' defense
+B12260c,皆遅,SlowA
+B122614,ミナスロー,Slow All
+B122620,敵全体の素早さを低下させる,Lowers all foes' speed
+B12263c,幻霧,Fog
+B122644,ヘッジフォグ,Hedge Fog
+B122654,敵全体の命中率を低下させる,Lowers all foes' accuracy
+B122670,魔除,Dispel
+B122678,ジョスペル,Dispel
+B122684,１人の弱化/強化状態を復帰,Undoes 1 ally's weak/strong states
+B1226a0,乱心,Upwrap
+B1226a8,アップラッパー,Uprapper
+B1226b8,敵１体を混乱させる　ボス無効,Confuses one foe. Not on bosses
+B1226d8,精抜,Vamp
+B1226e0,バンパイア,Vampire
+B1226ec,敵１体のＨＰを吸収する　ボス無効,Drains one foe's HP. Not on bosses
+B122710,気抜,Succ
+B122718,サキュバス,Succubus
+B122724,敵１体のＴＰを吸収する,Drains one foe's TP
+B12273c,抜魂,Backon
+B122744,バックオン,Backon
+B122750,敵１体を即死させる　ボス無効,Kills one foe. Not on bosses
+B122770,天駆,Sky
+B122778,スカイウォーカー,Skywalker
+B12278c,行った事のある街へ瞬間移動,Warp to a town you've been to
+B1227a8,戻脚,Return
+B1227b0,リターンフット,Return Foot
+B1227c0,迷宮から脱出,Escape from a dungeon
+B1227d0,運命の輪,Wheel
+B1227dc,クロック,Clock
+B1227e8,昼と夜を交換する,Swaps day and night
+B122ae4,雷鳴波,Thunder Wave
+B122aec,敵全体に雷で小ダメージ,Thunder. Light damage to all foes
+B122b04,雷王波,Thunder King Wave
+B122b0c,敵１体に雷で中ダメージ,Thunder. Medium damage to one foe
+B122b24,雷神波,Raijin Wave
+B122b2c,敵１体に雷で大ダメージ,Thunder. Heavy damage to one foe
+B122b44,雷轟波,Thunderclap Wave
+B122b4c,敵全体に雷で中ダメージ,Thunder. Medium damage to all foes
+B122b64,雷電波,Lightning Wave
+B122b6c,敵１体を行動不能にする　ボス無効,Stops one foe. Not on bosses
+B122b90,霊光波,Spirit Light Wave
+B122b98,敵１体に光で中ダメージ,Light. Medium damage to one foe
+B122bb0,ささやかな眠り,Little Nap
+B122bc0,敵１体を眠らせる　ボス無効,Puts one foe to sleep. Not on bosses
+B122bdc,天空の怒り,Heaven's Wrath
+B122be8,敵全体に光で中ダメージ,Light. Medium damage to all foes
+B122c00,聖なる祈り,Holy Prayer
+B122c0c,敵を撤退させる　ボス無効,Drives foes away. Not on bosses
+B122c28,光ある喜び,Joy of Light
+B122c34,１人の武器に光の祝福をさずける,Blesses one ally's weapon with light
+B122c54,大地の怒り,Wrath of the Earth
+B122c60,敵全体に大地の力で中ダメージ,Earth. Medium damage to all foes
+B122c80,運命の輪,Wheel of Fate
+B122c8c,魔法に移動したので削除,Deleted: moved to magic
+B122ca4,ルーレット,Roulette
+B122cb0,６発の弾のどれか１発で勝負,One of six bullets decides it
+B122ccc,ロデオ,Rodeo
+B122cd4,敵全体に中ダメージ,Medium damage to all foes
+B122ce8,ボイス,Voice
+B122cf0,敵全体を行動不能にする　ボス無効,Stops all foes. Not on bosses
+B122d14,ハリケーン,Hurricane
+B122d20,敵１体に風で中ダメージ,Wind. Medium damage to one foe
+B122d38,ラッキー,Lucky
+B122d44,回避率が上昇する,Raises evasion
+B122d58,ロープ,Rope
+B122d60,敵１体に縄で中ダメージ＋行動不能,"Rope. Medium damage, stops one foe"
+B122d84,戦神の太鼓,War God's Drum
+B122d90,自分のレベルを上昇させる,Raises your own level
+B122dac,大地の響き,Echo of the Earth
+B122db8,敵１体に大地の力で中ダメージ,Earth. Medium damage to one foe
+B122dd8,水龍の歌,Water Dragon Song
+B122de4,敵１体に水龍の力で中ダメージ,"Water dragon. Medium hit, one foe"
+B122e04,白鷹の舞,White Hawk Dance
+B122e10,敵全体に白鷹の力で中ダメージ,"White hawk. Medium hit, all foes"
+B122e30,虹の輝き,Rainbow Radiance
+B122e3c,全員のＨＰと状態が回復,Heals all allies' HP and status
+B122e54,戦神降臨,War God's Descent
+B122e60,防御を捨てて戦闘力を上昇させる,Drops defense for battle power
+B122e80,レプリカ,Replica
+B122e8c,分身を作り出し回避率を上昇させる,Makes a double. Raises evasion
+B122eb0,ファイヤーバード,Firebird
+B122ec4,火の鳥を作りだし敵全体に中ダメージ,Fire bird. Medium damage to all foes
+B122ee8,玉すだれ,Tamasudare
+B122ef4,弱い敵を吹き飛ばす　ボス無効,Blows weak foes away. Not on bosses
+B122f14,バンザイ,Banzai
+B122f20,防御を捨てて敵１体に突撃する,"Charges one foe, no defense"
+B122f40,勧進帳,Kanjincho
+B122f48,悟りを開いて様々な攻撃,"Enlightened, attacks many ways"
+B122f60,男のフトコロ,A Man's Pocket
+B122f70,フトコロから何かを取りだして…,Pulls something from his pocket...
+B122f90,水芸,Water Trick
+B122f98,敵全体に水の力で中ダメージ,Water. Medium damage to all foes
+B122fb4,紙切り,Paper Cut
+B122fbc,紙切りをして様々な効果が…,Cuts paper for various effects...
+B122fd8,第１の封印,First Seal
+B122fe4,１人のレベルを上昇させる,Raises one ally's level
+B123000,第２の封印,Second Seal
+B12300c,敵１体を混乱状態にする　ボス無効,Confuses one foe. Not on bosses
+B123030,第３の封印,Third Seal
+B12303c,ＨＰを低い人に合わせる　ボス無効,HP down to the lowest. Not on bosses
+B123060,第４の封印,Fourth Seal
+B12306c,敵１体に死を与える　ボス無効,Gives one foe death. Not on bosses
+B12308c,第５の封印,Fifth Seal
+B123098,敵全体に闇の力で中ダメージ,Dark. Medium damage to all foes
+B1230b4,第６の封印,Sixth Seal
+B1230c0,敵全体に星々の力で大ダメージ,Stars. Heavy damage to all foes
+B1230e0,カーニバル,Carnival
+B1230ec,ラスタ,Rasta
+B1230f4,敵か味方の１人に大ダメージ,Heavy damage to a foe or an ally
+B123110,怒りの鉄拳,Fist of Fury
+B12311c,怒りを開放して敵１体に大ダメージ,"Rage set free. Heavy hit, one foe"
+B123140,侍魂,Samurai Spirit
+B123148,あふれる侍魂で敵１体に大ダメージ,"Samurai soul. Heavy hit, one foe"
+B12316c,愛の狩人,Hunters of Love
+B123178,雷神＋禅剛　敵全体混乱　ボス無効,Raijin+Zengo. Confuse all. No boss
+B12319c,ゲッタウェイ,The Getaway
+B1231ac,雷神＋夕能　４万＄で大ダメージ,"Raijin+Yuno. $40,000 heavy hit"
+B1231cc,レッドサン,Red Sun
+B1231d8,雷神＋エース　敵全体継続ダメージ,"Raijin+Ace. Lasting damage, all"
+B1231fc,スターゲイト,Stargate
+B12320c,雷神＋星夜　敵全体にダメージ,Raijin+Seiya. Damage to all foes
+B12322c,エデンの東,East of Eden
+B123238,雷神＋夢見　二人以外全員ダメージ,Raijin+Yumemi. Hits all but the two
+B12325c,風と共に去りぬ,Gone with the Wind
+B12326c,エース＋夢見　敵全体にダメージ,Ace+Yumemi. Damage to all foes
+B12328c,明日に向って撃て,Butch & Sundance
+B1232a0,エース＋夕能　敵全マヒ　ボス無効,Ace+Yuno. Paralyze all. No boss
+B1232c4,美女と野獣,Beauty & the Beast
+B1232d0,夢見＋禅剛　敵全体ダメージ＋回復,Yumemi+Zengo. Hit all + heal
+B1232f4,俺達に明日はない,Bonnie and Clyde
+B123308,禅剛＋夕能　敵全体防御０　ボス無効,Zengo+Yuno. All foes' DEF 0. No boss
+B12332c,シャイニング,The Shining
+B12333c,夢見＋夕能　敵全体に光でダメージ,Yumemi+Yuno. Light hits all foes
+B123360,ピンポイント,Pinpoint
+B123370,敵１体に150％のダメージ,150％ damage to one foe
+B123388,ダブル,Double
+B123390,２回攻撃,Attacks twice
+B12339c,ソニック,Sonic
+B1233a8,敵全体攻撃,Hits all foes
+B1233b4,スモーク,Smoke
+B1233c0,命中率50％低下,Accuracy -50％
+B1233d0,ミス,Miss
+B1233d8,何もなし,Nothing
+B1233e4,Ｏｕｃｈ,Ouch
+B1233f0,マヒ状態になる,Paralyzed
+B123400,心眼刀,Mind's Eye Blade
+B123408,敵の攻撃をそのまま跳ねかえす,Reflects the foe's attack
+B123428,どぜうすくい,Loach Scoop
+B123438,敵全体を行動不能にする,Stops all foes
+B123450,腹芸,Belly Trick
+B123458,味方全体を行動不能にする,Stops all allies
+B123474,御用堤灯,Police Lanterns
+B123480,敵全体の攻撃力が25％低下する,All foes' attack -25％
+B1234a0,獅子舞,Lion Dance
+B1234a8,味方全体の状態が回復する,Cures all allies' status
+B1234c4,出初式,Firemen's Show
+B1234cc,敵の目標になる,Draws the enemy's attacks
+B1234dc,大和魂,Yamato Spirit
+B1234e4,味方全員のＨＰが２５％回復,Restores 25％ HP to all allies
+B123500,にぎりっぺ,Fart Grab
+B12350c,命中率低下＋火を使うとダメージ,Accuracy down + fire burns
+B12352c,いなりずし,Inari Sushi
+B123538,敵１体をマヒさせる,Paralyzes one foe
+B12354c,恋の耳かき,Love Earpick
+B123558,敵味方全員混乱,Confuses everyone
+B123568,梅こけし,Plum Kokeshi
+B123574,敵１体を倒す,Defeats one foe
+B123584,怪獣,Kaiju
+B12358c,ゴジラ、全体攻撃,A giant monster hits all
+B1235a4,東京タワー、相手の素早さＵＰ,Tokyo Tower: foe speed up
+B1235c8,みこし、攻撃１ターン休み,Mikoshi: skip one attack turn
+B1235e8,雪だるま、戦闘中、攻撃力２５％低下,Snowman: attack -25％ in battle
+B123dc0,雷神たち,Raijin's party
+B123dcc,雷神,Raijin
+B123dd4,夕能,Yuno
+B123ddc,禅剛,Zengo
+B123df4,夢見,Yumemi
+B123dfc,エース,Ace
+B123e04,火門,Kamon
+B123e0c,星夜,Seiya
+B123e14,ボブ,Bob
+B123e1c,レッドベア,Red Bear
+B123e28,ビリー,Billy
+B123e30,チェリー,Cherry
+B123e6c,ベア,Bear
+B12527c,持物を使います,Use an item
+B12528c,アイテムの表示位置を入換えます,Change the order of items
+B1252ac,アイテムを整理します,Sort the items
+B1252c4,アイテムを捨てます,Throw an item away
+B1252e8,魔法を使います,Use magic
+B1252f8,魔法の表示位置を入換えます,Change the order of spells
+B12531c,ゲームをセーブします,Save the game
+B125334,戦闘時のＡＩ機能を設定します,Set the battle AI
+B125354,システムの設定を変更します,Change system settings
+B125590,道具・武具・宝物の順で整理します,"Sort: items, gear, treasures"
+B1255b4,ＭＰが足りません,Not enough MP
+B1255c8,呪いの影響のため使用できません,Cursed: can't be used
+B1255e8,ここでは使用できません,Can't be used here
+B125690,誰の奥義を入れ替えますか？,Whose arts do you want to swap?
+B12572c,誰に使いますか？,Use it on whom?
+B125740,効果は無かった,It had no effect
+B125750,どこの装備を変更しますか？,Which slot do you want to change?
+B12576c,武具・道具・宝物の順で整理します,"Sort: gear, items, treasures"
+B125790,宝物・道具・武具の順で整理します,"Sort: treasures, items, gear"
+B1257c0,整理しました,Sorted
+B1257d0,これを捨てることはできません,This can't be thrown away
+B1257f0,本当に捨てますか？　×キャンセル,Really throw it away?  X Cancel
+B125814,誰の装備を変更しますか？,Change whose equipment?
+B125844,新規セーブする為の\n空き容量が足りません。\nセーブデータ削除に進みますか？\n\n　　○はい　　×いいえ,Not enough free space\nfor new save data.\nGo on to delete save data?\n\n    O Yes    X No
+B1258a8,ここではセーブできません,You can't save here
+B1258c4,キャラクターを選択してください,Please choose a character
+B125948,ＴＰが足りません,Not enough TP
+B12595c,お金が足りないため使用できません,Not enough money to use it
+B125a8c,アンカレッジ,Anchorage
+B125a9c,フェアバンクス,Fairbanks
+B125aac,ノーム,Nome
+B125af4,シアトル,Seattle
+B125b00,イエローストーン,Yellowstone
+B125b14,ポートランド,Portland
+B125b24,レイク・タホ,Lake Tahoe
+B125b84,サンフランシスコ,San Francisco
+B125b98,ロサンゼルス,Los Angeles
+B125ba8,ヨセミテの入口,Yosemite Gate
+B125bf8,ラスベガス,Las Vegas
+B125c04,モニュメントバレー,Monument Valley
+B125c18,フェニックス,Phoenix
+B125c28,トゥームストン,Tombstone
+B125c88,カールズバッド,Carlsbad
+B125c98,ダラス,Dallas
+B125ca0,国境の街・テキサス側,Border Town (Texas)
+B125cf8,国境の街・エルパソ,Border Town El Paso
+B125d0c,メキシコシティ,Mexico City
+B125d1c,オアハカ,Oaxaca
+B125d68,ラシュモア,Rushmore
+B125d74,ミズーリ,Missouri
+B125d80,ミネアポリス,Minneapolis
+B125d90,セントポール,St. Paul
+B125da0,ソルトレイクシティ,Salt Lake City
+B125e14,デトロイト,Detroit
+B125e20,インディアナポリス,Indianapolis
+B125e64,アトランタ,Atlanta
+B125e70,メンフィス,Memphis
+B125eac,ニューオリンズ,New Orleans
+B125f08,アラスカ,Alaska
+B125f14,モンタナ,Montana
+B125f20,カリフォルニア,California
+B125f30,アリゾナ,Arizona
+B125f3c,テキサス,Texas
+B125f48,メキシコ,Mexico
+B125f54,ミネソタ,Minnesota
+B125f60,ミシガン,Michigan
+B125f6c,フロリダ,Florida
+B125f78,ルイジアナ,Louisiana
+B126254,持物を使います,Use an item
+B12626c,魔法を使います,Use magic
+B12627c,消費ＭＰ,MP Cost
+B126288,残りＭＰ,MP Left
+B126298,どこへ行きますか？,Where to?
+B1262ac,誰の奥義を入れ替えますか？,Whose arts do you want to swap?
+B1262c8,消費ＴＰ,TP Cost
+B1262d4,残りＴＰ,TP Left
+B1262e0,キャラクターを選択してください,Please choose a character
+B126300,自動で攻撃します,Auto-attacks
+B126314,自動で奥義を使用します,Uses arts automatically
+B12632c,自動で回復魔法を使用します,Uses healing magic automatically
+B126348,自動で補助魔法を使用します,Auto support magic
+B126364,全員の設定を同一にすることができます,Give everyone the same settings
+B1263a4,雷　神,Raijin
+B1263ac,夢　見,Yumemi
+B1263b4,エース,Ace
+B1263bc,夕　能,Yuno
+B1263c4,火　門,Kamon
+B1263cc,禅　剛,Zengo
+B1263d4,星　夜,Seiya
+B1263dc,ボ　ブ,Bob
+B1263e4,ベ　ア,Bear
+B1263ec,ビリー,Billy
+B126428,オートバトル,Auto Battle
+B126438,ＯＮ,ON
+B126440,奥義,Arts
+B126448,ＯＦＦ,OFF
+B126450,回復魔法,Healing
+B12645c,補助魔法,Support
+B126468,全員の設定,Everyone
+B126474,同じ,Same
+B12647c,別々,Each
+B126484,メッセージの速度を変更します,Change the text speed
+B1264a4,歩く速さを変更します,Change walk speed
+B1264bc,カーソルの表示位置設定を変更します,Change where the cursor starts
+B1264e0,戦闘時のアニメーション設定を変更します,Change battle animation settings
+B126518,メッセージ速度,Text Speed
+B126528,歩く速度,Walk Speed
+B126534,カーソル記憶,Cursor
+B126544,速い,Fast
+B12654c,遅い,Slow
+B126554,普通,Mid
+B12655c,記憶,Keep
+B126564,戻す,Home
+B12656c,誰の装備を変更しますか？,Change whose equipment?
+B126588,攻撃力,Attack
+B126590,防御力,Defense
+B126598,素早さ,Speed
+B1265a4,腕装備,Arms
+B1265ac,胴装備,Body
+B1265b4,脚装備,Legs
+B1265bc,その他,Other
+B1265dc,＿＿＿＿＿,_____
+B126600,中国宝くじ,China Lottery
+B12660c,中華街で使える福引き券,A raffle ticket for Chinatown
+B126624,タマゴ,Egg
+B12662c,卵売り少女が売っている卵,An egg from the egg-selling girl
+B126648,赤ピース,Red Piece
+B126654,赤いジグソーパズルのピース,A red jigsaw puzzle piece
+B126670,青ピース,Blue Piece
+B12667c,青いジグソーパズルのピース,A blue jigsaw puzzle piece
+B126698,黄ピース,Yellow Piece
+B1266a4,黄色いジグソーパズルのピース,A yellow jigsaw puzzle piece
+B1266c4,ベアの手紙,Bear's Letter
+B1266d0,助けを求めるレッドベアからの手紙,A letter from Red Bear asking for help
+B1266f4,バタビアの種,Batavia Seed
+B126704,巨大な食人植物の種,Seed of a giant man-eating plant
+B126718,イーグルの翼,Eagle Wing
+B126728,風を受けて空を飛べる赤き民の秘宝,Red Folk treasure: fly on the wind
+B12674c,ネコ耳ドール,Cat-Ear Doll
+B12675c,ネコ耳の付いた可愛らしいコケシ,A cute kokeshi doll with cat ears
+B12677c,都来への手紙,Letter to Torai
+B12678c,夢見から預かった都来あての手紙,Yumemi's letter for Torai
+B1267ac,謎のメモ,Strange Memo
+B1267dc,黒いユリ,Black Lily
+B1267e8,悲しみを吸い込んで成長した黒ユリ,A lily grown black from sorrow
+B12680c,赤いタンポポ,Red Dandelion
+B12681c,死体の上に咲く珍しいタンポポ,A rare dandelion that grows on corpses
+B12683c,青トカゲの尾,Blue Lizard Tail
+B12684c,切り捨てられた恨みがこもる青い尾,"A tail cut off, full of grudge"
+B126870,黄色い石ケン,Yellow Soap
+B126880,囚人たちの垢で黄色く変色した石鹸,Soap yellowed by prisoners' grime
+B1268a4,独房のカギ,Cell Key
+B1268b0,刑務所にある独房の扉を開く鍵,Opens a prison cell door
+B1268d0,牢屋のカギ,Jail Key
+B1268dc,未使用,Unused
+B1268e4,聖林新聞,Holywood News
+B1268f0,ハリウッド新聞。夢見逮捕を報じる,Hollywood paper. Yumemi arrested
+B126914,オルゴール,Music Box
+B126920,ドナルドと恋人ペグの思い出の品,Memento of Donald and his love Peg
+B126940,豚顔のカギ,Pig-Face Key
+B12694c,カールズバット洞窟の入口を開く鍵,Opens the Carlsbad Cavern entrance
+B126970,炎のテキーラ,Flame Tequila
+B126980,血のように赤く輝く宝石,A gem that glows blood-red
+B126998,バケツ,Bucket
+B1269a0,画家スチュアートが愛用するバケツ,Painter Stewart's favorite bucket
+B1269c4,涙のしずく,Teardrop
+B1269d0,清き心、虹の橋を架ける,A pure heart builds a rainbow bridge
+B1269e8,エッグ・キー,Egg Key
+B1269f8,『ＤＥＶＯ』と書かれた卵形の鍵,"An egg-shaped key marked ""DEVO"""
+B126a18,思い出のカギ,Memory Key
+B126a28,子供時代の思い出を開く鍵,Unlocks childhood memories
+B126a44,マグーの手紙,Magoo's Note
+B126a54,少年時代のマグーが書いた手紙,A letter Magoo wrote as a boy
+B126a74,小型爆弾,Small Bomb
+B126a80,太陽十字軍お手製の爆弾,A homemade Sun Crusader bomb
+B126a98,神獣の珠,Holy Beast Orb
+B126aa4,心の中の魔物を飼い慣らした証,Proof of taming the monster within
+B126ac4,アンの思い出,Ann's Memento
+B126ad4,アン・ソロジーの卒業証書,Ann Sorgy's diploma
+B126af0,ジェニー証書,Jenny Diploma
+B126b00,ジェニー・ミードの卒業証書,Jenny Mead's diploma
+B126b1c,キス付き証書,Kissed Diploma
+B126b2c,アリサ・スターの卒業証書,Alisa Star's diploma
+B126b48,石の心臓,Stone Heart
+B126b54,いけにえの体内に埋め込んだ石の心臓,A stone heart set in a sacrifice
+B126b78,中華爆裂丸,China Blast Pill
+B126b84,中国四千年の歴史が凝縮された爆薬,Packs 4000 years of Chinese history
+B126ba8,桜のカギ,Cherry Key
+B126bb4,桜の花が彫りこまれているカギ,A key carved with cherry blossoms
+B126bd4,闇のカギ,Darkness Key
+B126be0,闇の紋章が描かれているカギ,A key with the Darkness crest
+B126bfc,暗黒のカギ,Dark Key
+B126c08,暗黒の紋章が描かれているカギ,A key with the Dark crest
+B126c28,深淵のカギ,Abyss Key
+B126c34,深淵の紋章が描かれているカギ,A key with the Abyss crest
+B126c54,漆黒のカギ,Jet-Black Key
+B126c60,漆黒の紋章が描かれているカギ,A key with the Jet-Black crest
+B126c80,豹のカギ,Leopard Key
+B126c8c,豹の模様が形取られているカギ,A key shaped like a leopard
+B126cac,鷹のカギ,Hawk Key
+B126cb8,鷹の模様が形取られているカギ,A key shaped like a hawk
+B126cd8,蛇のカギ,Snake Key
+B126ce4,蛇の模様が形取られているカギ,A key shaped like a snake
+B126d04,虎のカギ,Tiger Key
+B126d10,虎の模様が形取られているカギ,A key shaped like a tiger
+B126d30,狼のカギ,Wolf Key
+B126d3c,狼の模様が形取られているカギ,A key shaped like a wolf
+B126d5c,魔獣のカギ,Beast Key
+B126d68,魔獣の模様が形取られているカギ,A key shaped like a beast
 B149768,もうオブジェクト無いっす\n,
 B14a1bc,{x03}宝箱があります。開けますか？{x0D}{x06},
 B14a1dc,{x03}%sは　%sを{x0D}手に入れました。,
@@ -963,9 +959,7 @@ B14a9f4,伝説の魔物,
 B14aa18,…ん？　ちょっと待て！{x0D}あんたたちに　グッド・ニュースがある！,
 B14aa58,さらに！　%s系の魔物を　%D匹\n倒したことになる！,
 B14aa88,%s！　あんたは　これで\n%s系の魔物を　%D匹\n倒したことになるぞ！,
-B14aabc,になるぞ！,
 B14aac8,これは　オレからのプレゼントだ！{x0D}さぁ！　受け取ってくれ！,
-B14aaec,氈I　受け取ってくれ！,
 B14ab04,男は%sに　%sの勲章を\n授けました。,
 B14ab28,%sの　%sが\n１０　上がりました。,
 B14ab48,これで勲章が　%Dつになったな！,

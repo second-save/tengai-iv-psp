@@ -90,17 +90,22 @@ def prx_rows(prx):
 # their base register across jumps (no lui found): all point into .bss. KEEP: relocation targets that decode as
 # text but are data (garbage near the archive TOCs, a font character table, two hex-digit tables code indexes into).
 BOOT = 'boot.bin'
+# FALSE_LO: LO16s reached at run time with `lui v0, 1` (two callbacks, code 0xaabc / 0xaaec) whose nearest lui in the
+# code is another one: not text references (code 0x5c724 / 0x60c28); the loader's own HI16->LO16 pairing confirms
+# every other text reference. KEEP also holds the line-break character tables (0x149090..).
 BOOT_UNRESOLVED = (0x5ad3c, 0x6d1fc, 0x6dcd8, 0x6dd20, 0x6dd64, 0x6e2b0)
-BOOT_KEEP = (0x105af0, 0x123da8, 0x149098, 0x14ac58, 0x14ac80)
+BOOT_KEEP = (0x105af0, 0x123da8, 0x149090, 0x149098, 0x1490a8, 0x1490b4, 0x14ac58, 0x14ac80)
+BOOT_FALSE_LO = (0x5c73c, 0x5c744, 0x60c40, 0x60c48)
+BOOT_OPTS = dict(unresolved_ok=BOOT_UNRESOLVED, keep=BOOT_KEEP, false_lo=BOOT_FALSE_LO)
 
 
 def boot_rows(boot):
-    return [('B%x' % va, decode(b)) for va, b in prxtext.strings(boot, BOOT_UNRESOLVED, BOOT_KEEP)]
+    return [('B%x' % va, decode(b)) for va, b in prxtext.strings(boot, **BOOT_OPTS)]
 
 
 def apply_boot(boot):
     """BOOT.BIN with every translated `B` line from script/boot.csv put in."""
-    return apply_prx(BOOT, boot, 'B', dict(unresolved_ok=BOOT_UNRESOLVED, keep=BOOT_KEEP))
+    return apply_prx(BOOT, boot, 'B', BOOT_OPTS)
 
 
 def apply_prx(name, prx, prefix='M', opts={}):

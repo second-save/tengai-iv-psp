@@ -96,7 +96,7 @@ S93,さぁ！　かかって来い！\nこの狂楽のスカルビート様が�
 S94,はははは！　どうだ？　恐ろしいか？\nこれが　死というものだ！\n,Hahaha! How's that? Scared? This is what death is!\n
 S95,うぬぬ！　馬鹿な！\nお前たちは　死を恐れないと言うのか？\n,Grrr! Impossible! You say you don't fear death?\n
 S96,死神なんて　見慣れてるさ！\n…タロットカードでね…\n,I've seen plenty of Death! ...In tarot cards...\n
-S97,{x03}夢見は　奥義『天空の怒り』を\n習得しました。\n,"{x03}Yumemi learned the art ""Wrath of the Heavens.""\n"
+S97,{x03}夢見は　奥義『天空の怒り』を\n習得しました。\n,"{x03}Yumemi learned the art ""Heaven's Wrath.""\n"
 S98,雷神！　ありがとう！\nスカルビートを　倒したんだね！\nみんなのかたきを　討ってくれたんだね！\n,Raijin! Thank you! You beat Skull Beat! You avenged\neveryone!\n
 S99,雷神！　ボクたちも　がんばるよ！\nこれから　アラモを修理するんだ！\nそして　もう一度　君の力になる！\n,Raijin! We'll do our best too! We're going to repair the\nAlamo! And help you once again!\n
 S100,がんばろう！　雷神！\nみんなで　力を合わせて！\n暗黒教団を　ぶっつぶそう！\n,"Let's do this, Raijin! All of us, together! Let's crush\nthe Dark Cult!\n"
@@ -435,7 +435,7 @@ S432,…こうして　また新しい朝を迎えるって事が\nこんなに�
 S433,次に殺されるのは…オレかな？\n…ひょっとしたら…おまえかな？\n………ああ…また夜が来てしまう…\n,Who'll be killed next... me? ...Maybe... you? ...Ah... night is\ncoming again...\n
 S434,オレ…はずかしいよ…\n自分では　戦おうともせずに…\nただただ　おびえていた　だけだった…\n{w}犠牲になった　みんなに…\n太陽十字軍の　人たちに…\n申し訳ない気持ちで　いっぱいだよ…\n,I'm... ashamed... I didn't even try to fight... I\njust cowered...\n{w}To everyone who died... to the Sun Crusaders... I'm\nso sorry...\n
 S435,そうだ！　これ　受け取ってくれよ！\nあんたに　お礼がしたいんだ！\n,"Oh, right! Take this! I want to thank you!\n"
-S436,{x03}男は　雷神に　カムカムバクを\n手渡しました。\n,{x03}The man handed Raijin a Come Come Back.\n
+S436,{x03}男は　雷神に　カムカムバクを\n手渡しました。\n,{x03}The man handed Raijin a Come Back.\n
 S437,夫は　家で飲んだくれてて…\n顔を合わせれば　暴力をふるう…\n息子のセレトロも　家を出ていった…\n{w}でも私　負けないわ！\n死神なんかに　負けるものですか！\n生きて　生き抜いて！\n{w}そうしたらきっと　夫だって\nもとの　優しい人に戻る！\n息子だって　帰ってくるわ！\n,"My husband drinks himself stupid at home... and hits me\nwhenever he sees me... Our son Celetro left home too...\n{w}But I won't give up! I won't lose to Death! I'll live,\nI'll survive!\n{w}And then my husband will surely go back to being the\nkind man he was! And my son will come home!\n"
 S438,私の夫が死んだの…飲んだくれで…\n顔を合わせれば　暴力をふるう…\nどうしようもない　男だったけど…\n{w}でも　私が生涯で　ただひとり…\n愛した男だったの…\n,My husband died... A drunk... who hit me whenever he\nsaw me... a hopeless man...\n{w}But he was the only man I ever loved in my whole life...\n
 S439,生き抜いたわ！\n見て！　私　生き抜いたの！\n死神の魔の手から　逃げ切ったのよ！\n,I survived! Look! I survived! I escaped from\nDeath's clutches!\n
@@ -578,7 +578,7 @@ S575,また来いよ！！\n,Come again!!\n
 S576,それじゃ　真実の書に　記録するぞ！\n,Then I'll record in the Book of Truth!\n
 S577,…あまり　無理すんなよ！\n,...Don't push yourself!\n
 S578,雷神！　大丈夫か？　おい！\n…よかった！　気が付いたか…\n{w}苦戦してるみたいだな…でも　がんばれ！\nオレたち　太陽十字軍も　命を賭けて戦う！\n少ないけど　これを受け取ってくれ！\n,"Raijin! You okay? Hey! ...Thank goodness! You came to...\n{w}Looks like you're having a rough time... but hang in\nthere! We Sun Crusaders will fight with our lives too! It's\nnot much, but take this!\n"
-S579,{x03}男は雷神に　ベスト丸を２つと\nカムカムバクを１つ　手渡しました。\n,{x03}The man handed Raijin 2 Best Pills and 1 Come\nCome Back.\n
+S579,{x03}男は雷神に　ベスト丸を２つと\nカムカムバクを１つ　手渡しました。\n,{x03}The man handed Raijin 2 Best Pills and 1 Come Back.\n
 S580,さぁ！　アメリカに光を！\n,Now! Light for America!\n
 S581,主砲！　発射！！！\n,Main cannon! Fire!!!\n
 S582,さぁ！　行くぞ！　突撃だぁ！\n,Come on! Let's go! Chaaarge!\n

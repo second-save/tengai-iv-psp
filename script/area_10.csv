@@ -123,7 +123,7 @@ S120,また来いよ！！\n,Come again!!\n
 S121,それじゃ　真実の書に　記録するぞ！\n,Then I'll record in the Book of Truth!\n
 S122,…あまり　無理すんなよ！\n,...Don't push yourself!\n
 S123,雷神！　大丈夫か？　おい！\n…よかった！　気が付いたか…\n{w}苦戦してるみたいだな…でも　がんばれ！\nオレたち　太陽十字軍も　命を賭けて戦う！\n少ないけど　これを受け取ってくれ！\n,"Raijin! You okay? Hey! ...Thank goodness! You came to...\n{w}Looks like you're having a rough time... but hang in\nthere! We Sun Crusaders will fight with our lives too! It's\nnot much, but take this!\n"
-S124,{x03}男は雷神に　ベスト丸を２つと\nカムカムバクを１つ　手渡しました。\n,{x03}The man handed Raijin 2 Best Pills and 1 Come\nCome Back.\n
+S124,{x03}男は雷神に　ベスト丸を２つと\nカムカムバクを１つ　手渡しました。\n,{x03}The man handed Raijin 2 Best Pills and 1 Come Back.\n
 S125,さぁ！　アメリカに光を！\n,Now! Light for America!\n
 S126,主砲！　発射！！！\n,Main cannon! Fire!!!\n
 S127,さぁ！　行くぞ！　突撃だぁ！\n,Come on! Let's go! Chaaarge!\n
@@ -503,9 +503,9 @@ S500,あのね！　ボクん家に\n助手のお姉ちゃんが　来たんだ�
 S501,我々科学者が　きちんとしたモラルを持って\n研究に望めば　テレビはきっと\n将来　役に立つ　大発明になります！\n{w}さぁ！　これから　忙しくなりますよ！\n,"If we scientists approach our research with proper\nmorals, TV will surely become a useful invention in\nthe future!\n{w}Now! Things are going to get busy!\n"
 S502,おひさしぶりです！　雷神さん！\nあいかわらず　お忙しそうですね！\n{w}実は私も　研究が忙しくなったので\nラスベガスの学校から　助手を紹介して\nもらったんです。\n{w}ジェニーって言うんですけどね！\n彼女が　なかなか　優秀で\nほんと　助かってますよ！\n,"Long time no see, Raijin! Busy as ever, I see!\n{w}Actually, my research has gotten busy too, so the\nschool in Las Vegas introduced me to an assistant.\n{w}Her name's Jenny! She's very capable, and a real help!\n"
 S503,あら　その卒業証書は…\nあなたが雷神様でしたか…\n{w}ここに　こられたという事は\n私の発明品が　必要になった\nという事ですね？\n{w}私の研究の成果を\n試していただけるのならば\n喜んで協力いたします。\n,"Oh, that diploma... So you're Raijin...\n{w}If you've come here, then you must need my\ninventions?\n{w}If you'll test the fruits of my research, I'll gladly help.\n"
-S504,では　第一作目\n腰振る腕輪を差し上げます。\n{w}このアイテムを装備すると\n素早さが大幅にアップします。\nどうぞ　お役立て下さい。\n,"Then, my first work: I'll give you the Hip-Shake Bangle.\n{w}Equip it, and your speed goes way up. Please make\ngood use of it.\n"
-S505,{x03}ジェニーは雷神に　腰振る腕輪を\n手渡しました。\n,{x03}Jenny handed Raijin the Hip-Shake Bangle.\n
-S506,腰振る腕輪は　腰の動きを上昇させて\n素早さを確保しています。\n{w}まれに使用者の腰が\n機械についていけない事もありますが\n多少シビレるだけで済むと思います。\n,"The Hip-Shake Bangle boosts the movement of your\nhips to give you speed.\n{w}On rare occasions the user's hips can't keep up with\nthe machine, but I think you'll just feel a little numb.\n"
+S504,では　第一作目\n腰振る腕輪を差し上げます。\n{w}このアイテムを装備すると\n素早さが大幅にアップします。\nどうぞ　お役立て下さい。\n,"Then, my first work: I'll give you the Hip Shaker.\n{w}Equip it, and your speed goes way up. Please make\ngood use of it.\n"
+S505,{x03}ジェニーは雷神に　腰振る腕輪を\n手渡しました。\n,{x03}Jenny handed Raijin the Hip Shaker.\n
+S506,腰振る腕輪は　腰の動きを上昇させて\n素早さを確保しています。\n{w}まれに使用者の腰が\n機械についていけない事もありますが\n多少シビレるだけで済むと思います。\n,"The Hip Shaker boosts the movement of your\nhips to give you speed.\n{w}On rare occasions the user's hips can't keep up with\nthe machine, but I think you'll just feel a little numb.\n"
 S507,雷神様　ついに私の研究も\n人として　許されない領域まで\n来てしまいました。\n{w}今回　開発したアイテムを装備すると\n雷神様達は　生物との接触を\nさけられるように　なります。\n{w}うまく利用すれば\n無用な戦闘をさける事が可能でしょう。\n{w}世界の法則をくつがえす\n恐ろしい兵器です。\nくれぐれも多用せぬ事を…\n,"Raijin, my research has finally reached a realm humans\nshould not enter.\n{w}Equip the item I've just developed, and you'll be able to\navoid contact with living creatures.\n{w}Used well, it lets you avoid pointless battles.\n{w}A terrifying weapon that overturns the laws of the\nworld. Please don't use it too often...\n"
 S508,{x03}ジェニーは雷神に　生物平気を\n手渡しました。\n,{x03}Jenny handed Raijin the Bio-Weapon.\n
 S509,生物平気を使用し続けると　雷神様の\n成長の妨げになる事が　ございます。\n{w}手遅れになってからでは遅いので\nくれぐれも多用せぬ事を…\n,"If you keep using the Bio-Weapon, it may hold back\nyour growth, Raijin.\n{w}Once it's too late, it's too late, so please don't use it\ntoo often...\n"
