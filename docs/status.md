@@ -165,8 +165,16 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    under the eyes, then the game hung on Yumemi's drawing ("I LOVE RIZING": original JP art, area_01 tex 150_13, not
    anti-piracy). NOT reproduced headless: the mansion -> eyes -> Red Bear -> village -> altar -> pinky-promise chain
    plays the same on EN and JP, slow or fast mashing (`work/qa/c8p_*`, `c8f_*`; states `work/states/c8_en.ppst`,
-   `en_mansion*.ppst`). BOOT RAM footprint only +0x160. Waiting on the user's emulator/device and whether they
-   resumed from a savestate of an older build or OpenEmu's PPSSPP core.
+   `en_mansion*.ppst`). BOOT RAM footprint only +0x160.
+   Batocera (PPSSPP v1.20.4, same ISO md5): user's state copied to `work/bato/stuck.ppst` (at "Sam! Run!"), their
+   in-game saves (New Orleans 0:07:32, in the mansion corridor) to `work/bato/SAVEDATA/`. Loading the state headless
+   reproduces it, so it is game state, not the renderer: the eyes-cutscene sprites (objects 144-150 at 0x1a9500,
+   stride 0x70, texture 0x08f20d00 = area_01 sec 73 canopy; smoke 0x08ef8480) are drawn from the start of E76 and
+   never hidden; later their stale texture address holds sec 150 ("I LOVE RIZING"), drawn over the altar scene while
+   the dialogue goes on (not a hang). RAM code/strings/module match today's build (not an old-build state). Copying my
+   RAM into theirs (module .bss, 0x18f000-0x193000, sprite table) does not clear it; nothing reproduces from their
+   save via warps, menus, battles or fleeing. Next: the user's exact route from the save (or a state before the
+   mansion exit), and the JP ISO on Batocera at the same spot.
 -1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
    kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
