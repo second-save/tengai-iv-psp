@@ -40,7 +40,8 @@ def main():
     ap.add_argument('--hits', type=int, default=40)
     ap.add_argument('--find')
     a = ap.parse_args()
-    r = psp.Run(os.environ['PPSSPP_HEADLESS'], a.iso, 'work/qa/memwatch', state=a.state)
+    # STATE "none": cold boot (the debugger stops at the module entry, before any game code: boot-time loads)
+    r = psp.Run(os.environ['PPSSPP_HEADLESS'], a.iso, 'work/qa/memwatch', state=None if a.state == 'none' else a.state)
     ws = r.ws
     ws.s.settimeout(60)
     try:

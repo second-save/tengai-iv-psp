@@ -86,12 +86,29 @@ def prx_rows(prx):
     return [('M%x' % va, decode(b)) for va, b in prxtext.strings(prx)]
 
 
-def apply_prx(name, prx):
+# BOOT.BIN text (items, skills, spells, menus, battle messages: `B<vaddr>` ids in script/boot.csv). Six LO16s keep
+# their base register across jumps (no lui found): all point into .bss. KEEP: relocation targets that decode as
+# text but are data (garbage near the archive TOCs, a font character table, two hex-digit tables code indexes into).
+BOOT = 'boot.bin'
+BOOT_UNRESOLVED = (0x5ad3c, 0x6d1fc, 0x6dcd8, 0x6dd20, 0x6dd64, 0x6e2b0)
+BOOT_KEEP = (0x105af0, 0x123da8, 0x149098, 0x14ac58, 0x14ac80)
+
+
+def boot_rows(boot):
+    return [('B%x' % va, decode(b)) for va, b in prxtext.strings(boot, BOOT_UNRESOLVED, BOOT_KEEP)]
+
+
+def apply_boot(boot):
+    """BOOT.BIN with every translated `B` line from script/boot.csv put in."""
+    return apply_prx(BOOT, boot, 'B', dict(unresolved_ok=BOOT_UNRESOLVED, keep=BOOT_KEEP))
+
+
+def apply_prx(name, prx, prefix='M', opts={}):
     """The module with every translated `M` line put in (prxtext.apply moves strings and re-points references)."""
     tr = load(name)
     new = {}
-    for va, orig in prxtext.strings(prx):
-        id_ = 'M%x' % va
+    for va, orig in prxtext.strings(prx, **opts):
+        id_ = '%s%x' % (prefix, va)
         jp, en = tr.get(id_, ('', ''))
         if MARKERS:
             jp = decode(orig)  # marker: "[id]" plus the original's codes and printf fields, in order
@@ -106,7 +123,7 @@ def apply_prx(name, prx):
             assert b.count(code) == orig.count(code), '%s %s: keep the %r codes (%d)' % (
                 name, id_, code, orig.count(code))
         new[va] = b
-    return prxtext.apply(prx, new)
+    return prxtext.apply(prx, new, **opts)
 
 
 def path(name):
@@ -163,6 +180,12 @@ def extract(iso):
                 w.writerow(['id', 'jp', 'en'])
                 for id_, jp in rows(boot, name, read(name)) + prx_rows(read(prx_name(name))):
                     w.writerow([id_, jp, old.get(id_, ('', ''))[1]])
+        old = load(BOOT)
+        with open(path(BOOT), 'w', encoding='utf-8', newline='') as out:
+            w = csv.writer(out, lineterminator='\n')
+            w.writerow(['id', 'jp', 'en'])
+            for id_, jp in boot_rows(boot):
+                w.writerow([id_, jp, old.get(id_, ('', ''))[1]])
 
 
 if __name__ == '__main__':

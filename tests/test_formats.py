@@ -66,8 +66,9 @@ class Formats(unittest.TestCase):
         files = build.read_files(ISO, ['BOOT.BIN'] + script.AREAS + [script.prx_name(n) for n in script.AREAS])
         orig = script.load
         try:
-            script.load = lambda name: {i: (jp, jp) for i, jp in script.rows(files['BOOT.BIN'], name, files[name])
-                                        + script.prx_rows(files[script.prx_name(name)])}
+            script.load = lambda name: {i: (jp, jp) for i, jp in (
+                script.boot_rows(files['BOOT.BIN']) if name == script.BOOT else
+                script.rows(files['BOOT.BIN'], name, files[name]) + script.prx_rows(files[script.prx_name(name)]))}
             repl = build.replacements(files)
         finally:
             script.load = orig
@@ -136,6 +137,39 @@ class Formats(unittest.TestCase):
                 to = [t for t, lst in refs_new.items() if at in {a for _, a, _ in lst}]
                 self.assertEqual(len(to), 1)
                 self.assertEqual(new[base + to[0]:new.index(b'\0', base + to[0])], want, hex(at))
+
+    def test_boot_strings_move(self):
+        """Every BOOT.BIN string replaced by a longer marker: each reference (pointer word or lui/lo pair, the
+        chained tails included) reaches its own marker, and a chained head still runs on into its tail."""
+        import prxtext
+        boot = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
+        opts = dict(unresolved_ok=script.BOOT_UNRESOLVED, keep=script.BOOT_KEEP)
+        old = dict(prxtext.strings(boot, **opts))
+        nxt = prxtext.chains(boot, **opts)
+        mark = {v: b'<%x:%s>' % (v, b'x' * (len(b) // 2)) for v, b in old.items()}
+        new = prxtext.apply(boot, mark, **opts)
+        refs_old, refs_new = prxtext._refs(boot, opts['unresolved_ok']), prxtext._refs(new, opts['unresolved_ok'])
+        site = {a: t for t, lst in refs_new.items() for _, a, _ in lst}
+        base = prxtext._ph(new)[0]
+        self.assertEqual(len(nxt), 2)
+        for v in old:
+            want, w = mark[v], v
+            while w in nxt:  # a head runs on into its tail
+                w = nxt[w]
+                want += mark[w]
+            for _, at, _ in refs_old[v]:
+                t = site[at]
+                self.assertEqual(new[base + t:new.index(b'\0', base + t)], want, hex(at))
+
+    def test_lz_roundtrip(self):
+        import lz
+        import tex
+        files = build.read_files(ISO, ['BOOT.BIN', 'onmem.bin'])
+        sec = arc.sections(files['BOOT.BIN'], 'onmem.bin', files['onmem.bin'])[3]
+        for (a, s, r), plain in zip(tex.entries(sec), tex.unpack(sec)):
+            self.assertEqual(len(plain), r)
+            self.assertEqual(lz.decompress(lz.compress(plain), r), plain)
+        self.assertEqual(tex.repack(sec, {}), sec)
 
     def test_lint_pages(self):
         """S lines page at {w} (3 lines a page); in E lines {w} is a timing mark."""

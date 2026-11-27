@@ -76,8 +76,10 @@ def word(prx, va):
     return struct.unpack_from('<I', prx, _ph(prx)[0] + va)[0]
 
 
-def refs(prx):
-    """{target: [(kind, vaddr, lui_vaddr)]}: kind 'w32' (word at vaddr) or 'lo' (LO16 at vaddr, its lui at lui_vaddr)."""
+def refs(prx, unresolved=None):
+    """{target: [(kind, vaddr, lui_vaddr)]}: kind 'w32' (word at vaddr) or 'lo' (LO16 at vaddr, its lui at lui_vaddr).
+    A LO16 whose lui is not found raises, unless a list is passed as `unresolved` (BOOT.BIN keeps base registers
+    across jumps): then its vaddr goes there and the caller must show it reaches no string."""
     rl = relocs(prx)
     his = {va for va, t in rl if t == R_HI16}
     out = {}
@@ -94,7 +96,9 @@ def refs(prx):
                         ('lo', va, back))
                     break
             else:
-                raise ValueError('no lui for LO16 at %x' % va)
+                if unresolved is None:
+                    raise ValueError('no lui for LO16 at %x' % va)
+                unresolved.append(va)
     return out
 
 
@@ -112,17 +116,39 @@ def _data(prx):
     return [(a, a + s) for n, t, f, a, o, s in sections(prx) if t == 1 and f & 2 and not f & 4 and s]
 
 
-def strings(prx):
+def _refs(prx, unresolved_ok):
+    """refs(); LO16s without a lui are allowed only if they are exactly `unresolved_ok` (checked by hand: BOOT.BIN's
+    six point into .bss)."""
+    if not unresolved_ok:
+        return refs(prx)
+    un = []
+    r = refs(prx, un)
+    assert set(un) == set(unresolved_ok), 'unresolved LO16s changed: %s' % [hex(v) for v in un]
+    return r
+
+
+def strings(prx, unresolved_ok=(), keep=()):
+    """keep: vaddrs that look like text but are data (never listed, never moved)."""
     base = _ph(prx)[0]
     rng = _data(prx)
     out = []
-    for va in sorted(refs(prx)):
-        if any(a <= va < e for a, e in rng):
+    for va in sorted(_refs(prx, unresolved_ok)):
+        if va not in keep and any(a <= va < e for a, e in rng):
             end = prx.find(b'\0', base + va)
             b = prx[base + va:end]
             if b and _is_text(b):
                 out.append((va, b))
+    for i in range(len(out) - 1):  # a reference into a string (code prints its tail alone): cut it into chained pieces
+        va, b = out[i]
+        if va + len(b) > out[i + 1][0]:
+            out[i] = (va, b[:out[i + 1][0] - va])
     return out
+
+
+def chains(prx, unresolved_ok=(), keep=()):
+    """{piece vaddr: next piece vaddr} for strings cut by strings() (no NUL between them: they stay together)."""
+    base = _ph(prx)[0]
+    return {va: va + len(b) for va, b in strings(prx, unresolved_ok, keep) if prx[base + va + len(b)] != 0}
 
 
 def choices(prx):
@@ -143,34 +169,48 @@ def choices(prx):
     return out
 
 
-def slots(prx):
+def slots(prx, unresolved_ok=(), keep=()):
     """{vaddr: size}: each string's bytes, its NUL and the NUL padding after it (up to the next string or data)."""
     base = _ph(prx)[0]
     out = {}
-    for va, b in strings(prx):
-        n = len(b) + 1
-        while prx[base + va + n] == 0 and (va + n) % 4:
+    for va, b in strings(prx, unresolved_ok, keep):
+        n = len(b)
+        if prx[base + va + n] == 0:  # else a chained piece: its slot ends where the next piece starts
             n += 1
+            while prx[base + va + n] == 0 and (va + n) % 4:
+                n += 1
         out[va] = n
     return out
 
 
-def apply(prx, new):
+def apply(prx, new, unresolved_ok=(), keep=()):
     """new: {vaddr: bytes} (no NUL). Strings that fit stay where they are; the rest go into the slack of the pool."""
     prx = bytearray(prx)
     base = _ph(prx)[0]
-    sl = slots(prx)
-    r = refs(prx)
+    sl = slots(prx, unresolved_ok, keep)
+    r = _refs(prx, unresolved_ok)
     inner = {t for t in r for va, n in sl.items() if va < t < va + n}
     assert not inner, 'references into the middle of a string: %s' % [hex(t) for t in inner]
-    want = {va: new.get(va, prx[base + va:base + va + sl[va] - 1].split(b'\0')[0]) + b'\0' for va in sl}
-    runs = []  # adjacent slots merged: [start, end, [vaddrs]]
-    for va in sorted(sl):
+    strs = dict(strings(prx, unresolved_ok, keep))
+    nxt = chains(prx, unresolved_ok, keep)
+    want, usl, offs = {}, {}, {}  # a unit = a head piece and the pieces chained after it, written as one string
+    for h in sorted(set(sl) - set(nxt.values())):
+        va, b, n = h, b'', 0
+        while True:
+            offs[va] = (h, len(b))
+            b += new.get(va, strs[va])
+            n += sl[va]
+            if va not in nxt:
+                break
+            va = nxt[va]
+        want[h], usl[h] = b + b'\0', n
+    runs = []  # adjacent units merged: [start, end, [vaddrs]]
+    for va in sorted(usl):
         if runs and runs[-1][1] == va:
-            runs[-1][1] += sl[va]
+            runs[-1][1] += usl[va]
             runs[-1][2].append(va)
         else:
-            runs.append([va, va + sl[va], [va]])
+            runs.append([va, va + usl[va], [va]])
     place, over, free = {}, [], []
     for start, end, vas in runs:  # compact each run in order (4-aligned: some code may read words); overflow waits
         at = start
@@ -204,6 +244,7 @@ def apply(prx, new):
         prx = grow(prx, tail - filesz + len(extra))
     for va, b in want.items():
         prx[base + place[va]:base + place[va] + len(b)] = b
+    place = {va: place[h] + o for va, (h, o) in offs.items()}  # every piece, from its unit's place
     luis = {}
     for va, to in place.items():
         if to == va:
