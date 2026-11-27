@@ -102,6 +102,10 @@ def budget(id_, jp, line):
     n = px(line)
     if re.search(r'%|\{x03\}|\{x0D\}', jp):
         return max(n, 352)
+    if 0x17d5f8 <= int(id_[1:], 16) <= 0x17eb1c:  # enemy action table: names go into "%s's action: %s"
+        return max(n, 256)
+    if 0x15a71c <= int(id_[1:], 16) <= 0x15b8f0:  # enemy roster (name, signature move): up to 8 Japanese chars
+        return max(n, 128)
     role = roles().get(id_)
     if role:
         return max(n, table_budget(id_, role))
@@ -111,13 +115,16 @@ def budget(id_, jp, line):
 def problems(r):
     jp, en = r['jp'], r['en']
     out = []
-    if CODES.findall(jp) != CODES.findall(en) or jp.count('%') != en.count('%'):
+    fields = re.compile(r'%[-0-9]*[a-zA-Z]')  # printf fields map to arguments: same ones, same order
+    if fields.findall(jp) != fields.findall(en) or jp.count('%') != en.count('%'):
+        out.append('printf fields %s -> %s' % (fields.findall(jp), fields.findall(en)))
+    if sorted(CODES.findall(jp)) != sorted(CODES.findall(en)):  # line breaks and codes: same ones, may move
         out.append('codes %s -> %s' % (CODES.findall(jp), CODES.findall(en)))
-    bad = sorted({c for c in en if not (' ' <= c <= '~' or c == '％')})  # ％: the full-width glyph, as in the JP
+    bad = sorted({c for c in en if not (' ' <= c <= '~' or c in '％√')})  # full-width glyphs kept from the JP
     if bad:
         out.append('unencodable %s' % bad)
         return out
-    jl, el = jp.split('\\n'), en.split('\\n')
+    jl, el = re.split(r'\\n|\{x0D\}', jp), re.split(r'\\n|\{x0D\}', en)  # {x0D}: a message line break
     for i, line in enumerate(el):
         lim = WIDE.get(r['id']) or budget(r['id'], jp, jl[i] if i < len(jl) else '')
         if px(line) > lim:

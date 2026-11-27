@@ -905,830 +905,830 @@ B126d30,狼のカギ,Wolf Key
 B126d3c,狼の模様が形取られているカギ,A key shaped like a wolf
 B126d5c,魔獣のカギ,Beast Key
 B126d68,魔獣の模様が形取られているカギ,A key shaped like a beast
-B149768,もうオブジェクト無いっす\n,
-B14a1bc,{x03}宝箱があります。開けますか？{x0D}{x06},
-B14a1dc,{x03}%sは　%sを{x0D}手に入れました。,
-B14a1fc,{x03}…しかし　持ち物が一杯でした。,
-B14a21c,{x03}%sは　%kdドルを{x0D}手に入れました。,
-B14a240,{x03}マナの壷の　ＭＡＸ　ＭＰが{x0D}２　上がりました。,
-B14a270,{x03}宝箱には　%sの種が{x0D}入っていました。,
-B14a298,{x03}雷神は　%sの種を{x0D}マナの壷に入れました。,
-B14a2c4,いらっしゃい！　バッド・ステータスで{x0D}悩んでたら　オレんとこに来な！{x0D}特製ドリンクで　一発回復だ！,
-B14a32c,{x03}毒の効果が　消えました。,
-B14a348,{x03}風邪が　治りました。,
-B14a360,{x03}酸の効果が　消えました。,
-B14a37c,{x03}暗闇の効果が　消えました。,
-B14a398,{x03}沈黙の効果が　消えました。,
-B14a3b4,{x03}しかし　必殺の効果は　消えませんでした。,
-B14a3e0,{x03}しかし　呪いの効果は　消えませんでした。,
-B14a428,あんた　{x1B}{x0D}ハンターの雷神だろ？{x0D}ようこそ！　ハンターギルドへ！{x0D}オレが　ギルドの親方だ！,
-B14a484,ここじゃ　戦利品を金に換えたり{x0D}武器や防具に　加工したり出来る！,
-B14a4c8,さぁ！　どうするね？,
-B14a4e4,どれ！　見せてみろ！　ふぅん…,
-B14a508,…何だよ！　何も持ってないじゃねぇか！{x0D}ったく！　いいかげんにしろよな！,
-B14a554,…後は…もう　無いようだな…{x0D}それじゃ　また来いよ！　待ってるぜ！,
-B14a59c,よし！　ウチで加工できる　戦利品を{x0D}あんたが　持ってるかどうか　調べてやる！{x0D}どれ！　見せてみろ！　ふぅん…,
-B14a60c,お！　%sと%sを　持ってるな？{x0D}二つ合わせると　%sになるぞ！,
-B14a648,お！　%sを　持ってるな？{x0D}それだと　%sが作れるぞ！,
-B14a684,さぁ！　どうする？　加工するかい？{x0D},
-B14a6ac,よし！　待ってろ！,
-B14a6c4,・・・・・・・・・・・・・・・・・・{x0D}・・・・・・・・・・・・・・・・・・{x0D}・・・・・・さぁ出来た！　受け取れ！,
-B14a738,親方は　雷神に{x0D}%sを　手渡しました。,
-B14a760,他に何か　加工するかい？{x0D}それとも　換金するかい？{x0D},
-B14a798,…うーん…加工できる物は{x0D}何も持ってないようだな…{x0D}まっ！　地道に集めてくれよ！,
-B14a8e0,はい,
-B14a8e8,いいえ,
-B14a8fc,戦利品を換金,
-B14a90c,戦利品を加工,
-B14a934,デビル,
-B14a93c,ビースト,
-B14a948,ゴースト,
-B14a954,マシーン,
-B14a960,プラント,
-B14a980,ＭＡＸ　ＨＰ,
-B14a990,攻撃力,
-B14a998,ＭＡＸ　ＴＰ,
-B14a9a8,防御力,
-B14a9b0,素早さ,
-B14a9cc,見習い,
-B14a9d4,Ｃ級,
-B14a9dc,Ｂ級,
-B14a9e4,Ａ級,
-B14a9ec,超Ａ級,
-B14a9f4,伝説の魔物,
-B14aa18,…ん？　ちょっと待て！{x0D}あんたたちに　グッド・ニュースがある！,
-B14aa58,さらに！　%s系の魔物を　%D匹\n倒したことになる！,
-B14aa88,%s！　あんたは　これで\n%s系の魔物を　%D匹\n倒したことになるぞ！,
-B14aac8,これは　オレからのプレゼントだ！{x0D}さぁ！　受け取ってくれ！,
-B14ab04,男は%sに　%sの勲章を\n授けました。,
-B14ab28,%sの　%sが\n１０　上がりました。,
-B14ab48,これで勲章が　%Dつになったな！,
-B14ab68,おめでとう！　今日から　あんたのことを\n%sハンターと呼ばせてもらうぜ！\nその調子で　頑張れよ！　%s！,
-B14abe8,evpmenu.c　現在未対応　高清水\n,
-B14ac08,はい,
-B14ac10,いいえ,
-B14acc4,全員装備可能,
-B14acd8,が装備可能,
-B150fa8,{w}ダミーナレーション{w}\n,
-B150fd8,ダミーメッセージ,
-B151410,セーブデータ用のバッファが足りません！！\n,
-B1518e8,『女スパイ夢見！　ついに逮捕！\n　公開処刑　決定！』,
-B15195c,{x03}エースは　奥義\n『怒りの鉄拳』を　習得しました。\n,
-B1519a8,ride_event_aramo err イベント上\n,
-B1519f4,ride_event_aramo err 歩けない\n,
-B151a14,ride_off err イベント上\n,
-B151a48,ride_off err 歩けない\n,
-B151a78,{x03}方向ボタンで移動。乗り降りの際は\n○ボタンを押して下さい。マップ上で\n□ボタンを押すと　砲撃できます。\n{w}{x03}アラモの内部マップに戻る場合は\nSTARTボタンを　押して下さい。\n{w}{x03}再びアラモを操縦する場合は\n司令官室にある　コントローラーを\n調べて下さい。\n,
-B151b6c,{x03}方向ボタンで移動。乗り降りの際は\n○ボタンを押して下さい。マップ上で\n□ボタンを押すと　砲撃できます。\n,
-B154720,%sは　ゲートウェイを\n使いました。しかし　ふしぎな力によって\n阻まれました。,
-B15476c,%sは　ゲートウェイを\n使いました。\nしかし　ここでは　使えませんでした。,
-B1547b4,%sは　ゲートウェイを\n使いました。しかし　乗り物の中では\n使えませんでした。,
-B154800,%sは　リターンフットの魔法を\n唱えました。しかし　ふしぎな力によって\n阻まれました。,
-B154854,%sは　リターンフットの魔法を\n唱えました。\nしかし　ここでは　使えませんでした。,
-B1548a4,%sは　リターンフットの魔法を\n唱えました。しかし　乗り物の中では\n使えませんでした。,
-B1548f8,%sは　スカイウォーカーの魔法を\n唱えました。しかし　ここでは\n使えませんでした。,
-B154948,%sは　スカイウォーカーの魔法を\n唱えました。しかし　ふしぎな力によって\n阻まれました。,
-B1549a0,%sは　スカイウォーカーの魔法を\n唱えました。しかし　乗り物の中では\n使えませんでした。,
-B1549f8,あっ！　…それと　雷神さん！　これ！\n,
-B154a20,{x03}店主は雷神に　{x1B}{x0E}からの手紙を\n手渡しました。\n,
-B154a50,{x03}雷神は　手紙を読みました。\n,
-B154a70,{x03}愛のマフラーを　手に入れました。\n,
-B154a94,{x03}未完発割爆弾を　手に入れました。\n,
-B154ab8,{x03}ダンス教本を　手に入れました。\n,
-B154adc,{x03}本命チョコを　手に入れました。\n,
-B154b00,{x03}生物チョコを　手に入れました。\n,
-B154b24,{x03}超レアチョコを　手に入れました。\n,
-B154b48,{x03}アンの思い出を　手に入れました。\n,
-B154b6c,{x03}ジェニー証書を　手に入れました。\n,
-B154b90,{x03}キス付き証書を　手に入れました。\n,
-B154bb4,{x03}太陽の茶を　手に入れました。\n,
-B154bd4,{x03}幸運クッキーを　手に入れました。\n,
-B154bf8,{x03}ピコハンマーを　手に入れました。\n,
-B154c1c,{x03}金のタマゴを　手に入れました。\n,
-B154c40,{x03}サンライトを　手に入れました。\n,
-B154c64,{x03}一角獣の角を　手に入れました。\n,
-B154cac,新規セーブする為の\n空き容量が足りません。\nセーブデータ削除に進みますか？\n\n　　○はい　　×いいえ,
-B1556f4,　　　 【アラスカ】　アンカレッジ 　　　,
-B155720,　　　【アラスカ】　フェアバンクス　　　,
-B15574c,　　　　　【アラスカ】　ノーム　　　　　,
-B155778,　　　 【アラスカ】　マッキンリー 　　　,
-B1557a4,　　　　 【アラスカ】　火の神殿 　　　　,
-B1557d0,　　　　【アラスカ】　まじない婆　　　　,
-B1557fc,　　　　 【モンタナ】　シアトル 　　　　,
-B155828,　　 【モンタナ】　イエローストーン 　　,
-B155854,　　　 【モンタナ】　ポートランド 　　　,
-B155880,　　　 【モンタナ】　レイク・タホ 　　　,
-B1558ac,　　　　 【モンタナ】　南東の村 　　　　,
-B1558d8,　　　　【モンタナ】　まじない婆　　　　,
-B155904,　　 【モンタナ】　デビルスタワー跡 　　,
-B155930,　【カリフォルニア】　サンフランシスコ　,
-B15595c,　　【カリフォルニア】　ロサンゼルス　　,
-B155988,　　【カリフォルニア】　ヨセミテ入口　　,
-B1559b4,　　　【カリフォルニア】　中央の村　　　,
-B1559e0,　　　 【カリフォルニア】　東の村 　　　,
-B155a0c,　　 【カリフォルニア】　まじない婆 　　,
-B155a38,　　　【カリフォルニア】　火の神殿　　　,
-B155a64,　　　　【アリゾナ】　ラスベガス　　　　,
-B155a90,　　【アリゾナ】　モニュメントバレー　　,
-B155abc,　　　 【アリゾナ】　フェニックス 　　　,
-B155ae8,　　　【アリゾナ】　トゥームストン　　　,
-B155b14,　　【アリゾナ】　カールズバッド洞窟　　,
-B155b40,　　【アリゾナ】　グランドキャニオン　　,
-B155b6c,　　　　 【アリゾナ】　火の神殿 　　　　,
-B155b98,　　　　　【アリゾナ】　北の村　　　　　,
-B155bc4,　　　　　【アリゾナ】　東の村　　　　　,
-B155bf0,　　　　【アリゾナ】　まじない婆　　　　,
-B155c1c,　　　　　【テキサス】　ダラス　　　　　,
-B155c48,　 【テキサス】　国境の街・テキサス側 　,
-B155c74,　　　【テキサス】　カールズバッド　　　,
-B155ca0,　　　　 【テキサス】　火の神殿 　　　　,
-B155ccc,　　　　　【テキサス】　東の村　　　　　,
-B155cf8,　　　　 【テキサス】　南西の村 　　　　,
-B155d24,　　　　【テキサス】　まじない婆　　　　,
-B155d50,　　【テキサス】　ヒューストン基地跡　　,
-B155d7c,　　 【メキシコ】　国境の街エルパソ 　　,
-B155da8,　　　【メキシコ】　メキシコシティ　　　,
-B155dd4,　　　　 【メキシコ】　オアハカ 　　　　,
-B155e00,　　　　 【メキシコ】　北西の村 　　　　,
-B155e2c,　　　　 【メキシコ】　南西の村 　　　　,
-B155e58,　　　　【メキシコ】　まじない婆　　　　,
-B155e84,　　　　【ミネソタ】　ラシュモア　　　　,
-B155eb0,　　　　 【ミネソタ】　ミズーリ 　　　　,
-B155edc,　　　 【ミネソタ】　ミネアポリス 　　　,
-B155f08,　　　 【ミネソタ】　セントポール 　　　,
-B155f34,　　　 【ミネソタ】　エデンの洞窟 　　　,
-B155f60,　　　　 【ミネソタ】　火の神殿 　　　　,
-B155f8c,　　　　 【ミネソタ】　北東の村 　　　　,
-B155fb8,　　　　 【ミネソタ】　南東の村 　　　　,
-B155fe4,　　　　　【ミネソタ】　東の村　　　　　,
-B156010,　　　　　【ミネソタ】　南の村　　　　　,
-B15603c,　　　　【ミネソタ】　まじない婆　　　　,
-B156068,　　　　【ミシガン】　デトロイト　　　　,
-B156094,　　【ミシガン】　インディアナポリス　　,
-B1560c0,　　　　 【ミシガン】　南東の村 　　　　,
-B1560ec,　　　　 【ミシガン】　南西の村 　　　　,
-B156118,　　　　【ミシガン】　まじない婆　　　　,
-B156144,　　　　【フロリダ】　アトランタ　　　　,
-B156170,　　　　【フロリダ】　メンフィス　　　　,
-B15619c,　　 【フロリダ】　アトランタ発電所 　　,
-B1561c8,　　　　 【フロリダ】　北西の村 　　　　,
-B1561f4,　　　　【フロリダ】　まじない婆　　　　,
-B156220,　　 【ルイジアナ】　ニューオリンズ 　　,
-B15624c,　　　　 【ルイジアナ】　北の村 　　　　,
-B156278,　【ソルトレイク】　ソルトレイクシティ　,
-B1562a4,　　 【ソルトレイク】　エデンの洞窟 　　,
-B1562d0,　　　 【ソルトレイク】　南東の村 　　　,
-B1562fc,　　　　　　　ニューヨーク　　　　　　　,
-B156328,　　　　　　　メリーランド　　　　　　　,
-B159ad8,雷神,
-B159ae0,夢見,
-B159ae8,エース,
-B159af0,夕能,
-B159af8,火門,
-B159b00,禅剛,
-B159b08,星夜,
-B159b10,ボブ,
-B159b18,ベア,
-B159b20,サム,
-B159b28,マグー,
-B159b30,デイブ,
-B159b38,都来,
-B159b40,リンダ,
-B159b48,ビリー,
-B159b50,れろれろ,
-B159b5c,芸者１,
-B159b64,芸者２,
-B159b6c,芸者３,
-B159b74,アン,
-B159b7c,アリサ,
-B159b84,チェリー,
-B159bec,アーロンの剣が闇の壁を切り裂いた,
-B159c10,霊体に攻撃が当たらない,
-B159c34,%sはうまく逃げ出せた,
-B159c4c,%sは逃げ出した…しかし追いつかれてしまった,
-B159c78,%sは相手より素早く行動した,
-B159c94,%sは行動が出遅れた,
-B159ca8,%sは敗走した…,
-B159cb8,%sを倒した,
-B159cc4,%sはもう戦えない,
-B159cd8,%sは防御に専念した,
-B159cec,%sへの攻撃は全く効いていないようだ,
-B159d10,%sの攻撃はかわされてしまった,
-B159d30,%sの行動は失敗した,
-B159d44,%sは胸を押さえて苦しんでいる,
-B159d64,%sの行動　%s,
-B159d74,%sは仲間を呼んだ,
-B159d88,%sは%sのそばで爆発した,
-B159da0,%sは力をためている,
-B159db4,%sは魔法を打ち消された,
-B159dcc,%sは%sをかばった,
-B159de0,%sは逃げ出した,
-B159e40,%sの攻撃力が上がった,
-B159e58,%sの攻撃力が下がった,
-B159e70,%sの防御力が上がった,
-B159e88,%sの防御力が下がった,
-B159ea0,%sの素早さが上がった,
-B159eb8,%sの素早さが下がった,
-B159ed0,%sの状態が回復した,
-B159ee4,%sは再び戦えるようになった,
-B159f00,%sは%dのダメージを受けた,
-B159f1c,%sは引き続きダメージを受けている,
-B159f40,%sはＨＰが%d減った,
-B159f54,%sはＨＰが%d回復した,
-B159f6c,%sはＴＰが%d減った,
-B159f80,%sはＴＰが%d回復した,
-B159f98,%sのレベルが一時的に上がった,
-B159fb8,%sは毒に冒された,
-B159fcc,%sは毒によりＨＰが%d減った,
-B159fe8,%sは毒から回復した,
-B159ffc,%sは酸をくらった,
-B15a010,%sは酸によりＴＰが%d減った,
-B15a02c,%sは酸から回復した,
-B15a040,%sは風邪をひいた,
-B15a054,%sは風邪によりＨＰが%d減った,
-B15a074,%sは風邪から回復した,
-B15a08c,%sは暗闇につつまれた,
-B15a0a4,%sは暗闇から回復した,
-B15a0bc,%sは沈黙した,
-B15a0cc,%sは沈黙から回復した,
-B15a0e4,%sは眠ってしまった,
-B15a0f8,%sは眠っている,
-B15a108,%sは目がさめた,
-B15a118,%sは混乱した,
-B15a128,%sは混乱している,
-B15a13c,%sは混乱から回復した,
-B15a154,%sは呪われた,
-B15a164,%sの魔法は呪われている,
-B15a17c,%sはマヒした,
-B15a18c,%sはマヒしている,
-B15a1a0,%sはマヒから回復した,
-B15a1b8,%sは行動出来ない,
-B15a1cc,%sは必殺のツボを突かれた,
-B15a1e8,%sは攻撃をはねかえした,
-B15a200,%sは回復魔法の吸収を開始する,
-B15a220,%sは魔法をねじまげた,
-B15a238,炎が周囲のガスに引火した,
-B15a254,青いペンダントが輝いた,
-B15a26c,弱点看破！！%sの攻撃に弱い,
-B15a288,%sはもう戦えなくなった,
-B15a2a0,%sは「ホウオウの舌」の効果が切れた,
-B15a2c4,%sは「幸運クッキー」の効果が切れた,
-B15a2e8,%sは「蚊の目玉」の効果が切れた,
-B15a308,%sは相手の攻撃を見切りやすくなった,
-B15a32c,%sはハシゴに登り相手の注目をあびる,
-B15a350,雷神とエースは力をあわせ攻撃を繰り返す,
-B15a378,%sは相手の攻撃を待ち構える,
-B15a394,勧進帳は白紙だった,
-B15a3a8,%sの攻撃で%dのダメージを受けた,
-B15a3c8,%sは祭り気分でのんきに寝ている,
-B15a3e8,特に弱点はないようだ,
-B15a4ec,　　　　毛皮√,
-B15a50c,　クリスタル√,
-B15a52c,　　　ルビー√,
-B15a53c,　　　　時計√,
-B15a56c,　　　　真珠√,
-B15a58c,　サファイア√,
-B15a59c,　パラライト√,
-B15a5bc,　　　　歯車√,
-B15a5cc,　　黒メノウ√,
-B15a5dc,アクアマリン√,
-B15a5ec,　竜のウロコ√,
-B15a5fc,ダイヤモンド√,
-B15a60c,　　　マン桃√,
-B15a61c,　　アンバー√,
-B15a6d0,なし,
-B15a71c,フレアフォックス,
-B15a730,テイルズ,
-B15a73c,ビックフット,
-B15a74c,スノーボール,
-B15a75c,ファットパイク,
-B15a76c,ボディプレス,
-B15a77c,フェンリル,
-B15a788,天然の大声,
-B15a798,氷鬼トール,
-B15a7a4,極冷掌,
-B15a7ac,イナンナ,
-B15a7b8,乙女のララバイ,
-B15a7c8,ドロール,
-B15a7d4,ピラミッド,
-B15a7e0,デススケルトン,
-B15a7f0,デスグレイブ,
-B15a800,パラサイト,
-B15a80c,キュウソ,
-B15a818,マイコニド,
-B15a824,毒々胞子,
-B15a830,ドリーバーズ,
-B15a840,スィート,
-B15a84c,マリオーネ,
-B15a858,秘密のダンス,
-B15a868,ボリス＆ドリス,
-B15a878,ありがとう,
-B15a884,キャンディの犬,
-B15a894,ラブキャンディ,
-B15a8a4,ドギーギャング,
-B15a8b4,快楽のツボ,
-B15a8c0,フライングイール,
-B15a8d4,快感電流,
-B15a8e0,血がたぎる,
-B15a8ec,マッドビースト,
-B15a8fc,ナイフフォロー,
-B15a90c,ジェイラー,
-B15a918,電撃チェイン,
-B15a928,プリズナー,
-B15a934,火暴,
-B15a93c,ミュー,
-B15a944,ソーラン,
-B15a950,デビルシャーク,
-B15a960,ダークストーカー,
-B15a974,暗黒理力,
-B15a980,エキストラ,
-B15a98c,代わり身,
-B15a998,バレルカクタス,
-B15a9a8,トゲストーム,
-B15a9b8,グリズリー,
-B15a9c4,レディーゴー,
-B15a9d4,ジェント,
-B15a9e0,森の悲鳴,
-B15a9ec,ドラセナ,
-B15a9f8,つるしばり,
-B15aa04,ヴァルチャー,
-B15aa14,羽吹雪,
-B15aa1c,ボンレス,
-B15aa28,きつい縛り,
-B15aa34,トマトヘッド,
-B15aa44,ペロウィン,
-B15aa50,キラートマト,
-B15aa60,アラモード,
-B15aa6c,栄養補給,
-B15aa78,アルケミー,
-B15aa84,いとしい糸,
-B15aa90,フレシア,
-B15aa9c,花粉散布,
-B15aaa8,クロバー,
-B15aab4,吸血,
-B15aabc,ワンアイ,
-B15aac8,黒のガルシア,
-B15aad8,死霊の踊り,
-B15aae4,ダークドック,
-B15aaf4,闇の活性,
-B15ab00,ミクトランテ,
-B15ab10,死のレイス,
-B15ab1c,肉をささげよ,
-B15ab2c,ミノタウロス,
-B15ab3c,ちょとづつ猛進,
-B15ab4c,メガリザード,
-B15ab5c,酸アタック,
-B15ab68,幽霊馬車,
-B15ab74,血の洗礼,
-B15ab80,バンター,
-B15ab8c,ボーンスルー,
-B15ab9c,モアディブ,
-B15aba8,暴風,
-B15abb0,フライ,
-B15abb8,大暴発,
-B15abc0,サイレックス,
-B15abd0,太古の叫び,
-B15abdc,ボーンプテラ,
-B15abec,ヘルウィング,
-B15abfc,サーウルフ,
-B15ac08,一点破壊,
-B15ac14,ヘルキャット,
-B15ac24,ネコパンチ,
-B15ac30,サイクロプター,
-B15ac40,スクエアクロー,
-B15ac50,メカマフィア,
-B15ac60,蜂の巣エレジー,
-B15ac70,リコグナイザ,
-B15ac80,ビームフラッシュ,
-B15ac94,マシーナリィ,
-B15aca4,ニードル,
-B15acb0,クリーパー,
-B15acbc,泥のねばり,
-B15acc8,ウインディード,
-B15acd8,シードラ,
-B15ace4,竜巻水流,
-B15acf0,ビューティ,
-B15acfc,華麗なるムチ,
-B15ad0c,ディオハーン,
-B15ad1c,ロイヤルデュエル,
-B15ad30,雷龍,
-B15ad38,ブルーサンダー,
-B15ad48,ドラニア,
-B15ad54,カモン,
-B15ad5c,スマイリー,
-B15ad68,今夜のパパは,
-B15ad78,ダークアーミー,
-B15ad88,ダークコマンダー,
-B15ad9c,体力電送,
-B15ada8,キャメラマン,
-B15adb8,キラキラバッソ,
-B15adc8,デットテイナー,
-B15add8,はげしいトーク,
-B15ade8,フレミング,
-B15adf4,電気ビリビリ,
-B15ae04,アンテナマン,
-B15ae14,アンタナソーサー,
-B15ae28,リッパー,
-B15ae34,暴走器官,
-B15ae40,デスペット,
-B15ae4c,悲しい音色,
-B15ae58,ズバット,
-B15ae64,ヘルハウンド,
-B15ae74,ウィラード,
-B15ae80,インセクター,
-B15ae90,ポルターガイスト,
-B15aea4,恐怖の呼び声,
-B15aeb4,スケルトン,
-B15aec0,リトルガーゴイル,
-B15aed4,バタビア,
-B15aee0,種とばし,
-B15aeec,ロウ・ドック,
-B15aefc,ビーストファング,
-B15af10,ソウルハウル,
-B15af20,カバのケツ,
-B15af2c,河馬の術,
-B15af38,ウマのハナ,
-B15af44,馬耳突風,
-B15af50,魔物Ａ,
-B15af58,深海の闇,
-B15af64,魔物Ｂ,
-B15af6c,迷い水,
-B15af74,ミシェル＆メリル,
-B15af88,ミシェルファイア,
-B15af9c,メリルスリープ,
-B15afac,ミセス・フー,
-B15afbc,超眠香,
-B15afc4,射蝶斬,
-B15afcc,ブッチ,
-B15afd4,デブの大砲,
-B15afe0,アイク,
-B15afe8,コレステショット,
-B15affc,バラム,
-B15b004,猛虎強襲斬,
-B15b010,モノリス,
-B15b01c,罪と罰,
-B15b024,ロゼッタ,
-B15b030,戦争と平和,
-B15b03c,コロッサス,
-B15b048,月とサスペンス,
-B15b058,ニセ大統領,
-B15b064,プレジエンド,
-B15b074,ロボット３号,
-B15b084,オーバードライブ,
-B15b098,ポポリン,
-B15b0a4,みだれ打ち,
-B15b0b0,メカカポネ,
-B15b0bc,三十三式禁主砲,
-B15b0cc,トランプナイト,
-B15b0dc,プップクプー,
-B15b0ec,グー,
-B15b0f4,チョキ,
-B15b0fc,パー,
-B15b104,おならプー,
-B15b110,ヘビーメタル,
-B15b120,ドリルアタック,
-B15b130,デスロイド,
-B15b13c,フィンガー５,
-B15b14c,フルドライブ,
-B15b15c,ファイヤーバード,
-B15b170,ヘイオマーチ,
-B15b180,地獄ゲリ,
-B15b18c,オストアンデル,
-B15b19c,恐いから喰う,
-B15b1ac,不死鳥ホウオウ,
-B15b1bc,生命の焔,
-B15b1c8,破壊鬼キバ,
-B15b1d4,破壊による浄化,
-B15b1e4,雷獣ヌエ,
-B15b1f0,大なる嵐声,
-B15b1fc,ガーゴイル,
-B15b208,振空波,
-B15b210,死の使い,
-B15b21c,不服従,
-B15b224,サバト,
-B15b22c,悪魔の裁き,
-B15b238,暗黒司祭長,
-B15b244,闇の封印,
-B15b250,サネトモ親衛隊,
-B15b260,風邪起こし,
-B15b26c,狂気の蝶,
-B15b278,リンプー,
-B15b284,フエロモン,
-B15b290,魔界の薔薇,
-B15b29c,バラしばり,
-B15b2a8,作品Ｎｏ．１２,
-B15b2b8,虚数解,
-B15b2c0,作品Ｎｏ．８８,
-B15b2d0,おとずれぬ救済,
-B15b2e0,作品Ｎｏ．９５,
-B15b2f0,始原の叫び,
-B15b2fc,青龍,
-B15b304,正義の炎,
-B15b310,朱雀,
-B15b318,叫び,
-B15b320,玄武,
-B15b328,武堅,
-B15b330,白虎,
-B15b338,怒りの炎,
-B15b344,暗黒騎士,
-B15b350,アンチス,
-B15b35c,ペヨーテ,
-B15b368,パララ,
-B15b370,テカコアトル,
-B15b380,スリップ,
-B15b38c,ヴァルーシア,
-B15b39c,ミストラル,
-B15b3a8,グレディー,
-B15b3b4,カミカミ,
-B15b3c0,ソルジャー,
-B15b3cc,肩砕き,
-B15b3d4,デブレッド,
-B15b3e0,百貫頭突き,
-B15b3ec,オゲ烈波,
-B15b3f8,デブブルー,
-B15b404,デブの口臭,
-B15b410,デブグリーン,
-B15b420,若さ爆発,
-B15b42c,試練の一撃,
-B15b438,マントー,
-B15b444,馬鹿の術ｉｎＵＳＡ,
-B15b458,惰眠,
-B15b460,フォース,
-B15b46c,アリエス,
-B15b478,スターライト,
-B15b488,タウロス,
-B15b494,偉大な角,
-B15b4a0,ジェミニ,
-B15b4ac,ディメンジョン,
-B15b4bc,キャンサー,
-B15b4c8,冥界波,
-B15b4d0,レオ,
-B15b4d8,パワーボルト,
-B15b4e8,バルゴ,
-B15b4f0,五感剥奪,
-B15b4fc,ライブラ,
-B15b508,バランス,
-B15b514,スコーピオ,
-B15b520,アンタレス,
-B15b52c,サジタリウス,
-B15b53c,ホワイトアロー,
-B15b54c,カプリコン,
-B15b558,刃狩り,
-B15b560,アクエリアス,
-B15b570,絶対零度,
-B15b57c,ピスケス,
-B15b588,デモンストーム,
-B15b598,ブリザード,
-B15b5a4,ダイヤモンドダスト,
-B15b5b8,エックスブリザード,
-B15b5cc,キャンディ,
-B15b5d8,エンドレスラブ,
-B15b5e8,ファイヤーラブ,
-B15b5f8,デットリーラブ,
-B15b608,ロン・テリー,
-B15b618,シネマイリュージョン,
-B15b630,シルバースクリーン,
-B15b644,ジ・エンド,
-B15b650,アペティ,
-B15b65c,マジックスパイス,
-B15b670,ハッピーアワー,
-B15b680,エストラゴン,
-B15b690,ミートプレス,
-B15b6a0,ベラドンナ,
-B15b6ac,血の接吻,
-B15b6b8,甘い香り,
-B15b6c4,血の密約,
-B15b6d0,死の花びら,
-B15b6dc,スカルビート,
-B15b6ec,闇の弾丸,
-B15b6f8,死神フック,
-B15b704,地獄の炎,
-B15b710,Ｄｒ．Ｍ,
-B15b71c,吠えるエンジン,
-B15b72c,頭脳改革,
-B15b738,日替ミサイル定食,
-B15b74c,カルベ,
-B15b754,フォトン,
-B15b760,闇の壁,
-B15b768,ビックバン,
-B15b774,ＴＶマン,
-B15b780,テレビーム,
-B15b78c,サンドストーム,
-B15b79c,ニュースフラッシュ,
-B15b7b0,ドラクロア,
-B15b7bc,イカロスの翼,
-B15b7cc,アポロンの夢,
-B15b7dc,ミューズの夜,
-B15b7ec,ロゴス,
-B15b7f4,百獣の拳,
-B15b800,百獣の雄叫び,
-B15b810,獣魔召喚,
-B15b81c,サネトモ,
-B15b828,秘剣　黒観音,
-B15b838,絶対神,
-B15b840,原罪の光,
-B15b84c,絶望の光,
-B15b858,スカーウルフ,
-B15b868,オルニス,
-B15b874,闇のコローネ,
-B15b884,ハウリングル,
-B15b894,シャウト,
-B15b8a0,ガルダ,
-B15b8a8,ヤーレン,
-B15b8b4,リビングドッグ,
-B15b8c4,都会の喧騒,
-B15b8d0,ディッチキング,
-B15b8e0,ケーブルカット,
-B15b8f0,オーゴン,
-B17d5f8,通常攻撃,
-B17d604,通常ダメージを与える,
-B17d61c,大打撃１,
-B17d628,１．５倍ダメージを与える,
-B17d644,大打撃２,
-B17d650,ダメージ２倍を与える,
-B17d668,大打撃３,
-B17d674,１ターン後３倍ダメージを与える,
-B17d694,全体攻撃１,
-B17d6a0,敵全員に０．７５倍ダメージを与える,
-B17d6c4,全体攻撃２,
-B17d6d0,敵全員に通常ダメージを与える,
-B17d6f0,複数攻撃１,
-B17d6fc,敵２体に通常ダメージを与える,
-B17d71c,複数攻撃２,
-B17d728,敵３体に通常ダメージを与える,
-B17d748,自爆１,
-B17d750,敵１体に通常ダメージを与える　自爆した本人は死亡,
-B17d784,自爆２,
-B17d78c,敵・味方全体に通常ダメージを与える　自爆した本人は死亡,
-B17d7c4,自爆３,
-B17d7cc,上記の効果に加え、行動選択枝に9～10を持つ者がいれば誘爆する,
-B17d808,継続打撃１,
-B17d814,敵全体に通常ダメージ後、ターン毎に0.25倍ダメージ,
-B17d848,溜攻撃１,
-B17d854,１ターン後敵全体に４倍ダメージ　以後実行者の防御力半分,
-B17d88c,混乱１,
-B17d894,敵１体を混乱させる,
-B17d8a8,命中率低下１,
-B17d8b8,敵全体を暗闇にする,
-B17d8cc,毒１,
-B17d8d4,敵１体を毒にする,
-B17d8e8,毒２,
-B17d8f0,敵１体を毒＋マヒにする,
-B17d908,攻撃低下１,
-B17d914,敵全体の攻撃力を２５％下げる,
-B17d934,マヒ１,
-B17d93c,敵１体をマヒさせる,
-B17d950,マヒ２,
-B17d958,敵全体をマヒさせる,
-B17d96c,マヒ３,
-B17d974,敵１体をマヒさせて継続通常ダメージ,
-B17d998,能力低下１,
-B17d9a4,攻撃力、防御力、素早さを２５％下げる,
-B17d9cc,削除,
-B17d9d4,ＨＰ吸収１,
-B17d9e0,敵全体のＨＰを２０％づつ減らし自分のＨＰに加える,
-B17da14,仲間を呼ぶ１,
-B17da24,同種のモンスターを１体呼ぶ,
-B17da40,打撃軽減,
-B17da4c,打系のダメージを半分にする,
-B17da68,魔法軽減,
-B17da74,打系以外のダメージを半分にする,
-B17da94,攻撃上昇,
-B17daa0,攻撃力を１．５倍する,
-B17dab8,命中低下２,
-B17dac4,敵・味方全てを暗闇にする,
-B17dae0,オナラ,
-B17dae8,敵・味方全てを暗闇にする　以後火系の攻撃があると全員に３０ダメージ,
-B17db2c,回復１,
-B17db34,雷神達のＨＰを１００回復させる,
-B17db54,やまびこ,
-B17db60,受けた攻撃と同じ攻撃を返す　攻撃を受けなかった時はなにも無し,
-B17dba0,体質変化,
-B17dbac,自分の弱点系統を変化させる　弱点系統をランダムで持つようになる,
-B17dbec,ドーピング,
-B17dbf8,自分の攻撃力、防御力、素早さを２５％上昇させる,
-B17dc28,無敵,
-B17dc30,敵・味方全ての打系ダメージを無しにする,
-B17dc58,何もしない,
-B17dc64,身代わり,
-B17dc70,味方の攻撃を自分が受ける,
-B17dc8c,逃げる,
-B17dc94,戦闘から逃走する,
-B17dca8,溜攻撃２,
-B17dcb4,敵１体に１ターン後２．５倍ダメージ,
-B17dcd8,魔法消去,
-B17dce4,敵全体の魔法を消去する,
-B17dcfc,混乱２,
-B17dd04,敵全体を混乱させる,
-B17dd18,七日殺し,
-B17dd24,敵１体を必殺にする,
-B17dd38,酸１,
-B17dd40,敵１体を酸にする,
-B17dd54,酸２,
-B17dd5c,敵全体を酸にする,
-B17dd70,沈黙１,
-B17dd78,敵１体を沈黙にする,
-B17dd8c,沈黙２,
-B17dd94,敵全体を沈黙にする,
-B17dda8,風邪１,
-B17ddb0,敵１体を風邪にする,
-B17ddc4,呪い１,
-B17ddcc,魔法を一つ呪い状態にする,
-B17dde8,眠り１,
-B17ddf0,敵１体を眠らせる,
-B17de04,眠り２,
-B17de0c,敵全体を眠らせる,
-B17de20,素早さ上昇,
-B17de2c,素早さを１．５倍する,
-B17de44,防御力上昇,
-B17de50,防御力を１．５倍する,
-B17de68,一騎討ち,
-B17de74,敵１体と一騎討ちをする　どちらかが死ぬまで続く,
-B17dea4,ＨＰ半減,
-B17deb0,敵１体のＨＰを半分にする,
-B17decc,ＨＰ回復,
-B17ded8,味方全体のＨＰを１／４回復する,
-B17def8,魔法強奪,
-B17df04,敵の回復魔法の対象を自分にする,
-B17df24,４倍打撃,
-B17df30,敵１体にダメージ４倍を与える,
-B17df50,風邪２,
-B17df58,敵全体を風邪にする,
-B17df6c,毒３,
-B17df74,敵全体を毒にする,
-B17df88,特殊異常,
-B17df94,敵全員を沈黙、混乱、暗闇のどれかにする。確率は３つ同じ、判定は一人づつ。,
-B17dfe0,能力低下２,
-B17dfec,敵全体にダメージ＋攻撃、素早さ２５％低下,
-B17e018,全体攻撃３,
-B17e024,敵全体に２倍ダメージ＋毒,
-B17e040,全体攻撃４,
-B17e04c,敵全体に２．５倍ダメージ,
-B17e068,絶対無敵,
-B17e074,無敵フラグがＯＮされて、ダメージが当たらなくなる。（アーロンの剣特殊処理）,
-B17e0c0,はてしなき召喚,
-B17e0d0,サネトモのはてしなき召喚,
-B17e0ec,誘爆する,
-B17e9c0,こないで,
-B17e9cc,隠れている,
-B17e9d8,はげまし,
-B17e9e4,弱点看破,
-B17e9f0,こけた,
-B17e9f8,空手キック,
-B17ea04,石つぶて,
-B17ea10,様子を見ている,
-B17ea20,夢見をかばう,
-B17ea30,アックスボンバー,
-B17ea44,カメラフラッシュ,
-B17ea58,チョコバー,
-B17ea64,水龍の歌,
-B17ea70,雷神かばっている,
-B17ea84,大きくこけた,
-B17ea94,雷来々,
-B17ea9c,乱れ七変化時雨,
-B17eaac,登竜紋,
-B17eab4,おどけている,
-B17eac4,ハリケーン,
-B17ead0,ルーレット,
-B17eadc,クッククルドゥー,
-B17eaf0,タマゴ産み,
-B17eafc,作りたての笑い,
-B17eb0c,張り付いた笑顔,
-B17eb1c,第６の封印,
-B182270,ＥＸＰ　　　,
-B182280,獲　物　,
-B182364,ブリザード補正前ダメージ %d\n,
-B182384,ブリザード補正ダメージ %d\n,
-B1823a0,ロウ・ドック補正前ダメージ %d\n,
-B1823c0,ロウ・ドック補正ダメージ %d\n,
-B1824a4,思考は一致した 特殊攻撃番号は%d\n,
-B1824c8,思考は一致しなかった\n,
-B1824e0,ニワトリ禅剛,
-B182534,思考１「１ターン目に」\n,
-B18254c,思考２「２ターン目に」\n,
-B182564,思考３「３ターン目に」\n,
-B18257c,思考４は使われていないはず…\n,
-B18259c,思考５は使われていないはず…\n,
-B1825bc,思考６「３ターン毎に」\n,
-B1825d4,思考７「ＨＰが１／３未満なら（一度のみ）」\n,
-B182600,思考８は使われていないはず…\n,
-B182620,思考９は使われていないはず…\n,
-B182640,思考１０は使われていないはず…\n,
-B182660,思考１１「ＨＰが１／２以下なら（一度のみ）」\n,
-B182690,思考１２「仲間（敵グループ）の内、誰かのＨＰが１／３未満なら」\n,
-B1826d0,思考１３は使われていないはず…\n,
-B1826f0,思考１４は使われていないはず…\n,
-B182710,思考１５は使われていないはず…\n,
-B182730,思考１６「相手（味方グループ）の内、誰かが攻撃力を上げている時は」\n,
-B182774,思考１７「相手（味方グループ）の内、誰かが防御力を上げている時は」\n,
-B1827b8,思考１８は使われていないはず…\n,
-B1827d8,思考１９は使われていないはず…\n,
-B1827f8,思考２０は使われていないはず…\n,
-B182818,思考２１は使われていないはず…\n,
-B182838,思考２２「ＨＰが３／４未満なら（一度のみ）」\n,
-B182868,思考２３「４ターン目に」\n,
-B182b34,イベント用に奇襲判定無効化\n,
-B182be4,星夜デススケルトンバトル用ナレCALL実行\n,
+B149768,もうオブジェクト無いっす\n,No more objects\n
+B14a1bc,{x03}宝箱があります。開けますか？{x0D}{x06},{x03}There is a treasure chest. Open it?{x0D}{x06}
+B14a1dc,{x03}%sは　%sを{x0D}手に入れました。,{x03}%s got{x0D}%s.
+B14a1fc,{x03}…しかし　持ち物が一杯でした。,{x03}...But the bag was full.
+B14a21c,{x03}%sは　%kdドルを{x0D}手に入れました。,{x03}%s got{x0D}%kd dollars.
+B14a240,{x03}マナの壷の　ＭＡＸ　ＭＰが{x0D}２　上がりました。,{x03}The Urn of Mana's MAX MP{x0D}rose by 2.
+B14a270,{x03}宝箱には　%sの種が{x0D}入っていました。,{x03}Inside the chest was a{x0D}%s Seed.
+B14a298,{x03}雷神は　%sの種を{x0D}マナの壷に入れました。,{x03}Raijin put the %s Seed{x0D}into the Urn of Mana.
+B14a2c4,いらっしゃい！　バッド・ステータスで{x0D}悩んでたら　オレんとこに来な！{x0D}特製ドリンクで　一発回復だ！,Welcome! Troubled by a bad status?{x0D}Come to me!{x0D}My special drink fixes you right up!
+B14a32c,{x03}毒の効果が　消えました。,{x03}The poison wore off.
+B14a348,{x03}風邪が　治りました。,{x03}The cold is cured.
+B14a360,{x03}酸の効果が　消えました。,{x03}The acid wore off.
+B14a37c,{x03}暗闇の効果が　消えました。,{x03}The blindness wore off.
+B14a398,{x03}沈黙の効果が　消えました。,{x03}The silence wore off.
+B14a3b4,{x03}しかし　必殺の効果は　消えませんでした。,{x03}But the doom did not wear off.
+B14a3e0,{x03}しかし　呪いの効果は　消えませんでした。,{x03}But the curse did not wear off.
+B14a428,あんた　{x1B}{x0D}ハンターの雷神だろ？{x0D}ようこそ！　ハンターギルドへ！{x0D}オレが　ギルドの親方だ！,"You're {x1B}{x0D} hunter Raijin, right?{x0D}Welcome to the Hunters' Guild!{x0D}I'm the guild master!"
+B14a484,ここじゃ　戦利品を金に換えたり{x0D}武器や防具に　加工したり出来る！,Here you can turn your loot into cash{x0D}or have it made into weapons and armor!
+B14a4c8,さぁ！　どうするね？,Now! What will it be?
+B14a4e4,どれ！　見せてみろ！　ふぅん…,Let's see! Show me! Hmm...
+B14a508,…何だよ！　何も持ってないじゃねぇか！{x0D}ったく！　いいかげんにしろよな！,...What?! You don't have anything!{x0D}Jeez! Give me a break!
+B14a554,…後は…もう　無いようだな…{x0D}それじゃ　また来いよ！　待ってるぜ！,"...That's... all, it seems...{x0D}Well, come again! I'll be waiting!"
+B14a59c,よし！　ウチで加工できる　戦利品を{x0D}あんたが　持ってるかどうか　調べてやる！{x0D}どれ！　見せてみろ！　ふぅん…,All right! I'll check whether you've got{x0D}any loot I can work with!{x0D}Let's see! Show me! Hmm...
+B14a60c,お！　%sと%sを　持ってるな？{x0D}二つ合わせると　%sになるぞ！,Oh! You've got %s and %s?{x0D}Together they make %s!
+B14a648,お！　%sを　持ってるな？{x0D}それだと　%sが作れるぞ！,"Oh! You've got %s?{x0D}With that, I can make %s!"
+B14a684,さぁ！　どうする？　加工するかい？{x0D},Now! What do you say? Want it made?{x0D}
+B14a6ac,よし！　待ってろ！,All right! Wait here!
+B14a6c4,・・・・・・・・・・・・・・・・・・{x0D}・・・・・・・・・・・・・・・・・・{x0D}・・・・・・さぁ出来た！　受け取れ！,..................................{x0D}..................................{x0D}...... There! Done! Take it!
+B14a738,親方は　雷神に{x0D}%sを　手渡しました。,The master handed Raijin{x0D}%s.
+B14a760,他に何か　加工するかい？{x0D}それとも　換金するかい？{x0D},Anything else to make?{x0D}Or do you want cash?{x0D}
+B14a798,…うーん…加工できる物は{x0D}何も持ってないようだな…{x0D}まっ！　地道に集めてくれよ！,...Hmm... Looks like you've got{x0D}nothing I can work with...{x0D}Well! Keep collecting!
+B14a8e0,はい,Yes
+B14a8e8,いいえ,No
+B14a8fc,戦利品を換金,Sell loot
+B14a90c,戦利品を加工,Craft loot
+B14a934,デビル,Devil
+B14a93c,ビースト,Beast
+B14a948,ゴースト,Ghost
+B14a954,マシーン,Machine
+B14a960,プラント,Plant
+B14a980,ＭＡＸ　ＨＰ,MAX HP
+B14a990,攻撃力,Attack
+B14a998,ＭＡＸ　ＴＰ,MAX TP
+B14a9a8,防御力,Defense
+B14a9b0,素早さ,Speed
+B14a9cc,見習い,Novice
+B14a9d4,Ｃ級,C-Class
+B14a9dc,Ｂ級,B-Class
+B14a9e4,Ａ級,A-Class
+B14a9ec,超Ａ級,Super A
+B14a9f4,伝説の魔物,Legendary
+B14aa18,…ん？　ちょっと待て！{x0D}あんたたちに　グッド・ニュースがある！,...Hm? Wait a sec!{x0D}I have good news for you!
+B14aa58,さらに！　%s系の魔物を　%D匹\n倒したことになる！,What's more! %s-type monsters\nbeaten: %D!
+B14aa88,%s！　あんたは　これで\n%s系の魔物を　%D匹\n倒したことになるぞ！,"%s! With this, your count of\n%s-type monsters beaten\nis now %D!"
+B14aac8,これは　オレからのプレゼントだ！{x0D}さぁ！　受け取ってくれ！,This is a present from me!{x0D}Go on! Take it!
+B14ab04,男は%sに　%sの勲章を\n授けました。,The man gave %s\nthe %s Medal.
+B14ab28,%sの　%sが\n１０　上がりました。,%s's %s\nrose by 10.
+B14ab48,これで勲章が　%Dつになったな！,That makes %D medals!
+B14ab68,おめでとう！　今日から　あんたのことを\n%sハンターと呼ばせてもらうぜ！\nその調子で　頑張れよ！　%s！,"Congratulations! From today on, I'll\ncall you %s hunter!\nKeep it up! %s!"
+B14abe8,evpmenu.c　現在未対応　高清水\n,evpmenu.c: not yet (Takashimizu)\n
+B14ac08,はい,Yes
+B14ac10,いいえ,No
+B14acc4,全員装備可能,All can equip
+B14acd8,が装備可能, can equip
+B150fa8,{w}ダミーナレーション{w}\n,{w}Dummy narration{w}\n
+B150fd8,ダミーメッセージ,Dummy message
+B151410,セーブデータ用のバッファが足りません！！\n,Not enough buffer for save data!!\n
+B1518e8,『女スパイ夢見！　ついに逮捕！\n　公開処刑　決定！』,"""Female spy Yumemi! Arrested at last!\n Public execution decided!"""
+B15195c,{x03}エースは　奥義\n『怒りの鉄拳』を　習得しました。\n,"{x03}Ace learned the art\n""Fist of Fury.""\n"
+B1519a8,ride_event_aramo err イベント上\n,ride_event_aramo err: in event\n
+B1519f4,ride_event_aramo err 歩けない\n,ride_event_aramo err: can't walk\n
+B151a14,ride_off err イベント上\n,ride_off err: in event\n
+B151a48,ride_off err 歩けない\n,ride_off err: can't walk\n
+B151a78,{x03}方向ボタンで移動。乗り降りの際は\n○ボタンを押して下さい。マップ上で\n□ボタンを押すと　砲撃できます。\n{w}{x03}アラモの内部マップに戻る場合は\nSTARTボタンを　押して下さい。\n{w}{x03}再びアラモを操縦する場合は\n司令官室にある　コントローラーを\n調べて下さい。\n,"{x03}Move with the direction buttons. Press O\nto get on or off. On the map, press\nthe square button to fire the cannon.\n{w}{x03}To go back to the Alamo's inside map,\npress the START button.\n{w}{x03}To steer the Alamo again,\nuse the controller in the\ncommander's room.\n"
+B151b6c,{x03}方向ボタンで移動。乗り降りの際は\n○ボタンを押して下さい。マップ上で\n□ボタンを押すと　砲撃できます。\n,"{x03}Move with the direction buttons. Press O\nto get on or off. On the map, press\nthe square button to fire the cannon.\n"
+B154720,%sは　ゲートウェイを\n使いました。しかし　ふしぎな力によって\n阻まれました。,%s used the Gateway.\nBut a strange power\nblocked it.
+B15476c,%sは　ゲートウェイを\n使いました。\nしかし　ここでは　使えませんでした。,%s used the Gateway.\nBut it could not be\nused here.
+B1547b4,%sは　ゲートウェイを\n使いました。しかし　乗り物の中では\n使えませんでした。,%s used the Gateway.\nBut it could not be\nused inside a vehicle.
+B154800,%sは　リターンフットの魔法を\n唱えました。しかし　ふしぎな力によって\n阻まれました。,%s cast Return Foot.\nBut a strange power\nblocked it.
+B154854,%sは　リターンフットの魔法を\n唱えました。\nしかし　ここでは　使えませんでした。,%s cast Return Foot.\nBut it could not be\nused here.
+B1548a4,%sは　リターンフットの魔法を\n唱えました。しかし　乗り物の中では\n使えませんでした。,%s cast Return Foot.\nBut it could not be\nused inside a vehicle.
+B1548f8,%sは　スカイウォーカーの魔法を\n唱えました。しかし　ここでは\n使えませんでした。,%s cast Skywalker.\nBut it could not be\nused here.
+B154948,%sは　スカイウォーカーの魔法を\n唱えました。しかし　ふしぎな力によって\n阻まれました。,%s cast Skywalker.\nBut a strange power\nblocked it.
+B1549a0,%sは　スカイウォーカーの魔法を\n唱えました。しかし　乗り物の中では\n使えませんでした。,%s cast Skywalker.\nBut it could not be\nused inside a vehicle.
+B1549f8,あっ！　…それと　雷神さん！　これ！\n,Oh! ...And Raijin! This is for you!\n
+B154a20,{x03}店主は雷神に　{x1B}{x0E}からの手紙を\n手渡しました。\n,{x03}The shopkeeper handed Raijin a\nletter from {x1B}{x0E}.\n
+B154a50,{x03}雷神は　手紙を読みました。\n,{x03}Raijin read the letter.\n
+B154a70,{x03}愛のマフラーを　手に入れました。\n,{x03}Got the Love Scarf.\n
+B154a94,{x03}未完発割爆弾を　手に入れました。\n,{x03}Got the Dud Bomb.\n
+B154ab8,{x03}ダンス教本を　手に入れました。\n,{x03}Got the Dance Manual.\n
+B154adc,{x03}本命チョコを　手に入れました。\n,{x03}Got the Love Choco.\n
+B154b00,{x03}生物チョコを　手に入れました。\n,{x03}Got the Bio Choco.\n
+B154b24,{x03}超レアチョコを　手に入れました。\n,{x03}Got the Rare Choco.\n
+B154b48,{x03}アンの思い出を　手に入れました。\n,{x03}Got Ann's Memento.\n
+B154b6c,{x03}ジェニー証書を　手に入れました。\n,{x03}Got the Jenny Diploma.\n
+B154b90,{x03}キス付き証書を　手に入れました。\n,{x03}Got the Kissed Diploma.\n
+B154bb4,{x03}太陽の茶を　手に入れました。\n,{x03}Got the Sun Tea.\n
+B154bd4,{x03}幸運クッキーを　手に入れました。\n,{x03}Got the Lucky Cookie.\n
+B154bf8,{x03}ピコハンマーを　手に入れました。\n,{x03}Got the Toy Hammer.\n
+B154c1c,{x03}金のタマゴを　手に入れました。\n,{x03}Got the Golden Egg.\n
+B154c40,{x03}サンライトを　手に入れました。\n,{x03}Got the Sunlight.\n
+B154c64,{x03}一角獣の角を　手に入れました。\n,{x03}Got the Unicorn Horn.\n
+B154cac,新規セーブする為の\n空き容量が足りません。\nセーブデータ削除に進みますか？\n\n　　○はい　　×いいえ,Not enough free space\nfor new save data.\nGo on to delete save data?\n\n    O Yes    X No
+B1556f4,　　　 【アラスカ】　アンカレッジ 　　　,                       [Alaska] Anchorage                       
+B155720,　　　【アラスカ】　フェアバンクス　　　,                        [Alaska] Fairbanks                        
+B15574c,　　　　　【アラスカ】　ノーム　　　　　,                            [Alaska] Nome                            
+B155778,　　　 【アラスカ】　マッキンリー 　　　,                         [Alaska] McKinley                         
+B1557a4,　　　　 【アラスカ】　火の神殿 　　　　,                       [Alaska] Fire Temple                       
+B1557d0,　　　　【アラスカ】　まじない婆　　　　,                     [Alaska] Fortune-Teller                     
+B1557fc,　　　　 【モンタナ】　シアトル 　　　　,                        [Montana] Seattle                        
+B155828,　　 【モンタナ】　イエローストーン 　　,                     [Montana] Yellowstone                     
+B155854,　　　 【モンタナ】　ポートランド 　　　,                       [Montana] Portland                       
+B155880,　　　 【モンタナ】　レイク・タホ 　　　,                    [Montana] Lake Tahoe                    
+B1558ac,　　　　 【モンタナ】　南東の村 　　　　,                [Montana] Southeast Village                
+B1558d8,　　　　【モンタナ】　まじない婆　　　　,                   [Montana] Fortune-Teller                   
+B155904,　　 【モンタナ】　デビルスタワー跡 　　,               [Montana] Devil's Tower Ruins               
+B155930,　【カリフォルニア】　サンフランシスコ　,                   [California] San Francisco                   
+B15595c,　　【カリフォルニア】　ロサンゼルス　　,                     [California] Los Angeles                     
+B155988,　　【カリフォルニア】　ヨセミテ入口　　,                   [California] Yosemite Gate                   
+B1559b4,　　　【カリフォルニア】　中央の村　　　,                   [California] Central Village                   
+B1559e0,　　　 【カリフォルニア】　東の村 　　　,                    [California] East Village                    
+B155a0c,　　 【カリフォルニア】　まじない婆 　　,                  [California] Fortune-Teller                  
+B155a38,　　　【カリフォルニア】　火の神殿　　　,                      [California] Fire Temple                      
+B155a64,　　　　【アリゾナ】　ラスベガス　　　　,                       [Arizona] Las Vegas                       
+B155a90,　　【アリゾナ】　モニュメントバレー　　,                   [Arizona] Monument Valley                   
+B155abc,　　　 【アリゾナ】　フェニックス 　　　,                        [Arizona] Phoenix                        
+B155ae8,　　　【アリゾナ】　トゥームストン　　　,                       [Arizona] Tombstone                       
+B155b14,　　【アリゾナ】　カールズバッド洞窟　　,                  [Arizona] Carlsbad Cavern                  
+B155b40,　　【アリゾナ】　グランドキャニオン　　,                    [Arizona] Grand Canyon                    
+B155b6c,　　　　 【アリゾナ】　火の神殿 　　　　,                      [Arizona] Fire Temple                      
+B155b98,　　　　　【アリゾナ】　北の村　　　　　,                      [Arizona] North Village                      
+B155bc4,　　　　　【アリゾナ】　東の村　　　　　,                       [Arizona] East Village                       
+B155bf0,　　　　【アリゾナ】　まじない婆　　　　,                    [Arizona] Fortune-Teller                    
+B155c1c,　　　　　【テキサス】　ダラス　　　　　,                            [Texas] Dallas                            
+B155c48,　 【テキサス】　国境の街・テキサス側 　,                      [Texas] Border Town                      
+B155c74,　　　【テキサス】　カールズバッド　　　,                          [Texas] Carlsbad                          
+B155ca0,　　　　 【テキサス】　火の神殿 　　　　,                       [Texas] Fire Temple                       
+B155ccc,　　　　　【テキサス】　東の村　　　　　,                        [Texas] East Village                        
+B155cf8,　　　　 【テキサス】　南西の村 　　　　,                  [Texas] Southwest Village                  
+B155d24,　　　　【テキサス】　まじない婆　　　　,                     [Texas] Fortune-Teller                     
+B155d50,　　【テキサス】　ヒューストン基地跡　　,                 [Texas] Houston Base Ruins                 
+B155d7c,　　 【メキシコ】　国境の街エルパソ 　　,               [Mexico] Border Town El Paso               
+B155da8,　　　【メキシコ】　メキシコシティ　　　,                        [Mexico] Mexico City                        
+B155dd4,　　　　 【メキシコ】　オアハカ 　　　　,                         [Mexico] Oaxaca                         
+B155e00,　　　　 【メキシコ】　北西の村 　　　　,                  [Mexico] Northwest Village                  
+B155e2c,　　　　 【メキシコ】　南西の村 　　　　,                  [Mexico] Southwest Village                  
+B155e58,　　　　【メキシコ】　まじない婆　　　　,                     [Mexico] Fortune-Teller                     
+B155e84,　　　　【ミネソタ】　ラシュモア　　　　,                      [Minnesota] Rushmore                      
+B155eb0,　　　　 【ミネソタ】　ミズーリ 　　　　,                      [Minnesota] Missouri                      
+B155edc,　　　 【ミネソタ】　ミネアポリス 　　　,                    [Minnesota] Minneapolis                    
+B155f08,　　　 【ミネソタ】　セントポール 　　　,                       [Minnesota] St. Paul                       
+B155f34,　　　 【ミネソタ】　エデンの洞窟 　　　,                  [Minnesota] Cave of Eden                  
+B155f60,　　　　 【ミネソタ】　火の神殿 　　　　,                    [Minnesota] Fire Temple                    
+B155f8c,　　　　 【ミネソタ】　北東の村 　　　　,               [Minnesota] Northeast Village               
+B155fb8,　　　　 【ミネソタ】　南東の村 　　　　,               [Minnesota] Southeast Village               
+B155fe4,　　　　　【ミネソタ】　東の村　　　　　,                     [Minnesota] East Village                     
+B156010,　　　　　【ミネソタ】　南の村　　　　　,                    [Minnesota] South Village                    
+B15603c,　　　　【ミネソタ】　まじない婆　　　　,                  [Minnesota] Fortune-Teller                  
+B156068,　　　　【ミシガン】　デトロイト　　　　,                          [Michigan] Detroit                          
+B156094,　　【ミシガン】　インディアナポリス　　,                      [Michigan] Indianapolis                      
+B1560c0,　　　　 【ミシガン】　南東の村 　　　　,                [Michigan] Southeast Village                
+B1560ec,　　　　 【ミシガン】　南西の村 　　　　,                [Michigan] Southwest Village                
+B156118,　　　　【ミシガン】　まじない婆　　　　,                    [Michigan] Fortune-Teller                    
+B156144,　　　　【フロリダ】　アトランタ　　　　,                           [Florida] Atlanta                           
+B156170,　　　　【フロリダ】　メンフィス　　　　,                          [Florida] Memphis                          
+B15619c,　　 【フロリダ】　アトランタ発電所 　　,                [Florida] Atlanta Power Plant                
+B1561c8,　　　　 【フロリダ】　北西の村 　　　　,                  [Florida] Northwest Village                  
+B1561f4,　　　　【フロリダ】　まじない婆　　　　,                     [Florida] Fortune-Teller                     
+B156220,　　 【ルイジアナ】　ニューオリンズ 　　,                    [Louisiana] New Orleans                    
+B15624c,　　　　 【ルイジアナ】　北の村 　　　　,                   [Louisiana] North Village                   
+B156278,　【ソルトレイク】　ソルトレイクシティ　,                   [Salt Lake] Salt Lake City                   
+B1562a4,　　 【ソルトレイク】　エデンの洞窟 　　,                  [Salt Lake] Cave of Eden                  
+B1562d0,　　　 【ソルトレイク】　南東の村 　　　,               [Salt Lake] Southeast Village               
+B1562fc,　　　　　　　ニューヨーク　　　　　　　,                                New York                                
+B156328,　　　　　　　メリーランド　　　　　　　,                                 Maryland                                 
+B159ad8,雷神,Raijin
+B159ae0,夢見,Yumemi
+B159ae8,エース,Ace
+B159af0,夕能,Yuno
+B159af8,火門,Kamon
+B159b00,禅剛,Zengo
+B159b08,星夜,Seiya
+B159b10,ボブ,Bob
+B159b18,ベア,Bear
+B159b20,サム,Sam
+B159b28,マグー,Magoo
+B159b30,デイブ,Dave
+B159b38,都来,Torai
+B159b40,リンダ,Linda
+B159b48,ビリー,Billy
+B159b50,れろれろ,Blahblah
+B159b5c,芸者１,Geisha 1
+B159b64,芸者２,Geisha 2
+B159b6c,芸者３,Geisha 3
+B159b74,アン,Ann
+B159b7c,アリサ,Alisa
+B159b84,チェリー,Cherry
+B159bec,アーロンの剣が闇の壁を切り裂いた,Aaron's Sword split the wall of darkness
+B159c10,霊体に攻撃が当たらない,Attacks don't hit ghosts
+B159c34,%sはうまく逃げ出せた,%s got away
+B159c4c,%sは逃げ出した…しかし追いつかれてしまった,%s ran... but was caught
+B159c78,%sは相手より素早く行動した,%s moved faster than the foe
+B159c94,%sは行動が出遅れた,%s was slow to act
+B159ca8,%sは敗走した…,%s fled...
+B159cb8,%sを倒した,%s was defeated
+B159cc4,%sはもう戦えない,%s can't fight anymore
+B159cd8,%sは防御に専念した,%s is guarding
+B159cec,%sへの攻撃は全く効いていないようだ,Attacks on %s don't seem to work at all
+B159d10,%sの攻撃はかわされてしまった,%s's attack was dodged
+B159d30,%sの行動は失敗した,%s's action failed
+B159d44,%sは胸を押さえて苦しんでいる,%s is clutching their chest
+B159d64,%sの行動　%s,%s's action: %s
+B159d74,%sは仲間を呼んだ,%s called for help
+B159d88,%sは%sのそばで爆発した,%s exploded next to %s
+B159da0,%sは力をためている,%s is gathering power
+B159db4,%sは魔法を打ち消された,%s's magic was canceled
+B159dcc,%sは%sをかばった,%s shielded %s
+B159de0,%sは逃げ出した,%s ran away
+B159e40,%sの攻撃力が上がった,%s's attack rose
+B159e58,%sの攻撃力が下がった,%s's attack fell
+B159e70,%sの防御力が上がった,%s's defense rose
+B159e88,%sの防御力が下がった,%s's defense fell
+B159ea0,%sの素早さが上がった,%s's speed rose
+B159eb8,%sの素早さが下がった,%s's speed fell
+B159ed0,%sの状態が回復した,%s recovered
+B159ee4,%sは再び戦えるようになった,%s can fight again
+B159f00,%sは%dのダメージを受けた,%s took %d damage
+B159f1c,%sは引き続きダメージを受けている,%s keeps taking damage
+B159f40,%sはＨＰが%d減った,%s lost %d HP
+B159f54,%sはＨＰが%d回復した,%s recovered %d HP
+B159f6c,%sはＴＰが%d減った,%s lost %d TP
+B159f80,%sはＴＰが%d回復した,%s recovered %d TP
+B159f98,%sのレベルが一時的に上がった,%s's level rose for a while
+B159fb8,%sは毒に冒された,%s was poisoned
+B159fcc,%sは毒によりＨＰが%d減った,%s lost %d HP to poison
+B159fe8,%sは毒から回復した,%s is no longer poisoned
+B159ffc,%sは酸をくらった,%s was hit with acid
+B15a010,%sは酸によりＴＰが%d減った,%s lost %d TP to acid
+B15a02c,%sは酸から回復した,%s is free of the acid
+B15a040,%sは風邪をひいた,%s caught a cold
+B15a054,%sは風邪によりＨＰが%d減った,%s lost %d HP to the cold
+B15a074,%sは風邪から回復した,%s got over the cold
+B15a08c,%sは暗闇につつまれた,%s was wrapped in darkness
+B15a0a4,%sは暗闇から回復した,%s can see again
+B15a0bc,%sは沈黙した,%s was silenced
+B15a0cc,%sは沈黙から回復した,%s can speak again
+B15a0e4,%sは眠ってしまった,%s fell asleep
+B15a0f8,%sは眠っている,%s is asleep
+B15a108,%sは目がさめた,%s woke up
+B15a118,%sは混乱した,%s is confused
+B15a128,%sは混乱している,%s is confused
+B15a13c,%sは混乱から回復した,%s is no longer confused
+B15a154,%sは呪われた,%s was cursed
+B15a164,%sの魔法は呪われている,%s's magic is cursed
+B15a17c,%sはマヒした,%s is paralyzed
+B15a18c,%sはマヒしている,%s is paralyzed
+B15a1a0,%sはマヒから回復した,%s is no longer paralyzed
+B15a1b8,%sは行動出来ない,%s can't act
+B15a1cc,%sは必殺のツボを突かれた,%s's pressure point of doom was struck
+B15a1e8,%sは攻撃をはねかえした,%s reflected the attack
+B15a200,%sは回復魔法の吸収を開始する,%s begins absorbing healing magic
+B15a220,%sは魔法をねじまげた,%s twisted the magic
+B15a238,炎が周囲のガスに引火した,The flames lit the gas
+B15a254,青いペンダントが輝いた,The Blue Pendant shone
+B15a26c,弱点看破！！%sの攻撃に弱い,Weakness found!! Weak to %s attacks
+B15a288,%sはもう戦えなくなった,%s can't fight anymore
+B15a2a0,%sは「ホウオウの舌」の効果が切れた,%s: the Fire Tongue wore off
+B15a2c4,%sは「幸運クッキー」の効果が切れた,%s: the Lucky Cookie wore off
+B15a2e8,%sは「蚊の目玉」の効果が切れた,%s: the Mosquito Eye wore off
+B15a308,%sは相手の攻撃を見切りやすくなった,%s reads the foe's attacks more easily
+B15a32c,%sはハシゴに登り相手の注目をあびる,%s climbs a ladder and draws attention
+B15a350,雷神とエースは力をあわせ攻撃を繰り返す,Raijin and Ace attack together again and again
+B15a378,%sは相手の攻撃を待ち構える,%s waits for the foe's attack
+B15a394,勧進帳は白紙だった,The Kanjincho is blank
+B15a3a8,%sの攻撃で%dのダメージを受けた,%s's attack did %d damage
+B15a3c8,%sは祭り気分でのんきに寝ている,%s is napping in a festive mood
+B15a3e8,特に弱点はないようだ,"No particular weakness, it seems"
+B15a4ec,　　　　毛皮√,                  Fur√
+B15a50c,　クリスタル√,            Crystal√
+B15a52c,　　　ルビー√,                Ruby√
+B15a53c,　　　　時計√,               Clock√
+B15a56c,　　　　真珠√,                Pearl√
+B15a58c,　サファイア√,          Sapphire√
+B15a59c,　パラライト√,            Paralite√
+B15a5bc,　　　　歯車√,                Gear√
+B15a5cc,　　黒メノウ√,                Onyx√
+B15a5dc,アクアマリン√,      Aquamarine√
+B15a5ec,　竜のウロコ√,   Dragon Scale√
+B15a5fc,ダイヤモンド√,           Diamond√
+B15a60c,　　　マン桃√,       Man Peach√
+B15a61c,　　アンバー√,              Amber√
+B15a6d0,なし,None
+B15a71c,フレアフォックス,Flare Fox
+B15a730,テイルズ,Tails
+B15a73c,ビックフット,Bigfoot
+B15a74c,スノーボール,Snowball
+B15a75c,ファットパイク,Fat Pike
+B15a76c,ボディプレス,Body Press
+B15a77c,フェンリル,Fenrir
+B15a788,天然の大声,Wild Bellow
+B15a798,氷鬼トール,Ice Ogre Thor
+B15a7a4,極冷掌,Frost Palm
+B15a7ac,イナンナ,Inanna
+B15a7b8,乙女のララバイ,Maiden's Lullaby
+B15a7c8,ドロール,Drool
+B15a7d4,ピラミッド,Pyramid
+B15a7e0,デススケルトン,Death Skeleton
+B15a7f0,デスグレイブ,Death Grave
+B15a800,パラサイト,Parasite
+B15a80c,キュウソ,Cornered Rat
+B15a818,マイコニド,Myconid
+B15a824,毒々胞子,Toxic Spores
+B15a830,ドリーバーズ,Dolly Birds
+B15a840,スィート,Sweet
+B15a84c,マリオーネ,Marione
+B15a858,秘密のダンス,Secret Dance
+B15a868,ボリス＆ドリス,Boris & Doris
+B15a878,ありがとう,Thank You
+B15a884,キャンディの犬,Candy's Dog
+B15a894,ラブキャンディ,Love Candy
+B15a8a4,ドギーギャング,Doggy Gang
+B15a8b4,快楽のツボ,Pleasure Point
+B15a8c0,フライングイール,Flying Eel
+B15a8d4,快感電流,Thrill Current
+B15a8e0,血がたぎる,Blood Boils
+B15a8ec,マッドビースト,Mad Beast
+B15a8fc,ナイフフォロー,Knife Follow
+B15a90c,ジェイラー,Jailer
+B15a918,電撃チェイン,Shock Chain
+B15a928,プリズナー,Prisoner
+B15a934,火暴,Fire Riot
+B15a93c,ミュー,Mew
+B15a944,ソーラン,Soran
+B15a950,デビルシャーク,Devil Shark
+B15a960,ダークストーカー,Dark Stalker
+B15a974,暗黒理力,Dark Force
+B15a980,エキストラ,Extra
+B15a98c,代わり身,Body Double
+B15a998,バレルカクタス,Barrel Cactus
+B15a9a8,トゲストーム,Spine Storm
+B15a9b8,グリズリー,Grizzly
+B15a9c4,レディーゴー,Ready Go
+B15a9d4,ジェント,Gent
+B15a9e0,森の悲鳴,Forest Scream
+B15a9ec,ドラセナ,Dracaena
+B15a9f8,つるしばり,Vine Bind
+B15aa04,ヴァルチャー,Vulture
+B15aa14,羽吹雪,Feather Storm
+B15aa1c,ボンレス,Boneless
+B15aa28,きつい縛り,Tight Bind
+B15aa34,トマトヘッド,Tomato Head
+B15aa44,ペロウィン,Pelowin
+B15aa50,キラートマト,Killer Tomato
+B15aa60,アラモード,A la Mode
+B15aa6c,栄養補給,Nutrient Boost
+B15aa78,アルケミー,Alchemy
+B15aa84,いとしい糸,Lovely Thread
+B15aa90,フレシア,Fresia
+B15aa9c,花粉散布,Pollen Spray
+B15aaa8,クロバー,Clover
+B15aab4,吸血,Bloodsuck
+B15aabc,ワンアイ,One-Eye
+B15aac8,黒のガルシア,Black Garcia
+B15aad8,死霊の踊り,Dance of the Dead
+B15aae4,ダークドック,Dark Dog
+B15aaf4,闇の活性,Dark Surge
+B15ab00,ミクトランテ,Mictlante
+B15ab10,死のレイス,Death Wraith
+B15ab1c,肉をささげよ,Offer Flesh
+B15ab2c,ミノタウロス,Minotaur
+B15ab3c,ちょとづつ猛進,Inching Charge
+B15ab4c,メガリザード,Mega Lizard
+B15ab5c,酸アタック,Acid Attack
+B15ab68,幽霊馬車,Ghost Coach
+B15ab74,血の洗礼,Blood Baptism
+B15ab80,バンター,Bunter
+B15ab8c,ボーンスルー,Bone Through
+B15ab9c,モアディブ,Moadib
+B15aba8,暴風,Gale
+B15abb0,フライ,Fly
+B15abb8,大暴発,Big Misfire
+B15abc0,サイレックス,Silex
+B15abd0,太古の叫び,Ancient Cry
+B15abdc,ボーンプテラ,Bone Ptera
+B15abec,ヘルウィング,Hell Wing
+B15abfc,サーウルフ,Sir Wolf
+B15ac08,一点破壊,Pinpoint Smash
+B15ac14,ヘルキャット,Hellcat
+B15ac24,ネコパンチ,Cat Punch
+B15ac30,サイクロプター,Cyclopter
+B15ac40,スクエアクロー,Square Claw
+B15ac50,メカマフィア,Mecha Mafia
+B15ac60,蜂の巣エレジー,Bullet Elegy
+B15ac70,リコグナイザ,Recognizer
+B15ac80,ビームフラッシュ,Beam Flash
+B15ac94,マシーナリィ,Machinery
+B15aca4,ニードル,Needle
+B15acb0,クリーパー,Creeper
+B15acbc,泥のねばり,Sticky Mud
+B15acc8,ウインディード,Windweed
+B15acd8,シードラ,Sea Dra
+B15ace4,竜巻水流,Twister Torrent
+B15acf0,ビューティ,Beauty
+B15acfc,華麗なるムチ,Gorgeous Whip
+B15ad0c,ディオハーン,Diohan
+B15ad1c,ロイヤルデュエル,Royal Duel
+B15ad30,雷龍,Thunder Dragon
+B15ad38,ブルーサンダー,Blue Thunder
+B15ad48,ドラニア,Drania
+B15ad54,カモン,Kamon
+B15ad5c,スマイリー,Smiley
+B15ad68,今夜のパパは,Daddy Tonight
+B15ad78,ダークアーミー,Dark Army
+B15ad88,ダークコマンダー,Dark Commander
+B15ad9c,体力電送,Life Transfer
+B15ada8,キャメラマン,Cameraman
+B15adb8,キラキラバッソ,Sparkle Basso
+B15adc8,デットテイナー,Deadtainer
+B15add8,はげしいトーク,Fierce Talk
+B15ade8,フレミング,Fleming
+B15adf4,電気ビリビリ,Electric Zap
+B15ae04,アンテナマン,Antenna Man
+B15ae14,アンタナソーサー,Antenna Saucer
+B15ae28,リッパー,Ripper
+B15ae34,暴走器官,Runaway Organ
+B15ae40,デスペット,Death Pet
+B15ae4c,悲しい音色,Sad Tune
+B15ae58,ズバット,Swoopbat
+B15ae64,ヘルハウンド,Hellhound
+B15ae74,ウィラード,Willard
+B15ae80,インセクター,Insecter
+B15ae90,ポルターガイスト,Poltergeist
+B15aea4,恐怖の呼び声,Call of Terror
+B15aeb4,スケルトン,Skeleton
+B15aec0,リトルガーゴイル,Little Gargoyle
+B15aed4,バタビア,Batavia
+B15aee0,種とばし,Seed Spit
+B15aeec,ロウ・ドック,Low Dog
+B15aefc,ビーストファング,Beast Fang
+B15af10,ソウルハウル,Soul Howl
+B15af20,カバのケツ,Hippo Butt
+B15af2c,河馬の術,Hippo Art
+B15af38,ウマのハナ,Horse Nose
+B15af44,馬耳突風,Horse-Ear Gust
+B15af50,魔物Ａ,Monster A
+B15af58,深海の闇,Deep Sea Dark
+B15af64,魔物Ｂ,Monster B
+B15af6c,迷い水,Stray Water
+B15af74,ミシェル＆メリル,Michelle & Meryl
+B15af88,ミシェルファイア,Michelle Fire
+B15af9c,メリルスリープ,Meryl Sleep
+B15afac,ミセス・フー,Mrs. Fu
+B15afbc,超眠香,Deep Sleep Incense
+B15afc4,射蝶斬,Butterfly Slash
+B15afcc,ブッチ,Butch
+B15afd4,デブの大砲,Fatso Cannon
+B15afe0,アイク,Ike
+B15afe8,コレステショット,Cholesterol Shot
+B15affc,バラム,Balam
+B15b004,猛虎強襲斬,Tiger Raid Slash
+B15b010,モノリス,Monolith
+B15b01c,罪と罰,Crime & Punishment
+B15b024,ロゼッタ,Rosetta
+B15b030,戦争と平和,War and Peace
+B15b03c,コロッサス,Colossus
+B15b048,月とサスペンス,Moon and Suspense
+B15b058,ニセ大統領,Fake President
+B15b064,プレジエンド,President's End
+B15b074,ロボット３号,Robot No. 3
+B15b084,オーバードライブ,Overdrive
+B15b098,ポポリン,Poporin
+B15b0a4,みだれ打ち,Flurry
+B15b0b0,メカカポネ,Mecha Capone
+B15b0bc,三十三式禁主砲,Type-33 Main Gun
+B15b0cc,トランプナイト,Card Knight
+B15b0dc,プップクプー,Pip-Pip-Poo
+B15b0ec,グー,Rock
+B15b0f4,チョキ,Scissors
+B15b0fc,パー,Paper
+B15b104,おならプー,Toot Poo
+B15b110,ヘビーメタル,Heavy Metal
+B15b120,ドリルアタック,Drill Attack
+B15b130,デスロイド,Deathroid
+B15b13c,フィンガー５,Finger 5
+B15b14c,フルドライブ,Full Drive
+B15b15c,ファイヤーバード,Firebird
+B15b170,ヘイオマーチ,Hey-O March
+B15b180,地獄ゲリ,Hell Runs
+B15b18c,オストアンデル,Ostandel
+B15b19c,恐いから喰う,Eats Out of Fear
+B15b1ac,不死鳥ホウオウ,Undying Phoenix
+B15b1bc,生命の焔,Flame of Life
+B15b1c8,破壊鬼キバ,Kiba the Ruiner
+B15b1d4,破壊による浄化,Purge by Ruin
+B15b1e4,雷獣ヌエ,Nue Thunderbeast
+B15b1f0,大なる嵐声,Great Storm Voice
+B15b1fc,ガーゴイル,Gargoyle
+B15b208,振空波,Sky Quake
+B15b210,死の使い,Death's Envoy
+B15b21c,不服従,Defiance
+B15b224,サバト,Sabbath
+B15b22c,悪魔の裁き,Devil's Judgment
+B15b238,暗黒司祭長,Dark High Priest
+B15b244,闇の封印,Seal of Darkness
+B15b250,サネトモ親衛隊,Sanetomo Guard
+B15b260,風邪起こし,Cold Maker
+B15b26c,狂気の蝶,Mad Butterfly
+B15b278,リンプー,Linpu
+B15b284,フエロモン,Pheromone
+B15b290,魔界の薔薇,Demon Rose
+B15b29c,バラしばり,Rose Bind
+B15b2a8,作品Ｎｏ．１２,Work No. 12
+B15b2b8,虚数解,Imaginary Root
+B15b2c0,作品Ｎｏ．８８,Work No. 88
+B15b2d0,おとずれぬ救済,No Salvation
+B15b2e0,作品Ｎｏ．９５,Work No. 95
+B15b2f0,始原の叫び,Primal Scream
+B15b2fc,青龍,Azure Dragon
+B15b304,正義の炎,Flame of Justice
+B15b310,朱雀,Vermilion Bird
+B15b318,叫び,Scream
+B15b320,玄武,Black Tortoise
+B15b328,武堅,Iron Guard
+B15b330,白虎,White Tiger
+B15b338,怒りの炎,Flame of Rage
+B15b344,暗黒騎士,Dark Knight
+B15b350,アンチス,Antis
+B15b35c,ペヨーテ,Peyote
+B15b368,パララ,Parara
+B15b370,テカコアトル,Tecacoatl
+B15b380,スリップ,Slip
+B15b38c,ヴァルーシア,Valusia
+B15b39c,ミストラル,Mistral
+B15b3a8,グレディー,Greedy
+B15b3b4,カミカミ,Chomp Chomp
+B15b3c0,ソルジャー,Soldier
+B15b3cc,肩砕き,Shoulder Crush
+B15b3d4,デブレッド,Fat Red
+B15b3e0,百貫頭突き,Heavy Headbutt
+B15b3ec,オゲ烈波,Burp Blast
+B15b3f8,デブブルー,Fat Blue
+B15b404,デブの口臭,Fatso Breath
+B15b410,デブグリーン,Fat Green
+B15b420,若さ爆発,Youth Explosion
+B15b42c,試練の一撃,Trial Strike
+B15b438,マントー,Manto
+B15b444,馬鹿の術ｉｎＵＳＡ,Fool Art in USA
+B15b458,惰眠,Lazy Sleep
+B15b460,フォース,Force
+B15b46c,アリエス,Aries
+B15b478,スターライト,Starlight
+B15b488,タウロス,Taurus
+B15b494,偉大な角,Great Horn
+B15b4a0,ジェミニ,Gemini
+B15b4ac,ディメンジョン,Dimension
+B15b4bc,キャンサー,Cancer
+B15b4c8,冥界波,Underworld Wave
+B15b4d0,レオ,Leo
+B15b4d8,パワーボルト,Power Bolt
+B15b4e8,バルゴ,Virgo
+B15b4f0,五感剥奪,Sense Steal
+B15b4fc,ライブラ,Libra
+B15b508,バランス,Balance
+B15b514,スコーピオ,Scorpio
+B15b520,アンタレス,Antares
+B15b52c,サジタリウス,Sagittarius
+B15b53c,ホワイトアロー,White Arrow
+B15b54c,カプリコン,Capricorn
+B15b558,刃狩り,Blade Hunt
+B15b560,アクエリアス,Aquarius
+B15b570,絶対零度,Absolute Zero
+B15b57c,ピスケス,Pisces
+B15b588,デモンストーム,Demon Storm
+B15b598,ブリザード,Blizzard
+B15b5a4,ダイヤモンドダスト,Diamond Dust
+B15b5b8,エックスブリザード,X Blizzard
+B15b5cc,キャンディ,Candy
+B15b5d8,エンドレスラブ,Endless Love
+B15b5e8,ファイヤーラブ,Fire Love
+B15b5f8,デットリーラブ,Deadly Love
+B15b608,ロン・テリー,Ron Terry
+B15b618,シネマイリュージョン,Cinema Illusion
+B15b630,シルバースクリーン,Silver Screen
+B15b644,ジ・エンド,The End
+B15b650,アペティ,Appetit
+B15b65c,マジックスパイス,Magic Spice
+B15b670,ハッピーアワー,Happy Hour
+B15b680,エストラゴン,Estragon
+B15b690,ミートプレス,Meat Press
+B15b6a0,ベラドンナ,Belladonna
+B15b6ac,血の接吻,Blood Kiss
+B15b6b8,甘い香り,Sweet Scent
+B15b6c4,血の密約,Blood Pact
+B15b6d0,死の花びら,Death Petals
+B15b6dc,スカルビート,Skull Beat
+B15b6ec,闇の弾丸,Dark Bullet
+B15b6f8,死神フック,Reaper Hook
+B15b704,地獄の炎,Hellfire
+B15b710,Ｄｒ．Ｍ,Dr. M
+B15b71c,吠えるエンジン,Roaring Engine
+B15b72c,頭脳改革,Brain Reform
+B15b738,日替ミサイル定食,Missile of the Day
+B15b74c,カルベ,Karube
+B15b754,フォトン,Photon
+B15b760,闇の壁,Wall of Darkness
+B15b768,ビックバン,Big Bang
+B15b774,ＴＶマン,TV Man
+B15b780,テレビーム,Tele-Beam
+B15b78c,サンドストーム,Sandstorm
+B15b79c,ニュースフラッシュ,News Flash
+B15b7b0,ドラクロア,Delacroix
+B15b7bc,イカロスの翼,Wings of Icarus
+B15b7cc,アポロンの夢,Apollo's Dream
+B15b7dc,ミューズの夜,Night of the Muse
+B15b7ec,ロゴス,Logos
+B15b7f4,百獣の拳,Beast Fist
+B15b800,百獣の雄叫び,Beast Roar
+B15b810,獣魔召喚,Beast Summon
+B15b81c,サネトモ,Sanetomo
+B15b828,秘剣　黒観音,Black Kannon
+B15b838,絶対神,Absolute God
+B15b840,原罪の光,Light of Sin
+B15b84c,絶望の光,Light of Despair
+B15b858,スカーウルフ,Scar Wolf
+B15b868,オルニス,Ornis
+B15b874,闇のコローネ,Dark Corone
+B15b884,ハウリングル,Howlingle
+B15b894,シャウト,Shout
+B15b8a0,ガルダ,Garuda
+B15b8a8,ヤーレン,Yaren
+B15b8b4,リビングドッグ,Living Dog
+B15b8c4,都会の喧騒,City Bustle
+B15b8d0,ディッチキング,Ditch King
+B15b8e0,ケーブルカット,Cable Cut
+B15b8f0,オーゴン,Ohgon
+B17d5f8,通常攻撃,Attack
+B17d604,通常ダメージを与える,Normal damage
+B17d61c,大打撃１,Big Hit 1
+B17d628,１．５倍ダメージを与える,1.5x damage
+B17d644,大打撃２,Big Hit 2
+B17d650,ダメージ２倍を与える,2x damage
+B17d668,大打撃３,Big Hit 3
+B17d674,１ターン後３倍ダメージを与える,3x damage one turn later
+B17d694,全体攻撃１,All Attack 1
+B17d6a0,敵全員に０．７５倍ダメージを与える,0.75x damage to all foes
+B17d6c4,全体攻撃２,All Attack 2
+B17d6d0,敵全員に通常ダメージを与える,Normal damage to all foes
+B17d6f0,複数攻撃１,Multi Attack 1
+B17d6fc,敵２体に通常ダメージを与える,Normal damage to 2 foes
+B17d71c,複数攻撃２,Multi Attack 2
+B17d728,敵３体に通常ダメージを与える,Normal damage to 3 foes
+B17d748,自爆１,Self-Destruct 1
+B17d750,敵１体に通常ダメージを与える　自爆した本人は死亡,Normal damage to one foe; the user dies
+B17d784,自爆２,Self-Destruct 2
+B17d78c,敵・味方全体に通常ダメージを与える　自爆した本人は死亡,Normal damage to everyone; the user dies
+B17d7c4,自爆３,Self-Destruct 3
+B17d7cc,上記の効果に加え、行動選択枝に9～10を持つ者がいれば誘爆する,"As above, and sets off anyone with choice 9-10"
+B17d808,継続打撃１,Lasting Hit 1
+B17d814,敵全体に通常ダメージ後、ターン毎に0.25倍ダメージ,"Normal damage to all, then 0.25x each turn"
+B17d848,溜攻撃１,Charge 1
+B17d854,１ターン後敵全体に４倍ダメージ　以後実行者の防御力半分,"4x to all next turn, then user's DEF halved"
+B17d88c,混乱１,Confuse 1
+B17d894,敵１体を混乱させる,Confuses one foe
+B17d8a8,命中率低下１,Blind 1
+B17d8b8,敵全体を暗闇にする,Blinds all foes
+B17d8cc,毒１,Poison 1
+B17d8d4,敵１体を毒にする,Poisons one foe
+B17d8e8,毒２,Poison 2
+B17d8f0,敵１体を毒＋マヒにする,Poisons and paralyzes one foe
+B17d908,攻撃低下１,Weaken 1
+B17d914,敵全体の攻撃力を２５％下げる,All foes' attack -25％
+B17d934,マヒ１,Paralyze 1
+B17d93c,敵１体をマヒさせる,Paralyzes one foe
+B17d950,マヒ２,Paralyze 2
+B17d958,敵全体をマヒさせる,Paralyzes all foes
+B17d96c,マヒ３,Paralyze 3
+B17d974,敵１体をマヒさせて継続通常ダメージ,"Paralyzes one foe, lasting damage"
+B17d998,能力低下１,Drain 1
+B17d9a4,攻撃力、防御力、素早さを２５％下げる,"Attack, defense, speed -25％"
+B17d9cc,削除,Deleted
+B17d9d4,ＨＰ吸収１,HP Drain 1
+B17d9e0,敵全体のＨＰを２０％づつ減らし自分のＨＰに加える,Takes 20％ of all foes' HP for itself
+B17da14,仲間を呼ぶ１,Call Help 1
+B17da24,同種のモンスターを１体呼ぶ,Calls one more of its kind
+B17da40,打撃軽減,Hit Guard
+B17da4c,打系のダメージを半分にする,Halves blow damage
+B17da68,魔法軽減,Magic Guard
+B17da74,打系以外のダメージを半分にする,Halves non-blow damage
+B17da94,攻撃上昇,Attack Up
+B17daa0,攻撃力を１．５倍する,Attack x1.5
+B17dab8,命中低下２,Blind 2
+B17dac4,敵・味方全てを暗闇にする,Blinds everyone
+B17dae0,オナラ,Fart
+B17dae8,敵・味方全てを暗闇にする　以後火系の攻撃があると全員に３０ダメージ,Blinds everyone; fire then hits all for 30
+B17db2c,回復１,Heal 1
+B17db34,雷神達のＨＰを１００回復させる,Heals Raijin's party 100 HP
+B17db54,やまびこ,Echo
+B17db60,受けた攻撃と同じ攻撃を返す　攻撃を受けなかった時はなにも無し,Returns the attack it took; else nothing
+B17dba0,体質変化,Body Shift
+B17dbac,自分の弱点系統を変化させる　弱点系統をランダムで持つようになる,Changes its weakness to a random one
+B17dbec,ドーピング,Doping
+B17dbf8,自分の攻撃力、防御力、素早さを２５％上昇させる,"Own attack, defense, speed +25％"
+B17dc28,無敵,Invincible
+B17dc30,敵・味方全ての打系ダメージを無しにする,No blow damage for anyone
+B17dc58,何もしない,Nothing
+B17dc64,身代わり,Decoy
+B17dc70,味方の攻撃を自分が受ける,Takes an ally's attack for them
+B17dc8c,逃げる,Run
+B17dc94,戦闘から逃走する,Runs from battle
+B17dca8,溜攻撃２,Charge 2
+B17dcb4,敵１体に１ターン後２．５倍ダメージ,2.5x to one foe next turn
+B17dcd8,魔法消去,Dispel
+B17dce4,敵全体の魔法を消去する,Cancels all foes' magic
+B17dcfc,混乱２,Confuse 2
+B17dd04,敵全体を混乱させる,Confuses all foes
+B17dd18,七日殺し,Seven-Day Kill
+B17dd24,敵１体を必殺にする,Dooms one foe
+B17dd38,酸１,Acid 1
+B17dd40,敵１体を酸にする,Acid on one foe
+B17dd54,酸２,Acid 2
+B17dd5c,敵全体を酸にする,Acid on all foes
+B17dd70,沈黙１,Silence 1
+B17dd78,敵１体を沈黙にする,Silences one foe
+B17dd8c,沈黙２,Silence 2
+B17dd94,敵全体を沈黙にする,Silences all foes
+B17dda8,風邪１,Cold 1
+B17ddb0,敵１体を風邪にする,Gives one foe a cold
+B17ddc4,呪い１,Curse 1
+B17ddcc,魔法を一つ呪い状態にする,Curses one spell
+B17dde8,眠り１,Sleep 1
+B17ddf0,敵１体を眠らせる,Puts one foe to sleep
+B17de04,眠り２,Sleep 2
+B17de0c,敵全体を眠らせる,Puts all foes to sleep
+B17de20,素早さ上昇,Speed Up
+B17de2c,素早さを１．５倍する,Speed x1.5
+B17de44,防御力上昇,Defense Up
+B17de50,防御力を１．５倍する,Defense x1.5
+B17de68,一騎討ち,Duel
+B17de74,敵１体と一騎討ちをする　どちらかが死ぬまで続く,Duels one foe until one dies
+B17dea4,ＨＰ半減,Half HP
+B17deb0,敵１体のＨＰを半分にする,Halves one foe's HP
+B17decc,ＨＰ回復,HP Heal
+B17ded8,味方全体のＨＰを１／４回復する,Heals 1/4 HP to all allies
+B17def8,魔法強奪,Magic Steal
+B17df04,敵の回復魔法の対象を自分にする,Turns foes' healing magic on itself
+B17df24,４倍打撃,4x Hit
+B17df30,敵１体にダメージ４倍を与える,4x damage to one foe
+B17df50,風邪２,Cold 2
+B17df58,敵全体を風邪にする,Gives all foes a cold
+B17df6c,毒３,Poison 3
+B17df74,敵全体を毒にする,Poisons all foes
+B17df88,特殊異常,Odd Status
+B17df94,敵全員を沈黙、混乱、暗闇のどれかにする。確率は３つ同じ、判定は一人づつ。,"Each foe: silence, confuse or blind (1/3 each)"
+B17dfe0,能力低下２,Drain 2
+B17dfec,敵全体にダメージ＋攻撃、素早さ２５％低下,Hits all; attack and speed -25％
+B17e018,全体攻撃３,All Attack 3
+B17e024,敵全体に２倍ダメージ＋毒,2x damage to all + poison
+B17e040,全体攻撃４,All Attack 4
+B17e04c,敵全体に２．５倍ダメージ,2.5x damage to all foes
+B17e068,絶対無敵,Absolute Guard
+B17e074,無敵フラグがＯＮされて、ダメージが当たらなくなる。（アーロンの剣特殊処理）,Invincible flag ON: no damage (Sword of Aaron case)
+B17e0c0,はてしなき召喚,Endless Summoning
+B17e0d0,サネトモのはてしなき召喚,Sanetomo's endless summoning
+B17e0ec,誘爆する,Chain blast
+B17e9c0,こないで,Stay away
+B17e9cc,隠れている,Hiding
+B17e9d8,はげまし,Cheer
+B17e9e4,弱点看破,Find Weakness
+B17e9f0,こけた,Tripped
+B17e9f8,空手キック,Karate Kick
+B17ea04,石つぶて,Stone Throw
+B17ea10,様子を見ている,Watching
+B17ea20,夢見をかばう,Guards Yumemi
+B17ea30,アックスボンバー,Axe Bomber
+B17ea44,カメラフラッシュ,Camera Flash
+B17ea58,チョコバー,Choco Bar
+B17ea64,水龍の歌,Water Dragon Song
+B17ea70,雷神かばっている,Guards Raijin
+B17ea84,大きくこけた,Tripped hard
+B17ea94,雷来々,Thunder Come
+B17ea9c,乱れ七変化時雨,Seven-Form Shower
+B17eaac,登竜紋,Dragon Crest
+B17eab4,おどけている,Clowning
+B17eac4,ハリケーン,Hurricane
+B17ead0,ルーレット,Roulette
+B17eadc,クッククルドゥー,Cock-a-doodle-doo
+B17eaf0,タマゴ産み,Lay Egg
+B17eafc,作りたての笑い,Fresh Laugh
+B17eb0c,張り付いた笑顔,Frozen Smile
+B17eb1c,第６の封印,Sixth Seal
+B182270,ＥＸＰ　　　,EXP
+B182280,獲　物　,Loot
+B182364,ブリザード補正前ダメージ %d\n,Blizzard pre-fix damage %d\n
+B182384,ブリザード補正ダメージ %d\n,Blizzard fixed damage %d\n
+B1823a0,ロウ・ドック補正前ダメージ %d\n,Low Dog pre-fix damage %d\n
+B1823c0,ロウ・ドック補正ダメージ %d\n,Low Dog fixed damage %d\n
+B1824a4,思考は一致した 特殊攻撃番号は%d\n,"AI matched, special attack no. %d\n"
+B1824c8,思考は一致しなかった\n,AI did not match\n
+B1824e0,ニワトリ禅剛,Chicken Zengo
+B182534,思考１「１ターン目に」\n,"AI 1 ""on turn 1""\n"
+B18254c,思考２「２ターン目に」\n,"AI 2 ""on turn 2""\n"
+B182564,思考３「３ターン目に」\n,"AI 3 ""on turn 3""\n"
+B18257c,思考４は使われていないはず…\n,AI 4 should be unused...\n
+B18259c,思考５は使われていないはず…\n,AI 5 should be unused...\n
+B1825bc,思考６「３ターン毎に」\n,"AI 6 ""every 3 turns""\n"
+B1825d4,思考７「ＨＰが１／３未満なら（一度のみ）」\n,"AI 7 ""HP under 1/3 (once)""\n"
+B182600,思考８は使われていないはず…\n,AI 8 should be unused...\n
+B182620,思考９は使われていないはず…\n,AI 9 should be unused...\n
+B182640,思考１０は使われていないはず…\n,AI 10 should be unused...\n
+B182660,思考１１「ＨＰが１／２以下なら（一度のみ）」\n,"AI 11 ""HP 1/2 or less (once)""\n"
+B182690,思考１２「仲間（敵グループ）の内、誰かのＨＰが１／３未満なら」\n,"AI 12 ""an ally under 1/3 HP""\n"
+B1826d0,思考１３は使われていないはず…\n,AI 13 should be unused...\n
+B1826f0,思考１４は使われていないはず…\n,AI 14 should be unused...\n
+B182710,思考１５は使われていないはず…\n,AI 15 should be unused...\n
+B182730,思考１６「相手（味方グループ）の内、誰かが攻撃力を上げている時は」\n,"AI 16 ""a foe raised attack""\n"
+B182774,思考１７「相手（味方グループ）の内、誰かが防御力を上げている時は」\n,"AI 17 ""a foe raised defense""\n"
+B1827b8,思考１８は使われていないはず…\n,AI 18 should be unused...\n
+B1827d8,思考１９は使われていないはず…\n,AI 19 should be unused...\n
+B1827f8,思考２０は使われていないはず…\n,AI 20 should be unused...\n
+B182818,思考２１は使われていないはず…\n,AI 21 should be unused...\n
+B182838,思考２２「ＨＰが３／４未満なら（一度のみ）」\n,"AI 22 ""HP under 3/4 (once)""\n"
+B182868,思考２３「４ターン目に」\n,"AI 23 ""on turn 4""\n"
+B182b34,イベント用に奇襲判定無効化\n,Surprise check off for event\n
+B182be4,星夜デススケルトンバトル用ナレCALL実行\n,Seiya vs Death Skeleton: narration CALL\n
 B182f20,　　　　　　　　　 天外魔境　第四の黙示録,
 B182f4c,　　　　　　　　　　　　＜キャスト＞,
 B182f74,　　　　　雷神　　　　　　　　　　　　　関　智一,
@@ -1946,48 +1946,48 @@ B1852cc,　　　　　　　　　　　　　名越康晃（ＲＥＤ）,
 B1852fc,　　　　　　　　　　　　 制作・著作,
 B185320,　　　　　　　　　 ＨＵＤＳＯＮ　ＳＯＦＴ,
 B18534c,　　　　　　　　　　　　　 ＲＥＤ,
-B1860ec,テンプラ移動\n,
-B1860fc,アラモ移動\n,
-B186108,ビマーナ移動\n,
-B186150,アンカレッジ,
-B186160,フェアバンクス,
-B186170,ノーム,
-B186178,シアトル,
-B186184,イエローストーン,
-B186198,ポートランド,
-B1861a8,レイク・タホ,
-B1861b8,サンフランシスコ,
-B1861cc,ロサンゼルス,
-B1861dc,ヨセミテの入口,
-B1861ec,ラスベガス,
-B1861f8,モニュメントバレー,
-B18620c,フェニックス,
-B18621c,トゥームストン,
-B18622c,カールズバッド,
-B18623c,ダラス,
-B186244,国境の街・テキサス側,
-B18625c,国境の街・エルパソ,
-B186270,メキシコシティ,
-B186280,オアハカ,
-B18628c,ラシュモア,
-B186298,ミズーリ,
-B1862a4,ミネアポリス,
-B1862b4,セントポール,
-B1862c4,ソルトレイクシティ,
-B1862d8,デトロイト,
-B1862e4,インディアナポリス,
-B1862f8,アトランタ,
-B186304,メンフィス,
-B186310,ニューオリンズ,
-B186320,ワシントンDC,
-B1866d4,デトロイトの宿屋,
-B1866e8,インディアナポリスの宿屋,
-B186704,アトランタの民家1,
-B186718,アトランタの宿屋-停電前,
-B186730,アラモ医務室,
-B186740,アトランタの宿屋-停電後,
-B186758,夢見脳内ダンジョン,
-B18676c,禅剛脳内ダンジョン,
-B186780,わんぱくハウス,
-B186790,雷神脳内ダンジョン,
-B1867a4,ビマーナ 復活処理不明 ?\n,
+B1860ec,テンプラ移動\n,Tempura move\n
+B1860fc,アラモ移動\n,Alamo move\n
+B186108,ビマーナ移動\n,Vimana move\n
+B186150,アンカレッジ,Anchorage
+B186160,フェアバンクス,Fairbanks
+B186170,ノーム,Nome
+B186178,シアトル,Seattle
+B186184,イエローストーン,Yellowstone
+B186198,ポートランド,Portland
+B1861a8,レイク・タホ,Lake Tahoe
+B1861b8,サンフランシスコ,San Francisco
+B1861cc,ロサンゼルス,Los Angeles
+B1861dc,ヨセミテの入口,Yosemite Gate
+B1861ec,ラスベガス,Las Vegas
+B1861f8,モニュメントバレー,Monument Valley
+B18620c,フェニックス,Phoenix
+B18621c,トゥームストン,Tombstone
+B18622c,カールズバッド,Carlsbad
+B18623c,ダラス,Dallas
+B186244,国境の街・テキサス側,Border Town (Texas)
+B18625c,国境の街・エルパソ,Border Town El Paso
+B186270,メキシコシティ,Mexico City
+B186280,オアハカ,Oaxaca
+B18628c,ラシュモア,Rushmore
+B186298,ミズーリ,Missouri
+B1862a4,ミネアポリス,Minneapolis
+B1862b4,セントポール,St. Paul
+B1862c4,ソルトレイクシティ,Salt Lake City
+B1862d8,デトロイト,Detroit
+B1862e4,インディアナポリス,Indianapolis
+B1862f8,アトランタ,Atlanta
+B186304,メンフィス,Memphis
+B186310,ニューオリンズ,New Orleans
+B186320,ワシントンDC,Washington DC
+B1866d4,デトロイトの宿屋,Detroit inn
+B1866e8,インディアナポリスの宿屋,Indianapolis inn
+B186704,アトランタの民家1,Atlanta house 1
+B186718,アトランタの宿屋-停電前,Atlanta inn (before blackout)
+B186730,アラモ医務室,Alamo sickbay
+B186740,アトランタの宿屋-停電後,Atlanta inn (after blackout)
+B186758,夢見脳内ダンジョン,Yumemi's brain dungeon
+B18676c,禅剛脳内ダンジョン,Zengo's brain dungeon
+B186780,わんぱくハウス,Rascal House
+B186790,雷神脳内ダンジョン,Raijin's brain dungeon
+B1867a4,ビマーナ 復活処理不明 ?\n,Vimana revive handling unknown ?\n
