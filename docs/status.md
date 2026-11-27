@@ -48,7 +48,7 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   scenes show the player and move (`work/qa/a01w/sheet*.png`). Scene 12 with entry 0 replays the opening card.
   - Section 0 confirmed in-game: town NPC talk = 0x90f64 -> 0x1a32c -> 0x49a78, VWF works there, same 352 px
     line, `{w}` pages of 3 lines. `vwf.lint` now checks S lines too (test `test_lint_pages`). Marker build with
-    VWF: `build/markers_vwf.iso` (100-char markers), base state `work/states/park_mkvwf.ppst`.
+    VWF: `build/markers_vwf.iso` (100-char markers; deleted 2026-11-27, rebuild with `--markers`), base state `work/states/park_mkvwf.ppst`.
   - **Module text extracted**: `tools/prxtext.py` finds the strings in `area_XX_dbg.prx` as relocation targets
     (pointer words, lui+lo pairs) on SJIS text; 524 rows `M<vaddr>` added to `script/area_XX.csv` (310 in area 5:
     shops, bank, casino, store hours; choices like M23a4c/M23a54 "行く／行かない"; `{x03}` messages = treasure chests,
