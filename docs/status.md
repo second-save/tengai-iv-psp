@@ -182,7 +182,11 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    once in the rune room (revive in the hall, S118); coffin E126, exit, eyes cutscene, Red Bear, altar, pinky-promise
    picture, control back: NO ghost layer, no stuck picture. States: `work/states/en_pitchblack|en_candle|
    en_basement|en_passedout|en_eek_natural.ppst`. Not reproduced; the user is replaying from a new game on the Mac
-   to catch it with save states.
+   to catch it with save states. The user's "blocker" = the pinky-promise picture staying up (same stale-sprite
+   layer). Here it clears by itself after ~9 s and with circle/cross/triangle/start mashed. The user's shot at
+   "Huh?" already shows the sec 73 canopy over the mansion; ours is clean. Sweep: circle mashed every 1..90 frames
+   from `work/play/sav2/0222.ppst` through the exit, teal count (scratchpad teal.py; user 1178, clean 0-17):
+   never reproduced. Next: a state of the user's from before the exit, or run my coffin state on their emulator.
 -1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
    kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
