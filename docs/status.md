@@ -163,7 +163,7 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
 -1. Open from session 7: (a) battle command bar not seen in-game: warped prologue Raijin gets no turns (same on
    the JP ISO; scene 49 altar fight, `work/states/battle49_pre.ppst`); needs a save with a playable party.
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
-   kanji the font lacks). (c) Title logo (onmem 01_14, 03_05) left Japanese: ask the user. (d) Item list, shop,
+   kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
    magic and arts lists not seen with contents (prologue inventory is empty). (e) "御用" on battle.bin lanterns
    left as a prop.
 0. User's bigger playtest of the full script (asked for after the area-1 rewrite). Then a whole-script

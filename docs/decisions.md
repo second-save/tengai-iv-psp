@@ -12,3 +12,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D4 | 2026-11-25 | Scope | everything; story + system only | **Everything**: story (area_XX.bin), BOOT.BIN items/skills/battle/menus, minigames, graphics text (location cards etc.). Credits: not asked yet, default leave as is. |
 | D5 | 2026-11-25 | Font | keep the game's fixed-width ASCII font; add a VWF | **Add a VWF** (MIPS patch in the ELF, re-signed EBOOT). |
 | D6 | 2026-11-25 | Specs and plans | need approval; pre-approved | Not asked; treated as pre-approved ("let's go for the final stretch"), report at phase ends. |
+| D7 | 2026-11-27 | Title logo (onmem 01_14, 03_05) | redraw in English; keep | **Keep the Japanese logo** (it already carries "The Apocalypse IV"). |
