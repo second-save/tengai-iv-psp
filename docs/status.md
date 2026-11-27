@@ -160,8 +160,14 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   - Story renames to fit the 96 px item column: Come Back, Hip Shaker, Heaven's Wrath (glossary updated).
 
 ## Next
--1. Open from session 7: (a) battle command bar not seen in-game: warped prologue Raijin gets no turns (same on
-   the JP ISO; scene 49 altar fight, `work/states/battle49_pre.ppst`); needs a save with a playable party.
+-2. User report 2026-11-27 (screenshots `screenshot-2026.11.27-11h17.4*.png`): leaving the haunted mansion, the
+   night-forest layer (scene 16) drew over the mansion front during "Huh?" (E76.2), the burning mansion was missing
+   under the eyes, then the game hung on Yumemi's drawing ("I LOVE RIZING": original JP art, area_01 tex 150_13, not
+   anti-piracy). NOT reproduced headless: the mansion -> eyes -> Red Bear -> village -> altar -> pinky-promise chain
+   plays the same on EN and JP, slow or fast mashing (`work/qa/c8p_*`, `c8f_*`; states `work/states/c8_en.ppst`,
+   `en_mansion*.ppst`). BOOT RAM footprint only +0x160. Waiting on the user's emulator/device and whether they
+   resumed from a savestate of an older build or OpenEmu's PPSSPP core.
+-1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
    kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
    magic and arts lists not seen with contents (prologue inventory is empty). (e) "御用" on battle.bin lanterns
