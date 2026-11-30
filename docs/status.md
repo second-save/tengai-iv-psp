@@ -160,33 +160,14 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   - Story renames to fit the 96 px item column: Come Back, Hip Shaker, Heaven's Wrath (glossary updated).
 
 ## Next
--2. User report 2026-11-27 (screenshots `screenshot-2026.11.27-11h17.4*.png`): leaving the haunted mansion, the
-   night-forest layer (scene 16) drew over the mansion front during "Huh?" (E76.2), the burning mansion was missing
-   under the eyes, then the game hung on Yumemi's drawing ("I LOVE RIZING": original JP art, area_01 tex 150_13, not
-   anti-piracy). NOT reproduced headless: the mansion -> eyes -> Red Bear -> village -> altar -> pinky-promise chain
-   plays the same on EN and JP, slow or fast mashing (`work/qa/c8p_*`, `c8f_*`; states `work/states/c8_en.ppst`,
-   `en_mansion*.ppst`). BOOT RAM footprint only +0x160.
-   Batocera (PPSSPP v1.20.4, same ISO md5): user's state copied to `work/bato/stuck.ppst` (at "Sam! Run!"), their
-   in-game saves (New Orleans 0:07:32, in the mansion corridor) to `work/bato/SAVEDATA/`. Loading the state headless
-   reproduces it, so it is game state, not the renderer: the eyes-cutscene sprites (objects 144-150 at 0x1a9500,
-   stride 0x70, texture 0x08f20d00 = area_01 sec 73 canopy; smoke 0x08ef8480) are drawn from the start of E76 and
-   never hidden; later their stale texture address holds sec 150 ("I LOVE RIZING"), drawn over the altar scene while
-   the dialogue goes on (not a hang). RAM code/strings/module match today's build (not an old-build state). Copying my
-   RAM into theirs (module .bss, 0x18f000-0x193000, sprite table) does not clear it; nothing reproduces from their
-   save via warps, menus, battles or fleeing. Natural replay from the save (user: "loaded the save and walked
-   through"): `work/play/nat` (EN) and the same inputs on JP (`work/play/jpn` + `tools/debug/poke.py` with
-   `log.tsv` routes) stay frame-identical up to the parlor-side storage room (scene 5, chest, stair hole); the
-   "pitch black" event E103 and the candelabra pickup not triggered yet. 2026-11-27: full natural run from the
-   0:07:38 save (slot 2) on EN, `work/play/sav2`: E103 fires walking RIGHT into the stair hole from its top-left
-   corner; candle = parlor right table, examined from its left side facing right (from above: nothing); party wiped
-   once in the rune room (revive in the hall, S118); coffin E126, exit, eyes cutscene, Red Bear, altar, pinky-promise
-   picture, control back: NO ghost layer, no stuck picture. States: `work/states/en_pitchblack|en_candle|
-   en_basement|en_passedout|en_eek_natural.ppst`. Not reproduced; the user is replaying from a new game on the Mac
-   to catch it with save states. The user's "blocker" = the pinky-promise picture staying up (same stale-sprite
-   layer). Here it clears by itself after ~9 s and with circle/cross/triangle/start mashed. The user's shot at
-   "Huh?" already shows the sec 73 canopy over the mansion; ours is clean. Sweep: circle mashed every 1..90 frames
-   from `work/play/sav2/0222.ppst` through the exit, teal count (scratchpad teal.py; user 1178, clean 0-17):
-   never reproduced. Next: a state of the user's from before the exit, or run my coffin state on their emulator.
+-2. CLOSED 2026-11-30, not a translation bug: the mansion-exit ghost layer / stuck pinky-promise picture / missing
+   actors at the altar (user reports 2026-11-27 and 11-30, Batocera and Mac PPSSPP 1.20.4) came from playing with
+   PPSSPP fast-forward (Tab held) and VSync off. The user hit the same on the JP ISO; at normal speed the chain plays
+   through. Headless replays never reproduced it (no fast-forward there). Their broken saves (`work/bato/`,
+   `work/mac/`) store bad actor records (0x190e94+, stride 0x88) and load broken on JP too; warp re-entry fixes them.
+   Reusable RE from the hunt: flags bit array 0x1932ec (test 0x1264c / set 0x126c0 / clear 0x1272c), inventory
+   0x193a1c (u16 id, u16 count), sprite objects 0x1a9500 stride 0x70, rand = newlib (0xcdd4), scripts in
+   `work/mac/` (savepoke, stepcmp, poke0).
 -1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
    (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
    kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
