@@ -33,7 +33,11 @@ _TRIO = {0: (0x24060150, 0x340601c0), 8: _LEN}
 BOOT_PATCHES = {0x197b8: (0x24052520, 0x3405a200), 0x19864: (0x24030040, 0x3403006c),
                 0x19874: (0x24030160, 0x34030200), 0x19c24: (0x24062520, 0x3406a200),
                 0x1a82c: _LEN, 0x1a918: _LEN, 0x1a998: _LEN, 0x1b39c: _LEN, 0x1b3fc: _LEN, 0x1b4f0: _LEN, 0x1b5f8: _LEN,
-                **{base + k: v for base in (0x1b020, 0x1b05c, 0x1b098) for k, v in _TRIO.items()}}
+                **{base + k: v for base in (0x1b020, 0x1b05c, 0x1b098) for k, v in _TRIO.items()},
+                # staff roll name-slot fill (staffroll.NAME_LINE): 5 full-width spaces -> 10 ASCII ones, so an
+                # odd-length name leaves no half character behind
+                0x186094: (0x40814081, 0x20202020), 0x186098: (0x40814081, 0x20202020),
+                0x18609c: (0x00004081, 0x00002020)}
 CODE = 0x54  # BOOT.BIN file offset of code offset 0
 
 

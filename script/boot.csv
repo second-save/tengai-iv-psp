@@ -1729,223 +1729,223 @@ B182838,思考２２「ＨＰが３／４未満なら（一度のみ）」\n,"AI
 B182868,思考２３「４ターン目に」\n,"AI 23 ""on turn 4""\n"
 B182b34,イベント用に奇襲判定無効化\n,Surprise check off for event\n
 B182be4,星夜デススケルトンバトル用ナレCALL実行\n,Seiya vs Death Skeleton: narration CALL\n
-B182f20,　　　　　　　　　 天外魔境　第四の黙示録,
-B182f4c,　　　　　　　　　　　　＜キャスト＞,
-B182f74,　　　　　雷神　　　　　　　　　　　　　関　智一,
-B182fa8,　　　　　夢見　　　　　　　　　　　　　∃井　智,
-B182fdc,　　　　　禅剛　　　　　　　　　　　　　中嶋聡彦,
-B183010,　　　　　夕能　　　　　　　　　　　　　笠原弘子,
-B183044,　　　　　星夜　　　　　　　　　　　　　緒方恵美,
-B183078,　　　　　都来／ルース　　　　　　　　　坂本千夏,
-B1830ac,　　　　　エース　　　　　　　　　　　　山口勝平,
-B1830e0,　　　　　ボブ　　　　　　　　　　　　　入道,
-B183110,　　　　　火門　　　　　　　　　　　　　山寺宏一,
-B183144,　　　　　ブリザード　　　　　　　　　　三木∩一郎,
-B183178,　　　　　キャンディ　　　　　　　　　　ゆかな　　,
-B1831ac,　　　　　ロン・テリー　　　　　　　　　矢尾一樹,
-B1831e0,　　　　　ベラドンナ　　　　　　　　　　松井菜桜子,
-B183214,　　　　　ＴＶマン　　　　　　　　　　　神代知衣,
-B183248,　　　　　ドラクロア　　　　　　　　　　井上喜久子,
-B18327c,　　　　　カルベ　　　　　　　　　　　　郷里大輔,
-B1832b0,　　　　　獣神ロゴス　　　　　　　　　　石田弘志,
-B1832e4,　　　　　サム　　　　　　　　　　　　　折笠　愛,
-B183318,　　　　　デイブ　　　　　　　　　　　　佐々木望,
-B18334c,　　　　　マグー　　　　　　　　　　　　大谷育江,
-B183380,　　　　　チーフ・ブル　　　　　　　　　茶風林,
-B1833b0,　　　　　ロウ・ドック／マーチン　　　　高木　渉,
-B1833e4,　　　　　ミセス・フー　　　　　　　　　小林優子,
-B183418,　　　　　キャサリン　　　　　　　　　　高乃　麗,
-B18344c,　　　　　アイク　　　　　　　　　　　　中村大樹,
-B183480,　　　　　ビリー　　　　　　　　　　　　柴本浩行,
-B1834b4,　　　　　リンダ　　　　　　　　　　　　日高奈留美,
-B1834e8,　　　　　カレン　　　　　　　　　　　　江森浩子,
-B18351c,　　　　　カスター将軍　　　　　　　　　有本欽隆,
-B183550,　　　　　スカー・ウルフ　　　　　　　　上田祐司,
-B183584,　　　　　大統領　　　　　　　　　　　　秋元羊介,
-B1835b8,　　　　　ブラウン博士　　　　　　　　　矢田　稔,
-B1835ec,　　　　　スチュワート　　　　　　　　　千葉一伸,
-B183620,　　　　　アン／ジュリア　　　　　　　　久川　綾,
-B183654,　　　　　ジェニー／オルニス　　　　　　深見梨加,
-B183688,　　　　　アリサ／ミカ　　　　　　　　　金月真美,
-B1836bc,　　　　　ノーマ・ジーン　　　　　　　　原えりこ,
-B1836f0,　　　　　　　　　　　　　　　　　　　　山田ふしぎ,
-B183724,　　　　　　　　　　　　　　　　　　　　広瀬正志,
-B183758,　　　　　　　　　　　　　　　　　　　　横山智佐,
-B18378c,　　　　　マントー　　　　　　　　　　　千葉　繁,
-B1837c0,　　　　　アペティ　　　　　　　　　　　曽我町子,
-B1837f4,　　　　　Ｄｒ．Ｍ　　　　　　　　　　　広川太一郎,
-B183828,　　　　　ナレーション　　　　　　　　　野沢雅子,
-B18385c,　　　　　　　　　　　　　　　　　　　　佐竹真一,
-B183890,　　　　　レッド・ベア　　　　　　　　　森山周一郎,
-B1838c4,　　　　　サネトモ　　　　　　　　　　　森本レオ,
-B1838f8,　　　　　　　　　　　　　録音監督,
-B18391c,　　　　　　　　　　 井∀　基（ＡＰＵ） ,
-B183948,　　　　　　　　　　　　録音ミキサー ,
-B183970,　　　　　　　　　　 田口信孝（ＡＰＵ） ,
-B18399c,　　　　　　　　　　　　＜スタッフ＞,
-B1839c4,　　　　　　　　　　　　制作・総指揮,
-B1839ec,　　　　　　　　　　　　　遠藤英俊,
-B183a10,　　　　　　　　　　　　　　原作,
-B183a34,　　　　　　　　　　　 Ｐ.Ｈ.　チャダ ,
-B183a5c,　　　　　　　　　　　　 企画・監修 ,
-B183a84,　　　　　　　　　　　　　広井王子,
-B183aa8,　　　　　　　　　　　　　　絵師,
-B183acc,　　　　　　　　　　　　 辻野寅次郎 ,
-B183af4,　　　　　　　　　　　　　　脚本,
-B183b18,　　　　　　　　　　　　　長山　豊,
-B183b3c,　　　　　　　　　　　　　　監督,
-B183b60,　　　　　　　　　　　　　川口　誠,
-B183b84,　　　　　　　　　　　　　　製作,
-B183ba8,　　　　　　　　　　　　　野中和彦,
-B183bcc,　　　　　　　　　　　　＜システム＞,
-B183bf4,　　　　　　　　　　　メインプログラム,
-B183c1c,　　　　　　　　　　　　　高清水響,
-B183c40,　　　　　　　　　　　ツールプログラム,
-B183c68,　　　　　　　　　　　　　斉藤哲範,
-B183c8c,　　　　　　　　　　　バトルプログラム,
-B183cb4,　　　　　　　　　　　　　入∀　隆,
-B183cd8,　　　　　　　　　　 イベントプログラム ,
-B183d04,　　　　　　　　　　　　　東　雅人,
-B183d28,　　　　　　　　　　　　　平沼　靖,
-B183d4c,　　　　　　　　　　　　　間島保和,
-B183d70,　　　　　　　　　　　　　中野寛之,
-B183d94,　　　　　　　　　　　　　今　賢明（Trisys）,
-B183dc4,　　　　　　　　　　　マッププログラム,
-B183dec,　　　　　　　　　　サブゲームプロブラム,
-B183e18,　　　　　　　　　　　＜グラフィック＞,
-B183e40,　　　　　　　　　　　　　 バトル ,
-B183e64,　　　　　　　　　　　　　伊藤圭之,
-B183e88,　　　　　　　　　　　　　漆崎　亨,
-B183eac,　　　　　　　　　　　　　大崎由美子,
-B183ed4,　　　　　　　　　　　　　小林千鶴,
-B183ef8,　　　　　　　　　　　　 エフェクト ,
-B183f20,　　　　　　　　　　　　　西岡秀徳,
-B183f44,　　　　　　　　　　マップ／キャラクター,
-B183f70,　　　　　　　　　　　　 サブゲーム ,
-B183f98,　　　　　　　　　　　　　絵コンテ,
-B183fbc,　　　　　　　　　　　　　久保　久,
-B183fe0,　　　　　　　　　システムインターフェイス,
-B18400c,　　　　　　　　　　　　＜ムービー＞,
-B184034,　　　　　　　　　　　　　　監修,
-B184058,　　　　　　　　　　　　　作画監督,
-B18407c,　　　　　　　　　　　　　平山　智（ＴＭＳ）,
-B1840ac,　　　　　　　　　　　　　美術設定,
-B1840d0,　　　　　　　　　　　　　横山幸博（アトリエ・ラスコー）,
-B18410c,　　　　　　　　　　　　　　演出,
-B184130,　　　　　　　　　　　　　神保昌登（スタジオキャブ）,
-B184168,　　　　　　　　　　　　　色彩設計,
-B18418c,　　　　　　　　　　　　　中村近世,
-B1841b0,　　　　　　　　　　　　　　原画,
-B1841d4,　　　　　　　　　　　　　増田俊彦,
-B1841f8,　　　　　　　　　　　　　南雲公明,
-B18421c,　　　　　　　　　　　たけだ　かずひろ,
-B184244,　　　　　　　　　　　　　南　静子,
-B184268,　　　　　　　　　　　　　片山貴仁,
-B18428c,　　　　　　　　　　　　　大原和男,
-B1842b0,　　　　　　　　　　　　　青野裕果,
-B1842d4,　　　　　　　　　　　　　　制作,
-B1842f8,　　　　　　　　　　　　　久保雄輔（ＴＭＳ）,
-B184328,　　　　　　　　　　　　　柳内一彦（ＴＭＳ）,
-B184358,　　　　　　　　　　　　　　進行,
-B18437c,　　　　　　　　　　　　　野亦則行（スタジオキャブ）,
-B1843b4,　　　　　　　　　　　＜ムービー編集＞,
-B1843dc,　　　　　　　　　　　　　小野口洋,
-B184400,　　　　　　　　　　　　＜サウンド＞,
-B184428,　　　　　　　　　　サウンドマネージャー,
-B184454,　　　　　　　　　　　　　宮崎友好　（クインテット）,
-B18448c,　　　　　　　　　　　　 プログラム ,
-B1844b4,　　　　　　　　　　　　　秋葉紀好　（クインテット）,
-B1844ec,　　　　　　　　　　　　　山崎浩史,
-B184510,　　　　　　　　　　　　オペレーター,
-B184538,　　　　　　　　　　　　　十一谷明広（クインテット）,
-B184570,　　　　　　　　　　　　　大槻　潮　（クインテット）,
-B1845a8,　　　　　　　　　　　　 管弦楽演奏 ,
-B1845d0,　　　　ワルシャワ・フィルハーモニック・オーケストラ,
-B184608,　　　　　　　　　　　　　　協力,
-B18462c,　　　　　　　　　　　　　成田　修,
-B184650,　　　　　　　　　　　　　星　恵太,
-B184674,　　　　　　　　　　　　　岩淵貴幸,
-B184698,　　　　　　　　　　　　　古屋拓道,
-B1846bc,　　　　　　　　　　　　　佐藤昭洋,
-B1846e0,　　　　　　　　　　　　 ＜挿入歌＞ ,
-B184708,　　　　　　　『冒険の数だけ』,
-B184728,　　　　　　　　　　　　　　　作詞：　長山　豊,
-B184758,　　　　　　　　　　　　　　　作曲：　笹川敏幸,
-B184788,　　　　　　　　　　　　　　　編曲：　根岸貴幸,
-B1847b8,　　　　　　　　　　　　　　　　歌：　∃井　智,
-B1847e8,　　　　　　　『Ｗｅ　Ｗａｎｔ　Ｃａｎｄｙ』,
-B184818,　　　　　　　　　　　　　　　編曲：　岸村正実,
-B184848,　　　　　　　　　　　　　　　　歌：　ゆかな　　,
-B18487c,　　　　　　　『Ｇｅｔ！　Ｇｌｏｒｙ！』,
-B1848a8,　　　　　　　　　　　　　　　　歌：　影山ヒロノブ,
-B1848dc,　　　　　　　『デブ礼賛』,
-B1848f8,　　　　　　　　　　　　　　　編曲：　多田彰文,
-B184928,　　　　　　　　　　　　　　　　歌：　曽我町子,
-B184958,　　　　　　　『ＴＶは何でも知っている』,
-B184984,　　　　　　　　　　　　　　　編曲：　宮崎慎二,
-B1849b4,　　　　　　　　　　　　　　　　歌：　神代知衣,
-B1849e4,　　　　　　　『暗黒だよ　おっかさん！』,
-B184a10,　　　　　　　『二人のＨＡＰＰＹ　ＥＮＤ』,
-B184a3c,　　　　　　　　　　　　　　　作詞：　広井王子,
-B184a6c,　　　　　　　　　　　　　　　　　　　長山　豊,
-B184a9c,　　　　　　　　　　　 プロモーション,
-B184ac4,　　　　　　　　　　　　　土井信一,
-B184ae8,　　　　　　　　　　　　　高橋利幸,
-B184b0c,　　　　　　　　　　　　 村山顕太郎,
-B184b30,　　　　　　　　　　　　 有馬奈津子,
-B184b54,　　　　　　　　　 ソフトウエアマニュアル,
-B184b80,　　　　　　　　　　　　　三谷晴基,
-B184ba4,　　　　　　　　　　　　　セールス,
-B184bc8,　　　　　　　　　　　　　三上寛幸,
-B184bec,　　　　　　　　　　　　　畠山和人,
-B184c10,　　　　　　　　　　　　　安納正親,
-B184c34,　　　　　　　　　　　　ディレクター,
-B184c5c,　　　　　　　　　　　 プロデューサー,
-B184c84,　　　　　　　　　　　　　和気正則,
-B184ca8,　　　　　　　　　　　　　森藤康男（ＲＥＤ）,
-B184cd8,　　　　　　　　 アシスタントプロデューサー,
-B184d04,　　　　　　　　　　　　　小山俊典,
-B184d28,　　　　　　　　　　　　　松田正紀（ＲＥＤ）,
-B184d58,　　　　　　　　　　　　マスタリング,
-B184d80,　　　　　　　　　　　　　高橋抄太,
-B184da4,　　　　　　　　　　　　　飛∀正人,
-B184dc8,　　　　　　　　　　　　　西田良治,
-B184dec,　　　　　　　　　　　　　南部耕平,
-B184e10,　　　　　　　　　　　　　三宅　史,
-B184e34,　　　　　　　　　　　　　中川　剛,
-B184e58,　　　　　　　　　　　　　佐藤考輝,
-B184e7c,　　　　　　　　　　　　　小松哲也,
-B184ea0,　　　　　　　　　　　　　中川貴仁,
-B184ec4,　　　　　　　　　　　　 渋谷亜輝子,
-B184ee8,　　　　　　　　　　　　　伊藤貴博,
-B184f0c,　　　　　　　　　　　　 宇田川貴一,
-B184f30,　　　　　　　　　　　　　青木　綾,
-B184f54,　　　　　　　　　　　　　北川貴子,
-B184f78,　　　　　　　　　　　　　山木洋一,
-B184f9c,　　　　　　　　　　　　　大林計恵,
-B184fc0,　　　　　　　　　　　　 渡辺あゆみ,
-B184fe4,　　　　　　　　　　　　　宮原大輔,
-B185008,　　　　　　　　　　　　　太田喜博,
-B18502c,　　　　　　　　　　　　　菅野啓太,
-B185050,　　　　　　　　　　　　　寺沢正義,
-B185074,　　　　　　　　　　　　　長坂大輔,
-B185098,　　　　　　　　　　　　　＜協力＞,
-B1850bc,　　　　　　　　　　　　クインテット,
-B1850e4,　　　　　　　 オーディオ・プランニング・ユー,
-B185114,　　　　　　　　 トムス・エンタテインメント,
-B185140,　　　　　　　　　　　スタジオ　キャブ,
-B185168,　　　　　　　　　　　　 トライシス,
-B18518c,　　　　　　　　　 ＜スペシャルサンクス＞ ,
-B1851b8,　　　　　　　　　　　中村友子（ＡＰＵ）,
-B1851e4,　　　　　　　　　　　浦上慶子（ＡＰＵ）,
-B185210,　　　　　　　　　　　竹部隆司（Rocket Studio）,
-B185240,　　　　　　　　　　　細野晴彦（Trisys）,
-B18526c,　　　　　　　　　　　ＳＳ　オリジナルスタッフ,
-B18529c,　　　　　　　＜エグゼクティブプロデューサー＞,
-B1852cc,　　　　　　　　　　　　　名越康晃（ＲＥＤ）,
-B1852fc,　　　　　　　　　　　　 制作・著作,
-B185320,　　　　　　　　　 ＨＵＤＳＯＮ　ＳＯＦＴ,
-B18534c,　　　　　　　　　　　　　 ＲＥＤ,
+B182f20,　　　　　　　　　 天外魔境　第四の黙示録,　　　　　　　　 Tengai Makyou: The Apocalypse IV
+B182f4c,　　　　　　　　　　　　＜キャスト＞,　　　　　　　　　　　　　  <Cast>
+B182f74,　　　　　雷神　　　　　　　　　　　　　関　智一,　　　　　Raijin　　　　　　　　　　　　　Tomokazu Seki
+B182fa8,　　　　　夢見　　　　　　　　　　　　　∃井　智,　　　　　Yumemi　　　　　　　　　　　　  Tomo Sakurai
+B182fdc,　　　　　禅剛　　　　　　　　　　　　　中嶋聡彦,　　　　　Zengo　　　　　　　　　　　　  Toshihiko Nakajima
+B183010,　　　　　夕能　　　　　　　　　　　　　笠原弘子,　　　　　Yuno　　　　　　　　　　　　　Hiroko Kasahara
+B183044,　　　　　星夜　　　　　　　　　　　　　緒方恵美,　　　　　Seiya　　　　　　　　　　　　　Megumi Ogata
+B183078,　　　　　都来／ルース　　　　　　　　　坂本千夏,　　　　　Torai / Ruth　　　　　　　　　　Chika Sakamoto
+B1830ac,　　　　　エース　　　　　　　　　　　　山口勝平,　　　　　Ace　　　　　　　　　　　　　  Kappei Yamaguchi
+B1830e0,　　　　　ボブ　　　　　　　　　　　　　入道,　　　　　Bob　　　　　　　　　　　　　  Nyudo
+B183110,　　　　　火門　　　　　　　　　　　　　山寺宏一,　　　　　Kamon　　　　　　　　　　　　  Koichi Yamadera
+B183144,　　　　　ブリザード　　　　　　　　　　三木∩一郎,　　　　　Blizzard　　　　　　　　　　　　Shinichiro Miki
+B183178,　　　　　キャンディ　　　　　　　　　　ゆかな　　,　　　　　Candy　　　　　　　　　　　　  Yukana
+B1831ac,　　　　　ロン・テリー　　　　　　　　　矢尾一樹,　　　　　Ron Terry　　　　　　　　　　　Kazuki Yao
+B1831e0,　　　　　ベラドンナ　　　　　　　　　　松井菜桜子,　　　　　Belladonna　　　　　　　　　　   Naoko Matsui
+B183214,　　　　　ＴＶマン　　　　　　　　　　　神代知衣,　　　　　TV Man　　　　　　　　　　　　 Chie Kojiro
+B183248,　　　　　ドラクロア　　　　　　　　　　井上喜久子,　　　　　Delacroix　　　　　　　　　　　  Kikuko Inoue
+B18327c,　　　　　カルベ　　　　　　　　　　　　郷里大輔,　　　　　Karube　　　　　　　　　　　　Daisuke Gori
+B1832b0,　　　　　獣神ロゴス　　　　　　　　　　石田弘志,　　　　　Beast God Logos　　　　　　　　Hiroshi Ishida
+B1832e4,　　　　　サム　　　　　　　　　　　　　折笠　愛,　　　　　Sam　　　　　　　　　　　　　  Ai Orikasa
+B183318,　　　　　デイブ　　　　　　　　　　　　佐々木望,　　　　　Dave　　　　　　　　　　　　　Nozomu Sasaki
+B18334c,　　　　　マグー　　　　　　　　　　　　大谷育江,　　　　　Magoo　　　　　　　　　　　　  Ikue Otani
+B183380,　　　　　チーフ・ブル　　　　　　　　　茶風林,　　　　　Chief Bull　　　　　　　　　　　  Chafurin
+B1833b0,　　　　　ロウ・ドック／マーチン　　　　高木　渉,　　　　　Low Dog / MartinWataru Takagi
+B1833e4,　　　　　ミセス・フー　　　　　　　　　小林優子,　　　　　Mrs. Fu　　　　　　　　　　　　 Yuko Kobayashi
+B183418,　　　　　キャサリン　　　　　　　　　　高乃　麗,　　　　　Catherine　　　　　　　　　　　Rei Takano
+B18344c,　　　　　アイク　　　　　　　　　　　　中村大樹,　　　　　Ike　　　　　　　　　　　　　   Daiki Nakamura
+B183480,　　　　　ビリー　　　　　　　　　　　　柴本浩行,　　　　　Billy　　　　　　　　　　　　　  Hiroyuki Shibamoto
+B1834b4,　　　　　リンダ　　　　　　　　　　　　日高奈留美,　　　　　Linda　　　　　　　　　　　　　Narumi Hidaka
+B1834e8,　　　　　カレン　　　　　　　　　　　　江森浩子,　　　　　Karen　　　　　　　　　　　　  Hiroko Emori
+B18351c,　　　　　カスター将軍　　　　　　　　　有本欽隆,　　　　　General Custer　　　　　　　　　Kinryu Arimoto
+B183550,　　　　　スカー・ウルフ　　　　　　　　上田祐司,　　　　　Scar Wolf　　　　　　　　　　　  Yuji Ueda
+B183584,　　　　　大統領　　　　　　　　　　　　秋元羊介,　　　　　The President　　　　　　　　　  Yosuke Akimoto
+B1835b8,　　　　　ブラウン博士　　　　　　　　　矢田　稔,　　　　　Dr. Brown　　　　　　　　　　　 Minoru Yada
+B1835ec,　　　　　スチュワート　　　　　　　　　千葉一伸,　　　　　Stewart　　　　　　　　　　　　Kazunobu Chiba
+B183620,　　　　　アン／ジュリア　　　　　　　　久川　綾,　　　　　Ann / Julia　　　　　　　　　　   Aya Hisakawa
+B183654,　　　　　ジェニー／オルニス　　　　　　深見梨加,　　　　　Jenny / Ornis　　　　　　　　　  Rika Fukami
+B183688,　　　　　アリサ／ミカ　　　　　　　　　金月真美,　　　　　Alisa / Mika　　　　　　　　　　  Mami Kingetsu
+B1836bc,　　　　　ノーマ・ジーン　　　　　　　　原えりこ,　　　　　Norma Jean　　　　　　　　　　  Eriko Hara
+B1836f0,　　　　　　　　　　　　　　　　　　　　山田ふしぎ,　　　　　　　　　　　　　　　　　　　　Fushigi Yamada
+B183724,　　　　　　　　　　　　　　　　　　　　広瀬正志,　　　　　　　　　　　　　　　　　　　　Masashi Hirose
+B183758,　　　　　　　　　　　　　　　　　　　　横山智佐,　　　　　          　　　　　　　　　　　　  Chisa Yokoyama
+B18378c,　　　　　マントー　　　　　　　　　　　千葉　繁,　　　　　Manto　　　　　　　　　　　　  Shigeru Chiba
+B1837c0,　　　　　アペティ　　　　　　　　　　　曽我町子,　　　　　Appetit　　　　　　　　　　　　Machiko Soga
+B1837f4,　　　　　Ｄｒ．Ｍ　　　　　　　　　　　広川太一郎,　　　　　Dr. M　　　　　　　　　　　　　 Taichiro Hirokawa
+B183828,　　　　　ナレーション　　　　　　　　　野沢雅子,　　　　　Narration　　　　　　　　　　　 Masako Nozawa
+B18385c,　　　　　　　　　　　　　　　　　　　　佐竹真一,　　　　　　　　　　　　　　　　　　　　Shinichi Satake
+B183890,　　　　　レッド・ベア　　　　　　　　　森山周一郎,　　　　　Red Bear　　　　　　　　　　　  Shuichiro Moriyama
+B1838c4,　　　　　サネトモ　　　　　　　　　　　森本レオ,　　　　　Sanetomo　　　　　　　　　　　Leo Morimoto
+B1838f8,　　　　　　　　　　　　　録音監督,　　　　　　　　　　　 Recording Director
+B18391c,　　　　　　　　　　 井∀　基（ＡＰＵ） ,　　　　　　　　　　　  Motoi Izawa (APU)
+B183948,　　　　　　　　　　　　録音ミキサー ,　　　　　　　　　　　　Recording Mixer
+B183970,　　　　　　　　　　 田口信孝（ＡＰＵ） ,　　　　　　　　　　 Nobutaka Taguchi (APU)
+B18399c,　　　　　　　　　　　　＜スタッフ＞,　　　　　　　　　　　　　  <Staff>
+B1839c4,　　　　　　　　　　　　制作・総指揮,　　　　　　　　　　   Executive Supervisor
+B1839ec,　　　　　　　　　　　　　遠藤英俊,　　　　　　　　　　　　Hidetoshi Endo
+B183a10,　　　　　　　　　　　　　　原作,　　　　　　　　　　　　  Original Story
+B183a34,　　　　　　　　　　　 Ｐ.Ｈ.　チャダ ,　　　　　　　　　　　　　P.H. Chada
+B183a5c,　　　　　　　　　　　　 企画・監修 ,　　　　　　　　　　  Planning & Supervision
+B183a84,　　　　　　　　　　　　　広井王子,　　　　　　　　　　　　　  Oji Hiroi
+B183aa8,　　　　　　　　　　　　　　絵師,　　　　　　　　　　　　　　Artist
+B183acc,　　　　　　　　　　　　 辻野寅次郎 ,　　　　　　　　　　　　Torajiro Tsujino
+B183af4,　　　　　　　　　　　　　　脚本,　　　　　　　　　　　　　 Scenario
+B183b18,　　　　　　　　　　　　　長山　豊,　　　　　　　　　　　  Yutaka Nagayama
+B183b3c,　　　　　　　　　　　　　　監督,　　　　　　　　　　　　　  Director
+B183b60,　　　　　　　　　　　　　川口　誠,　　　　　　　　　　　  Makoto Kawaguchi
+B183b84,　　　　　　　　　　　　　　製作,　　　　　　　　　　　　   Production
+B183ba8,　　　　　　　　　　　　　野中和彦,　　　　　　　　　　　  Kazuhiko Nonaka
+B183bcc,　　　　　　　　　　　　＜システム＞,　　　　　　　　　　　　　<System>
+B183bf4,　　　　　　　　　　　メインプログラム,　　　　　　　　　　　　  Main Program
+B183c1c,　　　　　　　　　　　　　高清水響,　　　　　　　　　　　  Hibiki Takashimizu
+B183c40,　　　　　　　　　　　ツールプログラム,　　　　　　　　　　　　  Tool Program
+B183c68,　　　　　　　　　　　　　斉藤哲範,　　　　　　　　　　　　Tetsunori Saito
+B183c8c,　　　　　　　　　　　バトルプログラム,　　　　　　　　　　　　Battle Program
+B183cb4,　　　　　　　　　　　　　入∀　隆,　　　　　　　　　　　　Takashi Irisawa
+B183cd8,　　　　　　　　　　 イベントプログラム ,　　　　　　　　　　　　Event Program
+B183d04,　　　　　　　　　　　　　東　雅人,　　　　　　　　　　　　 Masato Azuma
+B183d28,　　　　　　　　　　　　　平沼　靖,　　　　　　　　　　　  Yasushi Hiranuma
+B183d4c,　　　　　　　　　　　　　間島保和,　　　　　　　　　　　   Yasukazu Majima
+B183d70,　　　　　　　　　　　　　中野寛之,　　　　　　　　　　　   Hiroyuki Nakano
+B183d94,　　　　　　　　　　　　　今　賢明（Trisys）,　　　　　　　　　　   Yoshiaki Kon (Trisys)
+B183dc4,　　　　　　　　　　　マッププログラム,　　　　　　　　　　　　  Map Program
+B183dec,　　　　　　　　　　サブゲームプロブラム,　　　　　　　　　　　 Sub-game Program
+B183e18,　　　　　　　　　　　＜グラフィック＞,　　　　　　　　　　　　   <Graphics>
+B183e40,　　　　　　　　　　　　　 バトル ,　　　　　　　　　　　　　   Battle
+B183e64,　　　　　　　　　　　　　伊藤圭之,　　　　　　　　　　　　  Yoshiyuki Ito
+B183e88,　　　　　　　　　　　　　漆崎　亨,　　　　　　　　　　　　Toru Urushizaki
+B183eac,　　　　　　　　　　　　　大崎由美子,　　　　　　　　　　　　  Yumiko Osaki
+B183ed4,　　　　　　　　　　　　　小林千鶴,　　　　　　　　　　　 Chizuru Kobayashi
+B183ef8,　　　　　　　　　　　　 エフェクト ,　　　　　　　　　　　　　  Effects
+B183f20,　　　　　　　　　　　　　西岡秀徳,　　　　　　　　　　　   Hidenori Nishioka
+B183f44,　　　　　　　　　　マップ／キャラクター,　　　　　　　　　　　 Maps / Characters
+B183f70,　　　　　　　　　　　　 サブゲーム ,　　　　　　　　　　　　   Sub-games
+B183f98,　　　　　　　　　　　　　絵コンテ,　　　　　　　　　　　　  Storyboards
+B183fbc,　　　　　　　　　　　　　久保　久,　　　　　　　　　　　　  Hisashi Kubo
+B183fe0,　　　　　　　　　システムインターフェイス,　　　　　　　　　　　  System Interface
+B18400c,　　　　　　　　　　　　＜ムービー＞,　　　　　　　　　　　　　 <Movies>
+B184034,　　　　　　　　　　　　　　監修,　　　　　　　　　　　　   Supervision
+B184058,　　　　　　　　　　　　　作画監督,　　　　　　　　　　　  Animation Director
+B18407c,　　　　　　　　　　　　　平山　智（ＴＭＳ）,　　　　　　　　　　  Satoshi Hirayama (TMS)
+B1840ac,　　　　　　　　　　　　　美術設定,　　　　　　　　　　　　　Art Design
+B1840d0,　　　　　　　　　　　　　横山幸博（アトリエ・ラスコー）,　　　　　　　   Yukihiro Yokoyama (Atelier Lascaux)
+B18410c,　　　　　　　　　　　　　　演出,　　　　　　　　　　　　　 Direction
+B184130,　　　　　　　　　　　　　神保昌登（スタジオキャブ）,　　　　　　　　　   Masato Jinbo (Studio Cab)
+B184168,　　　　　　　　　　　　　色彩設計,　　　　　　　　　　　　  Color Design
+B18418c,　　　　　　　　　　　　　中村近世,　　　　　　　　　　　  Chikayo Nakamura
+B1841b0,　　　　　　　　　　　　　　原画,　　　　　　　　　　　　 Key Animation
+B1841d4,　　　　　　　　　　　　　増田俊彦,　　　　　　　　　　　  Toshihiko Masuda
+B1841f8,　　　　　　　　　　　　　南雲公明,　　　　　　　　　　　　 Kimiaki Nagumo
+B18421c,　　　　　　　　　　　たけだ　かずひろ,　　　　　　　　　　　  Kazuhiro Takeda
+B184244,　　　　　　　　　　　　　南　静子,　　　　　　　　　　　　 Shizuko Minami
+B184268,　　　　　　　　　　　　　片山貴仁,　　　　　　　　　　　 Takahito Katayama
+B18428c,　　　　　　　　　　　　　大原和男,　　　　　　　　　　　　  Kazuo Ohara
+B1842b0,　　　　　　　　　　　　　青野裕果,　　　　　　　　　　　　　Yuka Aono
+B1842d4,　　　　　　　　　　　　　　制作,　　　　　　　　　　　　   Production
+B1842f8,　　　　　　　　　　　　　久保雄輔（ＴＭＳ）,　　　　　　　　　　　 Yusuke Kubo (TMS)
+B184328,　　　　　　　　　　　　　柳内一彦（ＴＭＳ）,　　　　　　　　　   Kazuhiko Yanagiuchi (TMS)
+B184358,　　　　　　　　　　　　　　進行,　　　　　　　　　　   Production Assistant
+B18437c,　　　　　　　　　　　　　野亦則行（スタジオキャブ）,　　　　　　　　　 Noriyuki Nomata (Studio Cab)
+B1843b4,　　　　　　　　　　　＜ムービー編集＞,　　　　　　　　　　　　<Movie Editing>
+B1843dc,　　　　　　　　　　　　　小野口洋,　　　　　　　　　　　   Hiroshi Onoguchi
+B184400,　　　　　　　　　　　　＜サウンド＞,　　　　　　　　　　　　　 <Sound>
+B184428,　　　　　　　　　　サウンドマネージャー,　　　　　　　　　　　　Sound Manager
+B184454,　　　　　　　　　　　　　宮崎友好　（クインテット）,　　　　　　　　　 Tomoyoshi Miyazaki (Quintet)
+B18448c,　　　　　　　　　　　　 プログラム ,　　　　　　　　　　　　　  Program
+B1844b4,　　　　　　　　　　　　　秋葉紀好　（クインテット）,　　　　　　　　　　Noriyoshi Akiba (Quintet)
+B1844ec,　　　　　　　　　　　　　山崎浩史,　　　　　　　　　　　   Hiroshi Yamazaki
+B184510,　　　　　　　　　　　　オペレーター,　　　　　　　　　　　　　Operators
+B184538,　　　　　　　　　　　　　十一谷明広（クインテット）,　　　　　　　　　　Akihiro Juichiya (Quintet)
+B184570,　　　　　　　　　　　　　大槻　潮　（クインテット）,　　　　　　　　　　   Ushio Otsuki (Quintet)
+B1845a8,　　　　　　　　　　　　 管弦楽演奏 ,　　　　　　　　　　　　　Orchestra
+B1845d0,　　　　ワルシャワ・フィルハーモニック・オーケストラ,　　　　　　　　　Warsaw Philharmonic Orchestra
+B184608,　　　　　　　　　　　　　　協力,　　　　　　　　　　　　   Assistance
+B18462c,　　　　　　　　　　　　　成田　修,　　　　　　　　　　　　  Osamu Narita
+B184650,　　　　　　　　　　　　　星　恵太,　　　　　　　　　　　　   Keita Hoshi
+B184674,　　　　　　　　　　　　　岩淵貴幸,　　　　　　　　　　　  Takayuki Iwabuchi
+B184698,　　　　　　　　　　　　　古屋拓道,　　　　　　　　　　　  Takumichi Furuya
+B1846bc,　　　　　　　　　　　　　佐藤昭洋,　　　　　　　　　　　　  Akihiro Sato
+B1846e0,　　　　　　　　　　　　 ＜挿入歌＞ ,　　　　　　　　　　　　<Insert Songs>
+B184708,　　　　　　　『冒険の数だけ』,"　　　　　　　　　　 ""For Every Adventure"""
+B184728,　　　　　　　　　　　　　　　作詞：　長山　豊,　　　　　　　　　　　　　　　Lyrics: Yutaka Nagayama
+B184758,　　　　　　　　　　　　　　　作曲：　笹川敏幸,　　　　　　　　　　　　　　　Music: Toshiyuki Sasagawa
+B184788,　　　　　　　　　　　　　　　編曲：　根岸貴幸,　　　　　　　　　　　　　　　Arrangement: Takayuki Negishi
+B1847b8,　　　　　　　　　　　　　　　　歌：　∃井　智,　　　　　　　　　　　　　　　　Vocals: Tomo Sakurai
+B1847e8,　　　　　　　『Ｗｅ　Ｗａｎｔ　Ｃａｎｄｙ』,"　　　　　　　　　　　  ""We Want Candy"""
+B184818,　　　　　　　　　　　　　　　編曲：　岸村正実,　　　　　　　　　　　　　　　Arrangement: Masami Kishimura
+B184848,　　　　　　　　　　　　　　　　歌：　ゆかな　　,　　　　　　　　　　　　　　　　Vocals: Yukana
+B18487c,　　　　　　　『Ｇｅｔ！　Ｇｌｏｒｙ！』,"　　　　　　　　　　　　  ""Get! Glory!"""
+B1848a8,　　　　　　　　　　　　　　　　歌：　影山ヒロノブ,　　　　　　　　　　　　　　　　Vocals: Hironobu Kageyama
+B1848dc,　　　　　　　『デブ礼賛』,"　　　　　　　　　　   ""In Praise of Fatties"""
+B1848f8,　　　　　　　　　　　　　　　編曲：　多田彰文,　　　　　　　　　　　　　　　Arrangement: Akifumi Tada
+B184928,　　　　　　　　　　　　　　　　歌：　曽我町子,　　　　　　　　　　　　　　　　Vocals: Machiko Soga
+B184958,　　　　　　　『ＴＶは何でも知っている』,"　　　　　　　　　　  ""TV Knows Everything"""
+B184984,　　　　　　　　　　　　　　　編曲：　宮崎慎二,　　　　　　　　　　　　　　　Arrangement: Shinji Miyazaki
+B1849b4,　　　　　　　　　　　　　　　　歌：　神代知衣,　　　　　　　　　　　　　　　　Vocals: Chie Kojiro
+B1849e4,　　　　　　　『暗黒だよ　おっかさん！』,"　　　　　　　　　　　  ""It's All Dark, Ma!"""
+B184a10,　　　　　　　『二人のＨＡＰＰＹ　ＥＮＤ』,"　　　　　　　　　　　  ""Our Happy End"""
+B184a3c,　　　　　　　　　　　　　　　作詞：　広井王子,　　　　　　　　　　　　　　　Lyrics: Oji Hiroi
+B184a6c,　　　　　　　　　　　　　　　　　　　長山　豊,　　　　　　　　　　　　　　　　　　Yutaka Nagayama
+B184a9c,　　　　　　　　　　　 プロモーション,　　　　　　　　　　　　　Promotion
+B184ac4,　　　　　　　　　　　　　土井信一,　　　　　　　　　　　　　Shinichi Doi
+B184ae8,　　　　　　　　　　　　　高橋利幸,　　　　　　　　　　　Toshiyuki Takahashi
+B184b0c,　　　　　　　　　　　　 村山顕太郎,　　　　　　　　　　　 Kentaro Murayama
+B184b30,　　　　　　　　　　　　 有馬奈津子,　　　　　　　　　　　　 Natsuko Arima
+B184b54,　　　　　　　　　 ソフトウエアマニュアル,　　　　　　　　　　　   Software Manual
+B184b80,　　　　　　　　　　　　　三谷晴基,　　　　　　　　　　　　  Haruki Mitani
+B184ba4,　　　　　　　　　　　　　セールス,　　　　　　　　　　　　　　Sales
+B184bc8,　　　　　　　　　　　　　三上寛幸,　　　　　　　　　　　　 Hiroyuki Mikami
+B184bec,　　　　　　　　　　　　　畠山和人,　　　　　　　　　　　Kazuto Hatakeyama
+B184c10,　　　　　　　　　　　　　安納正親,　　　　　　　　　　　   Masachika Anno
+B184c34,　　　　　　　　　　　　ディレクター,　　　　　　　　　　　　　  Director
+B184c5c,　　　　　　　　　　　 プロデューサー,　　　　　　　　　　　　　Producers
+B184c84,　　　　　　　　　　　　　和気正則,　　　　　　　　　　　　Masanori Wake
+B184ca8,　　　　　　　　　　　　　森藤康男（ＲＥＤ）,　　　　　　　　　　　Yasuo Morifuji (RED)
+B184cd8,　　　　　　　　 アシスタントプロデューサー,　　　　　　　　　　   Assistant Producers
+B184d04,　　　　　　　　　　　　　小山俊典,　　　　　　　　　　　  Toshinori Koyama
+B184d28,　　　　　　　　　　　　　松田正紀（ＲＥＤ）,　　　　　　　　　　   Masaki Matsuda (RED)
+B184d58,　　　　　　　　　　　　マスタリング,　　　　　　　　　　　　　Mastering
+B184d80,　　　　　　　　　　　　　高橋抄太,　　　　　　　　　　　  Shota Takahashi
+B184da4,　　　　　　　　　　　　　飛∀正人,　　　　　　　　　　　  Masato Tobisawa
+B184dc8,　　　　　　　　　　　　　西田良治,　　　　　　　　　　　　  Ryoji Nishida
+B184dec,　　　　　　　　　　　　　南部耕平,　　　　　　　　　　　　  Kohei Nambu
+B184e10,　　　　　　　　　　　　　三宅　史,　　　　　　　　　　　　   Fumi Miyake
+B184e34,　　　　　　　　　　　　　中川　剛,　　　　　　　　　　　Tsuyoshi Nakagawa
+B184e58,　　　　　　　　　　　　　佐藤考輝,　　　　　　　　　　　　　Koki Sato
+B184e7c,　　　　　　　　　　　　　小松哲也,　　　　　　　　　　　  Tetsuya Komatsu
+B184ea0,　　　　　　　　　　　　　中川貴仁,　　　　　　　　　　　Takahito Nakagawa
+B184ec4,　　　　　　　　　　　　 渋谷亜輝子,　　　　　　　　　　　　 Akiko Shibuya
+B184ee8,　　　　　　　　　　　　　伊藤貴博,　　　　　　　　　　　　  Takahiro Ito
+B184f0c,　　　　　　　　　　　　 宇田川貴一,　　　　　　　　　　　　 Kiichi Udagawa
+B184f30,　　　　　　　　　　　　　青木　綾,　　　　　　　　　　　　　 Aya Aoki
+B184f54,　　　　　　　　　　　　　北川貴子,　　　　　　　　　　　  Takako Kitagawa
+B184f78,　　　　　　　　　　　　　山木洋一,　　　　　　　　　　　　  Yoichi Yamaki
+B184f9c,　　　　　　　　　　　　　大林計恵,　　　　　　　　　　　   Kazue Obayashi
+B184fc0,　　　　　　　　　　　　 渡辺あゆみ,　　　　　　　　　　　　Ayumi Watanabe
+B184fe4,　　　　　　　　　　　　　宮原大輔,　　　　　　　　　　　  Daisuke Miyahara
+B185008,　　　　　　　　　　　　　太田喜博,　　　　　　　　　　　　  Yoshihiro Ota
+B18502c,　　　　　　　　　　　　　菅野啓太,　　　　　　　　　　　　  Keita Kanno
+B185050,　　　　　　　　　　　　　寺沢正義,　　　　　　　　　　　Masayoshi Terasawa
+B185074,　　　　　　　　　　　　　長坂大輔,　　　　　　　　　　　 Daisuke Nagasaka
+B185098,　　　　　　　　　　　　　＜協力＞,　　　　　　　　　　　　 <Assistance>
+B1850bc,　　　　　　　　　　　　クインテット,　　　　　　　　　　　　　  Quintet
+B1850e4,　　　　　　　 オーディオ・プランニング・ユー,　　　　　　　　　　　   Audio Planning U
+B185114,　　　　　　　　 トムス・エンタテインメント,　　　　　　　　　　　 TMS Entertainment
+B185140,　　　　　　　　　　　スタジオ　キャブ,　　　　　　　　　　　　　Studio Cab
+B185168,　　　　　　　　　　　　 トライシス,　　　　　　　　　　　　　   Trisys
+B18518c,　　　　　　　　　 ＜スペシャルサンクス＞ ,　　　　　　　　　　　  <Special Thanks>
+B1851b8,　　　　　　　　　　　中村友子（ＡＰＵ）,　　　　　　　　　　 Tomoko Nakamura (APU)
+B1851e4,　　　　　　　　　　　浦上慶子（ＡＰＵ）,　　　　　　　　　　　Keiko Uragami (APU)
+B185210,　　　　　　　　　　　竹部隆司（Rocket Studio）,　　　　　　　　  Takashi Takebe (Rocket Studio)
+B185240,　　　　　　　　　　　細野晴彦（Trisys）,　　　　　　　　　　Haruhiko Hosono (Trisys)
+B18526c,　　　　　　　　　　　ＳＳ　オリジナルスタッフ,　　　　　　　　　　　   SS Original Staff
+B18529c,　　　　　　　＜エグゼクティブプロデューサー＞,　　　　　　　　　　  <Executive Producer>
+B1852cc,　　　　　　　　　　　　　名越康晃（ＲＥＤ）,　　　　　　　　　　  Yasuaki Nagoshi (RED)
+B1852fc,　　　　　　　　　　　　 制作・著作,　　　　　　　　　  Produced and Published by
+B185320,　　　　　　　　　 ＨＵＤＳＯＮ　ＳＯＦＴ,　　　　　　　　　　　　  HUDSON SOFT
+B18534c,　　　　　　　　　　　　　 ＲＥＤ,　　　　　　　　　　　　　　 RED
 B1860ec,テンプラ移動\n,Tempura move\n
 B1860fc,アラモ移動\n,Alamo move\n
 B186108,ビマーナ移動\n,Vimana move\n

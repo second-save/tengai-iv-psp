@@ -361,7 +361,15 @@ def texture_03(im, f):
             im.putpixel((x, y), INK)
 
 
-EXTRA = {(3, 0): texture_00, (3, 1): texture_01, (3, 3): texture_03}
+def texture_logo(im, f):
+    """Title logo: the Japanese stays (D7); 天外魔境's English name goes beside it, as "The Apocalypse IV" sits under
+    第四の黙示録 (x 196..319, rows 0..34 are empty; below the logo there is room only under the title menu)."""
+    pts = centre(font_pts(f, 0, 0, 'Far East of Eden', track=0), 200, 8, 118, 26)
+    assert all(im.getpixel((x + dx, y + dy))[3] == 0 for x, y in pts for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+    outlined(im, pts, WHITE, BLACK)
+
+
+EXTRA = {(3, 0): texture_00, (3, 1): texture_01, (3, 3): texture_03, (1, 14): texture_logo}
 
 
 def build(show=False):

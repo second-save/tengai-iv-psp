@@ -159,6 +159,19 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     menu tabs, equipment, AI and system settings, status page, HUD, battle message bar ("Raijin's attack fell").
   - Story renames to fit the 96 px item column: Come Back, Hip Shaker, Heaven's Wrath (glossary updated).
 
+- 2026-12-01 (session 8): **staff roll and title subtitle** (D7 amended, D8). BOOT.BIN is now 1992/1992.
+  - Staff roll = game mode 5 (mode word code 0x148ff8; mode table 0x148ffc; 6 = THE END movie). Test it from any
+    fresh base: `tools/debug/poke.py work/states/park_en.ppst 0x148ff8=05000000 --route "50000 -" --every 600`
+    (about 50,000 frames; the movie after it has Japanese burnt into the video, out of scope).
+  - Lines: table at 0x1853c4 (799 pointers, blank = 0x182f1c), each drawn by 0x49a78 into its own 512x16 strip
+    at x 0, so the layout is padding. `tools/staffroll.py script/staffroll.tsv` pads the English to the Japanese
+    positions with full-width spaces: the drawer's clear counts 8 px per ASCII byte and a line over 128 units
+    (512 px) clears past its strip into the next heap block (asserted). One line (B183758, Chisa Yokoyama) gets the
+    painted girl's player-given name (0x18f540) written into bytes 10..19 at runtime; its fill string 0x186094 is
+    patched to ASCII spaces (`build.BOOT_PATCHES`) so odd-length names leave no half character. Checked: whole roll
+    (`work/qa/staff11`), name line with no / kana / 3-letter ASCII name (`work/qa/staff_*`).
+  - Title: "Far East of Eden" beside 天外魔境 in onmem 01_14 (`gfxmenu.texture_logo`), `work/qa/title/final.png`.
+
 ## Next
 -2. CLOSED 2026-11-30, not a translation bug: the mansion-exit ghost layer / stuck pinky-promise picture / missing
    actors at the altar (user reports 2026-11-27 and 11-30, Batocera and Mac PPSSPP 1.20.4) came from playing with
@@ -169,8 +182,7 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    0x193a1c (u16 id, u16 count), sprite objects 0x1a9500 stride 0x70, rand = newlib (0xcdd4), scripts in
    `work/mac/` (savepoke, stepcmp, poke0).
 -1. Open from session 7: (a) battle command bar seen in English in the mansion rat fight (`work/play/en1/0058.png`).
-   (b) Staff roll (B182f20..B18534c) untranslated: needs sourced romanizations (∃/∩/∀ are glyph stand-ins for
-   kanji the font lacks). (c) Title logo stays Japanese (D7). (d) Item list, shop,
+   (b) Staff roll and (c) title logo: done 2026-12-01 (below). (d) Item list, shop,
    magic and arts lists not seen with contents (prologue inventory is empty). (e) "御用" on battle.bin lanterns
    left as a prop.
 0. User's bigger playtest of the full script (asked for after the area-1 rewrite). Then a whole-script
@@ -189,4 +201,3 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
 6. Release needs a signed EBOOT: run `tools/build_sign_np.sh`, add signing to build.py.
 
 ## Open questions for the user
-- Credits (staff roll in BOOT.BIN): keep Japanese or translate? (default: leave)

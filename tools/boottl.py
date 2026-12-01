@@ -106,6 +106,8 @@ def budget(id_, jp, line):
         return max(n, 256)
     if 0x15a71c <= int(id_[1:], 16) <= 0x15b8f0:  # enemy roster (name, signature move): up to 8 Japanese chars
         return max(n, 128)
+    if 0x182f20 <= int(id_[1:], 16) <= 0x18534c:  # staff roll: one line per 512 px strip, laid out by staffroll.py
+        return 472
     role = roles().get(id_)
     if role:
         return max(n, table_budget(id_, role))
@@ -120,7 +122,9 @@ def problems(r):
         out.append('printf fields %s -> %s' % (fields.findall(jp), fields.findall(en)))
     if sorted(CODES.findall(jp)) != sorted(CODES.findall(en)):  # line breaks and codes: same ones, may move
         out.append('codes %s -> %s' % (CODES.findall(jp), CODES.findall(en)))
-    bad = sorted({c for c in en if not (' ' <= c <= '~' or c in '％√')})  # full-width glyphs kept from the JP
+    staff = 0x182f20 <= int(r['id'][1:], 16) <= 0x18534c  # staff roll: full-width space padding (staffroll.pad)
+    keep = '％√　' if staff else '％√'
+    bad = sorted({c for c in en if not (' ' <= c <= '~' or c in keep)})  # full-width glyphs kept from the JP
     if bad:
         out.append('unencodable %s' % bad)
         return out
