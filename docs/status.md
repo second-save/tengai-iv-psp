@@ -172,6 +172,25 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     (`work/qa/staff11`), name line with no / kana / 3-letter ASCII name (`work/qa/staff_*`).
   - Title: "Far East of Eden" beside 天外魔境 in onmem 01_14 (`gfxmenu.texture_logo`), `work/qa/title/final.png`.
 
+- 2026-12-03 (session 9): **leftover-Japanese scan** of `build/tengai4_en.iso` (Dec 1 build).
+  - Text: `jp_left.py --sjis --orig` on every file. Area archives/modules, onmem.bin, battle.bin, EBOOT: only code
+    noise (EBOOT's 9 hits are UTF-8 debug strings). **Untranslated real text, all in minigame modules (never
+    touched, nor by the MT ISO):** `money_dbg.prx` 0x1453c.. (31 market-news lines), `bj_dbg.prx` 0x1865c.. (11 help
+    lines), `roulette_dbg.prx` 0x17f64.. (25 bet names/prompts), `poker_dbg.prx` 0x1bc10.. (8). `face_dbg.prx`
+    0x180e0.. is the name-entry NG-word list (not shown; keep). PARAM.SFO TITLE is 天外魔境 第四の黙示録 (XMB).
+    Runs split at ー, so the bet/help strings are longer than listed.
+  - Graphics: texture packs dumped for every archive (6069 unique; minigame .bin files are one pack each, same
+    format as onmem). Japanese found: chapter captions `area_01_008_14` (1893年 ルイジアナ州 ニューオリンズ) and
+    `area_02_008_07` (1899年 アラスカ), 352x32; the game's own English captions sit beside them at 192x48.
+    Torai's intro picture `area_02_095_06` (都来 banner). Minigames: sumou (はっけよい, のこった!!, 勝ち, 負け,
+    次の取り組み), takara prize panel (特等/1等-5等, 残り回数), robo (ゲイシャロボ 対 キングマントー banner, 宇宙一
+    町内一 banner, two 本日の格言 captions), money legend (食品 木材 電子 鉄鋼 娯楽, entries 00 and 04), face
+    name entry (名前を入力して下さい, ギャグを入力して下さい, kana grid: needs an input decision). bj, poker,
+    roulette, puzzle art is already English. onmem: menu/HUD English; 003_05 small loading logo is the JP logo
+    without the subtitle (same ruling as the title?).
+  - **Not reviewed**: about 5,300 area map/sprite/effect textures and 437 battle backgrounds (only size samples,
+    strips, captions and the 106 full-screen pictures were looked at). Sections that failed `tex.unpack` are unseen.
+
 ## Next
 -2. CLOSED 2026-11-30, not a translation bug: the mansion-exit ghost layer / stuck pinky-promise picture / missing
    actors at the altar (user reports 2026-11-27 and 11-30, Batocera and Mac PPSSPP 1.20.4) came from playing with
