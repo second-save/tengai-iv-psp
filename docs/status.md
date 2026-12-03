@@ -188,8 +188,17 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     name entry (名前を入力して下さい, ギャグを入力して下さい, kana grid: needs an input decision). bj, poker,
     roulette, puzzle art is already English. onmem: menu/HUD English; 003_05 small loading logo is the JP logo
     without the subtitle (same ruling as the title?).
-  - **Not reviewed**: about 5,300 area map/sprite/effect textures and 437 battle backgrounds (only size samples,
-    strips, captions and the 106 full-screen pictures were looked at). Sections that failed `tex.unpack` are unseen.
+  - Full pass over the other 5,785 unique textures (`tools/texdump.py ISOROOT OUT`, `tools/minidump.py`,
+    `tools/texsheets.py` -> `work/qa/gfxsurvey/sheets/s001..s119.png` + `index.tsv`; 10 reviewer agents, every
+    "sure" hit checked at full size by me). **Japanese in map/scene art** (all variants share the base name):
+    `area_03_144`/`145_03` 笑 scroll; `area_03_151` room tags 姫 / 桧風呂 / 殿 (women / cypress bath / men);
+    `area_03_200` bathhouse 禅 / 剛 banners + ゆ noren; `area_04_064` sumo hall "DoSKY! どすこい" + two vertical
+    kanji banners (満員御礼?); `area_04_088` 王 shogi piece; `area_04_092` Chinatown 電影 / 漢方 boards;
+    `area_04_108` 宝くじ booth; `area_04_462_17` 馬鹿 (small effect); `area_05_052_10` 和 fan + 食 tags,
+    `_13` 中華 round sign; `area_13_046` 禅 MEAT 剛 shopfront; `area_14_086` zodiac-kanji medallions (卯 酉 寅...);
+    `battle_222_01..05` 御用 lanterns. "Maybe" hits checked by sample: hide banners are tribal pictographs, small
+    plaques/posters are Latin. Sections that failed `tex.unpack` are still unseen. Most of these are Japanese
+    props in Japanese-themed places (Jipang town, bathhouse, Chinatown): ask the user which to redraw.
 
 ## Next
 -2. CLOSED 2026-11-30, not a translation bug: the mansion-exit ghost layer / stuck pinky-promise picture / missing
