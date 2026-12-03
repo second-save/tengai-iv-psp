@@ -19,7 +19,8 @@ import vwf  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GFX = os.path.join(ROOT, 'gfx', 'en')
-GFX_FILES = ['onmem.bin']
+GFX_FILES = ['onmem.bin']  # archives with a BOOT.BIN TOC whose textures get redrawn
+MINI_FILES = ['sumou.bin', 'takara.bin', 'robo.bin', 'money.bin', 'face.bin']  # one pack per file, no TOC
 ISO = os.path.join(ROOT, 'rom', 'tengai4_jp.iso')
 DATA = '/PSP_GAME/USRDIR/data/'
 SYSDIR = '/PSP_GAME/SYSDIR/'
@@ -69,7 +70,8 @@ def replacements(files):
     boot = bytearray(script.apply_boot(boot))  # after the reloc check: moving strings rewrites relocated words
     repl = {}
     for name in (n for n in script.AREAS if n in files):
-        data, ents = arc.build(script.apply(files['BOOT.BIN'], name, files[name]))
+        secs = script.apply(files['BOOT.BIN'], name, files[name])
+        data, ents = arc.build(tex.put_pngs(secs, name.split('.')[0], GFX))
         if data != files[name]:
             repl[DATA + name] = data
             arc.put_toc(boot, name, ents)
@@ -78,11 +80,17 @@ def replacements(files):
             data = script.apply_prx(name, files[prx])
             if data != files[prx]:
                 repl[DATA + prx] = data
-    for name in (n for n in GFX_FILES if n in files):  # redrawn textures (tools/gfxmenu.py writes gfx/en/<file>_<sec>_<entry>.png)
-        data, ents = arc.build(tex.apply_pngs(files['BOOT.BIN'], name, files[name], GFX))
+    # redrawn textures: gfx/en/<file>_<sec>_<entry>.png (tools/gfxmenu.py, tools/gfxprops.py)
+    for name in (n for n in GFX_FILES if n in files):
+        secs = arc.sections(files['BOOT.BIN'], name, files[name])
+        data, ents = arc.build(tex.put_pngs(secs, name.split('.')[0], GFX))
         if data != files[name]:
             repl[DATA + name] = data
             arc.put_toc(boot, name, ents)
+    for name in (n for n in MINI_FILES if n in files):
+        data = tex.put_pngs([files[name]], name.split('.')[0], GFX)[0]
+        if data != files[name]:
+            repl[DATA + name] = data
     if boot != files['BOOT.BIN']:
         repl[SYSDIR + 'BOOT.BIN'] = repl[SYSDIR + 'EBOOT.BIN'] = bytes(boot)
     return repl
@@ -97,7 +105,7 @@ def main():
     out = args[0] if args else os.path.join(ROOT, 'build', 'tengai4_en.iso')
     check_rom.check()
     repl = replacements(read_files(ISO, ['BOOT.BIN'] + script.AREAS + [script.prx_name(n) for n in script.AREAS]
-                                   + GFX_FILES))
+                                   + GFX_FILES + MINI_FILES))
     write_iso(repl, out)
     print('%s: %d files replaced' % (out, len(repl)))
 

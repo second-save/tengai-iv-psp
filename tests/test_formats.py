@@ -69,9 +69,10 @@ class Formats(unittest.TestCase):
             script.load = lambda name: {i: (jp, jp) for i, jp in (
                 script.boot_rows(files['BOOT.BIN']) if name == script.BOOT else
                 script.rows(files['BOOT.BIN'], name, files[name]) + script.prx_rows(files[script.prx_name(name)]))}
+            build.GFX, gfx = '/nonexistent', build.GFX  # text only: redrawn textures change the archives too
             repl = build.replacements(files)
         finally:
-            script.load = orig
+            script.load, build.GFX = orig, gfx
         self.assertEqual(set(repl), {build.SYSDIR + 'BOOT.BIN', build.SYSDIR + 'EBOOT.BIN'})
         diff = [i for i, (a, b) in enumerate(zip(files['BOOT.BIN'], repl[build.SYSDIR + 'BOOT.BIN'])) if a != b]
         vwf_ranges = build.vwf.ranges()
@@ -181,15 +182,35 @@ class Formats(unittest.TestCase):
             script.load = orig
         self.assertEqual(bad, ['E4', 'S2', 'S5'])
 
+    def test_redrawn_textures_land(self):
+        """gfx/en PNGs of an area archive and of a minigame pack come back out of the built files as drawn."""
+        import png
+        import tex
+        files = build.read_files(ISO, ['BOOT.BIN', 'area_03.bin', 'sumou.bin'])
+        repl = build.replacements(files)
+        boot = repl[build.SYSDIR + 'EBOOT.BIN']
+        for name, old, new, sec, ent in (('area_03_151_00', files['area_03.bin'], repl[build.DATA + 'area_03.bin'],
+                                          151, 0),
+                                         ('sumou_00_10', files['sumou.bin'], repl[build.DATA + 'sumou.bin'], 0, 10)):
+            if sec:
+                old = arc.sections(files['BOOT.BIN'], 'area_03.bin', old)[sec]
+                new = arc.sections(boot, 'area_03.bin', new)[sec]
+            w, h, px = png.read(os.path.join(build.GFX, name + '.png'))
+            raw = tex.unpack(old)[ent]
+            self.assertNotEqual(tex.unpack(new)[ent], raw, name)
+            self.assertEqual(tex.unpack(new)[ent], tex.from_image(raw, 0, (w, h), px), name)
+        self.assertEqual(len(repl[build.DATA + 'sumou.bin']), len(files['sumou.bin']))
+
     def test_grown_line_moves_sections(self):
         files = build.read_files(ISO, ['BOOT.BIN', 'area_01.bin'])
         rows = dict(script.rows(files['BOOT.BIN'], 'area_01.bin', files['area_01.bin']))
         orig = script.load
         try:
             script.load = lambda name: {'S1': (rows['S1'], 'x' * 3000 + '\\n')}
+            build.GFX, gfx = '/nonexistent', build.GFX  # text only
             repl = build.replacements(files)
         finally:
-            script.load = orig
+            script.load, build.GFX = orig, gfx
         boot = repl[build.SYSDIR + 'EBOOT.BIN']
         data = repl[build.DATA + 'area_01.bin']
         secs = arc.sections(boot, 'area_01.bin', data)

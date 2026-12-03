@@ -200,39 +200,29 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     plaques/posters are Latin. Sections that failed `tex.unpack` are still unseen. Most of these are Japanese
     props in Japanese-themed places (Jipang town, bathhouse, Chinatown): ask the user which to redraw.
 
+- 2026-12-03 (session 10): **prop signs, chapter captions and minigame art redrawn** (`tools/gfxprops.py
+  [--show|--orig]` -> `gfx/en/<file>_<sec>_<entry>.png`, previews in `work/gfx/props/`). Build: `tex.put_pngs`
+  now runs on onmem, on every area archive after `script.apply`, and on the minigame packs `build.MINI_FILES`
+  (one pack per file, PNG `<game>_00_<entry>.png`, file size unchanged). Test `test_redrawn_textures_land`; the
+  identity/grown-line tests point `build.GFX` away (text only).
+  - Captions: area_01 8/14 "1893   New Orleans, Louisiana", area_02 8/7 "1899   Alaska" (Liberation Sans Bold;
+    seen in-game under the game's red English card, `work/qa/cap1/f002700.png`).
+  - Bath area_03 151/0: 姫/殿 tags -> ♀/♂, 桧風呂 -> BATH; the dialogue that named the tags (S431, E153.0,
+    M62750 "marked Lord/Princess") now says "the sign with the arrow / the little cross". Seen: scene 88.
+    (151/2 is a frame overlay with no text.)
+  - Lottery area_04 108/0 and /1 (day, night): LOTTERY board, LOT/TO side board. Seen: scene 227.
+  - Minigames: sumou 10-14 FIGHT! / STILL IN!! / WIN / LOSE / THIS BOUT (Anton); takara 08 Grand, 1st..5th,
+    09 Draws left; robo 07 GEISHA ROBO vs KING MANTO, 12/13 'Saying of the day: "A talent will see you through!"'
+    / '"The pot calling the kettle black!"', 13 ribbons No.1 IN SPACE / No.1 ON THE BLOCK; money 00 and 04 legend
+    FOOD LUMBER ELECTRONICS STEEL LEISURE (script names; 4x7 thin capitals `gfxprops.MICRO`, the only size that
+    fits "Electronics"); face 01 "Enter a | name.", 02 "Enter / a gag.". **Minigame art not seen in-game yet**
+    (no warp route to the minigames).
+  - No duplicate copies of the redrawn area textures elsewhere in the area archives (md5 scan).
+
 ## Next
-**NOW (user said "go for it" 2026-12-03): redraw this set, then translate the minigame module text.**
-Scope: bath labels, 宝くじ booth, the two chapter captions, all minigame text and art from the scan. Map props
-in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop, zodiac,
-御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
-1. Build support (not written yet): `tex.apply_pngs` only runs for `GFX_FILES` (onmem). Split it into
-   `put_pngs(secs, stem, folder)`; in `build.replacements` run it on the area archives after `script.apply`
-   (sections out of `script.apply`, PNGs `gfx/en/area_XX_<sec>_<entry>.png`). Minigame `.bin` = one pack, no TOC
-   (`tex.unpack(whole file)`, `tex.repack`, same size): name them `<game>_00_<entry>.png` and add them to the
-   read list. Note `tex.repack` asserts the re-compressed entry fits its slot.
-2. `tools/gfxprops.py` (to write; pattern = `tools/gfxmenu.py`, plus `$SKILL/scripts/typeset.py` for TrueType
-   via `tools/skill.py`; fonts in `fonts/`, listed in docs/fonts.md). Write `--show` previews that round-trip
-   through `tex.from_image`/`to_image` (the CLUT is fixed: colours snap to the nearest entry, 4-bit ones are rough).
-   Textures and wording (dumps: `tools/texdump.py`, `tools/minidump.py`):
-   - Captions `area_01` sec 8 entry 14, `area_02` sec 8 entry 7 (352x32, white on black): "1893  New Orleans,
-     Louisiana", "1899  Alaska", game 8x16 font (gfxmenu.font_pts), centred on the old ink.
-   - Bath `area_03` sec 151 entries 0 and 2 (512x256): tags at about x 96-111 (姫) and 416-432 (殿), y 25+:
-     draw ♀ / ♂ pixel glyphs in the tag ink; plaque 桧風呂 x 242-286, y 35-46: "BATH" (gfxmenu CAPS). Ink is dark
-     on orange wood: erase by diffusion, then draw.
-   - Lottery `area_04` sec 108 entries 0 and 1 (320x224): yellow board x ~35-135, y ~62-83, red 宝くじ ->
-     "LOTTERY"; red side board x ~279-308, y ~100-138, yellow vertical 宝くじ -> stacked "LOT/TO" or TINY caps.
-   - sumou.bin entries 10-14, text on transparent: はっけよい "FIGHT!" (yellow), のこった!! "KEEP GOING!!"
-     (green), 勝ち "WIN" (blue), 負け "LOSE" (dark blue), 只今の取り組み "THIS BOUT" (pink); Anton, dark outline.
-   - takara.bin 08 (160x184 cork panel): 特等 1等..5等 -> "Grand", "1st".."5th" (S507 says "Grand prize",
-     "1st prize"); 09: 残り回数 -> "Draws left". White bold with dark shadow.
-   - robo.bin 07 (480x64): "GEISHA ROBO vs KING MANTO" (white / blue vs / yellow, italic bold, row-shaded
-     banner: gfxmenu.fill_rows). 12/13 bottom caption (y ~240-272, white serif on black): 本日の格言『芸は身を助ける!』
-     "Today's saying: \"Talent pays the bills!\"", 『猿の尻笑い!』 "...\"Pot calling the kettle black!\"".
-     13 also: ribbons 宇宙一 / 町内一 (black on cloth, slanted ~20°) -> "No.1 IN SPACE" / "No.1 ON THE BLOCK".
-   - money.bin 00 (top-right box) and 04 (304x24): legend after each coloured dash 食品 木材 電子 鉄鋼 娯楽 ->
-     Food, Lumber, Parts, Steel, Leisure (orange, game font).
-   - face.bin 01 header "名前を入力 | して下さい。" (gap for an emblem mid-plaque, text x ~140-350, y ~25-45)
-     -> "Enter a | name."; 02 "ギャグを / 入力して下さい" -> "Enter / a gag." (white/colour, brown outline).
+**NOW (user said "go for it" 2026-12-03): translate the minigame module text, then see the minigames in-game.**
+Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,
+zodiac, 御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
 3. Minigame module text (`*_dbg.prx`: money 15 slots, bj 8, roulette 23, poker 5; `prxtext.py` lists them).
    **Check money first**: its news strings run into each other padded with full-width spaces (0x14540: 34 bytes
    + "　　" then the next line), so the code may index them by fixed offsets, not pointers: read the code before

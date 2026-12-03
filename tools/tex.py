@@ -153,11 +153,10 @@ def repack(sec, new):
     return bytes(sec)
 
 
-def apply_pngs(boot, name, data, folder):
-    """The archive's sections with every folder/<file>_<sec>_<entry>.png put in (the texture redrawn at its size)."""
+def put_pngs(secs, stem, folder):
+    """secs (a list of pack sections, changed in place and returned) with every folder/<stem>_<sec>_<entry>.png put
+    in (the texture redrawn at its size). A minigame .bin is one pack: pass [whole file], PNGs <stem>_00_<entry>."""
     import png
-    secs = arc.sections(boot, name, data)
-    stem = name.split('.')[0]
     todo = {}
     for fn in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
         parts = fn[:-4].rsplit('_', 2)

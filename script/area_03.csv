@@ -430,7 +430,7 @@ S427,＜まんじゅうこわい＞\nコテンラク語という古代文字に�
 S428,＜ヤマトナデシコ＞\n平安期に絶滅した　人型の植物。\n,<Yamato Nadeshiko> A human-shaped plant that went\nextinct in the Heian era.\n
 S429,いいなぁ！　瀬戸物の人形……\nほら！　肌なんか　つるつるだ……\nやっぱ　カラダは陶磁器だぜ！\n,Wow! A porcelain doll... Look! Her skin's so smooth...\nGotta love a body made of china!\n
 S430,屋敷の奥には　豪華桧風呂があるでござる！\n旅のアカを落とすと　いいでござるよ！\n,In the back of the house is a splendid cypress bath!\nWash off the grime of the road!\n
-S431,殿と書かれているのが　男風呂でござる！\n姫と書かれているのが　女風呂でござる！\n,"The one marked ""Lord"" is the men's bath! The one\nmarked ""Princess"" is the women's bath!\n"
+S431,殿と書かれているのが　男風呂でござる！\n姫と書かれているのが　女風呂でござる！\n,"The sign with the arrow is the men's bath! The one\nwith the little cross is the women's bath!\n"
 S432,雷神殿は男風呂でござる！\n,"You belong in the men's bath, Raijin!\n"
 S433,{x03}服を脱ぎますか？\n,{x03}Take off your clothes?\n
 S434,雷神殿！\n『服を脱がずんば　風呂を得ず！』\nで　ござるよ！\n,"Raijin! ""He who will not undress shall not bathe!""\nAs they say!\n"
@@ -910,7 +910,7 @@ E139.2,{w}では{w}　{w}屋敷に上がるのは\nまかりならんでござ�
 E139.3,お？{w}　{w}クツをお探しですな？{w}　{w}ご心配なく！{w}\n{w}拙者が　ふところで　暖めていたでござる。{w}\n,Oh?{w} {w}Looking for your shoes?{w} {w}Fear not!{w} {w}I have been\nkeeping them warm inside my robe.{w}\n
 E139.4,そもそも　この風習は{w}　{w}ジパングのサムライ{w}\n{w}豊臣秀吉が…まだ木下藤吉郎だったころ…\nあっ！　らっ雷神殿！　お待ち下され！{w}\n,"This custom, you see,{w} {w}began with the Jipang samurai{w}\n{w}Toyotomi Hideyoshi... back when he was still Kinoshita\nTokichiro... Ah! R-Raijin! Wait!{w}\n"
 E146.0,屋敷の奥には　豪華桧風呂があるでござる！{w}\n{w}旅のアカを落とすと　いいでござるよ！{w}\n,In the back of the house is a splendid cypress bath!{w}\n{w}Wash off the grime of the road!{w}\n
-E153.0,殿と書かれているのが　男風呂でござる！{w}\n{w}姫と書かれているのが{w}　{w}女風呂でござる！{w}\n,"The one marked ""Lord"" is the men's bath!{w} {w}The one\nmarked ""Princess""{w} {w}is the women's bath!{w}\n"
+E153.0,殿と書かれているのが　男風呂でござる！{w}\n{w}姫と書かれているのが{w}　{w}女風呂でござる！{w}\n,"The sign with the arrow is the men's bath!{w} {w}The one\nwith the little cross{w} {w}is the women's bath!{w}\n"
 E153.1,雷神殿は男風呂でござる！{w}\n,"You belong in the men's bath, Raijin!{w}\n"
 E160.0,雷神殿！{w}\n{w}『服を脱がずんば　風呂を得ず！』{w}\n{w}で　ござるよ！{w}\n,"Raijin!{w} {w}""He who will not undress shall not bathe!""{w}\n{w}As they say!{w}\n"
 E167.0,雷神殿！{w}　{w}お背中　流しますでござる！\nささっ！　こちらへ！{w}\n,Raijin!{w} {w}Allow me to scrub your back! Come! This way!{w}\n
@@ -1479,7 +1479,7 @@ M62508,はい,Yes
 M62510,いいえ,No
 M6269c,はい,Yes
 M626a4,いいえ,No
-M62750,殿と書かれているのが　男風呂でござる！\n姫と書かれているのが　女風呂でござる！\n,"The one marked ""Lord"" is the men's bath! The one\nmarked ""Princess"" is the women's bath!\n"
+M62750,殿と書かれているのが　男風呂でござる！\n姫と書かれているのが　女風呂でござる！\n,"The sign with the arrow is the men's bath! The one\nwith the little cross is the women's bath!\n"
 M62828,雷神殿！\n『服を脱がずんば　風呂を得ず！』\nで　ござるよ！\n,"Raijin! ""He who will not undress shall not bathe!""\nAs they say!\n"
 M62864,はい,Yes
 M6286c,いいえ,No
