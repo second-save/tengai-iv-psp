@@ -201,6 +201,43 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     props in Japanese-themed places (Jipang town, bathhouse, Chinatown): ask the user which to redraw.
 
 ## Next
+**NOW (user said "go for it" 2026-12-03): redraw this set, then translate the minigame module text.**
+Scope: bath labels, 宝くじ booth, the two chapter captions, all minigame text and art from the scan. Map props
+in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop, zodiac,
+御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
+1. Build support (not written yet): `tex.apply_pngs` only runs for `GFX_FILES` (onmem). Split it into
+   `put_pngs(secs, stem, folder)`; in `build.replacements` run it on the area archives after `script.apply`
+   (sections out of `script.apply`, PNGs `gfx/en/area_XX_<sec>_<entry>.png`). Minigame `.bin` = one pack, no TOC
+   (`tex.unpack(whole file)`, `tex.repack`, same size): name them `<game>_00_<entry>.png` and add them to the
+   read list. Note `tex.repack` asserts the re-compressed entry fits its slot.
+2. `tools/gfxprops.py` (to write; pattern = `tools/gfxmenu.py`, plus `$SKILL/scripts/typeset.py` for TrueType
+   via `tools/skill.py`; fonts in `fonts/`, listed in docs/fonts.md). Write `--show` previews that round-trip
+   through `tex.from_image`/`to_image` (the CLUT is fixed: colours snap to the nearest entry, 4-bit ones are rough).
+   Textures and wording (dumps: `tools/texdump.py`, `tools/minidump.py`):
+   - Captions `area_01` sec 8 entry 14, `area_02` sec 8 entry 7 (352x32, white on black): "1893  New Orleans,
+     Louisiana", "1899  Alaska", game 8x16 font (gfxmenu.font_pts), centred on the old ink.
+   - Bath `area_03` sec 151 entries 0 and 2 (512x256): tags at about x 96-111 (姫) and 416-432 (殿), y 25+:
+     draw ♀ / ♂ pixel glyphs in the tag ink; plaque 桧風呂 x 242-286, y 35-46: "BATH" (gfxmenu CAPS). Ink is dark
+     on orange wood: erase by diffusion, then draw.
+   - Lottery `area_04` sec 108 entries 0 and 1 (320x224): yellow board x ~35-135, y ~62-83, red 宝くじ ->
+     "LOTTERY"; red side board x ~279-308, y ~100-138, yellow vertical 宝くじ -> stacked "LOT/TO" or TINY caps.
+   - sumou.bin entries 10-14, text on transparent: はっけよい "FIGHT!" (yellow), のこった!! "KEEP GOING!!"
+     (green), 勝ち "WIN" (blue), 負け "LOSE" (dark blue), 只今の取り組み "THIS BOUT" (pink); Anton, dark outline.
+   - takara.bin 08 (160x184 cork panel): 特等 1等..5等 -> "Grand", "1st".."5th" (S507 says "Grand prize",
+     "1st prize"); 09: 残り回数 -> "Draws left". White bold with dark shadow.
+   - robo.bin 07 (480x64): "GEISHA ROBO vs KING MANTO" (white / blue vs / yellow, italic bold, row-shaded
+     banner: gfxmenu.fill_rows). 12/13 bottom caption (y ~240-272, white serif on black): 本日の格言『芸は身を助ける!』
+     "Today's saying: \"Talent pays the bills!\"", 『猿の尻笑い!』 "...\"Pot calling the kettle black!\"".
+     13 also: ribbons 宇宙一 / 町内一 (black on cloth, slanted ~20°) -> "No.1 IN SPACE" / "No.1 ON THE BLOCK".
+   - money.bin 00 (top-right box) and 04 (304x24): legend after each coloured dash 食品 木材 電子 鉄鋼 娯楽 ->
+     Food, Lumber, Parts, Steel, Leisure (orange, game font).
+   - face.bin 01 header "名前を入力 | して下さい。" (gap for an emblem mid-plaque, text x ~140-350, y ~25-45)
+     -> "Enter a | name."; 02 "ギャグを / 入力して下さい" -> "Enter / a gag." (white/colour, brown outline).
+3. Minigame module text (`*_dbg.prx`: money 15 slots, bj 8, roulette 23, poker 5; `prxtext.py` lists them).
+   **Check money first**: its news strings run into each other padded with full-width spaces (0x14540: 34 bytes
+   + "　　" then the next line), so the code may index them by fixed offsets, not pointers: read the code before
+   moving anything. Then add a `script/minigames.csv` (ids `<game>:M<vaddr>`), build via `script.apply_prx`.
+   Test in-game: casino (area 5), stock market, sumo, robo, lottery; warp scene ids in `tools/debug/scenes.tsv`.
 -2. CLOSED 2026-11-30, not a translation bug: the mansion-exit ghost layer / stuck pinky-promise picture / missing
    actors at the altar (user reports 2026-11-27 and 11-30, Batocera and Mac PPSSPP 1.20.4) came from playing with
    PPSSPP fast-forward (Tab held) and VSync off. The user hit the same on the JP ISO; at normal speed the chain plays
