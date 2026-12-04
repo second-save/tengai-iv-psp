@@ -116,6 +116,22 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   +0x18. onmem stays compressed in RAM and is unpacked at boot (cold boot after editing it). onmem section 3 =
   the menu/battle UI art; battle.bin = spell/art effects; battles/subs/syss.bin = audio.
 
+## Movies (session 12)
+- 74 `.pmf` files (PSMF: 2048-byte header, MPEG-2 PS; H.264 480x272 + ATRAC3plus in private stream 0xBD).
+  `g0000` = title attract, `g0001` = the NEW GAME opening (Alaska, Red Bear, ~67 s). The original never
+  subtitles them. `tools/pmfaudio.py MOVIE OUT.oma` pulls the audio (ffmpeg decodes .oma); whisper-cli with
+  `~/whisper.cpp/models/ggml-large-v3.bin -l ja` transcribes it (unreliable over music: check against the script).
+- Player (BOOT, low-level sceMpeg): `MpegFileOpen(name)` 0x57460 (debug string 0x149c84) opens the file through
+  the file object 0x1c55a4; header parsed at 0x57cb8 into a stack buffer. Decode step 0x556fc: 0x55ef8 takes the
+  next buffer of a ring into 0x1c5544, `sceMpegAvcDecode(mpeg, au, 512, &buf, &ok)` at 0x557a0 (no
+  DecodeMode call: 8888 pixels), then if ok 0x55140 / 0x55f70 (queue the frame) / 0x56004. Buffers are in VRAM
+  (seen: 0x04374000, stride 512 px). 0x1c5558 = frames shown since the movie started (reset 0x55d38, +1 at
+  0x56340). Movies are opened as `disc0:/sce_lbn0x<sector>_size0x<size>`: the size identifies the movie.
+- **Subtitles** (`tools/moviesubs.py`, lines in `script/moviesubs.tsv`): hooks at 0x55808 and 0x57498 bal into a
+  stub in the VWF cave 0x497ec; the routine and pre-rendered 2-bit lines live past BOOT.BIN's segment end. Checked:
+  the decoded frame in VRAM carries the line (`work/qa/subs4/vid.png`). The headless emulator draws movie frames
+  scrambled in bands (video and text alike); real PPSSPP draws the video fine.
+
 ## Boot route
 - Title: cursor starts on CONTINUE; `up` then `circle` = NEW GAME. `tools/routes/` holds the route;
   `play.py work/play/mt --route` replays to the first dialogue (~frame 4300).

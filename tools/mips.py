@@ -1,7 +1,7 @@
 """Minimal MIPS (Allegrex subset) assembler for the code patches: asm(text, org) -> bytes.
 
 One instruction per line, `label:` lines, `;` comments, numbers in any Python base. Branch targets are labels or
-absolute code offsets (`b 0x4c068`). Only the ops the patches use; tests check it against capstone.
+absolute code offsets (`b 0x4c068`). Only the ops the patches use; check new ops with capstone (.venv).
 """
 import re
 import struct
@@ -65,8 +65,22 @@ def asm(text, org):
             w = (MEM[op] << 26) | (_r(m[2]) << 21) | (_r(a[0]) << 16) | (int(m[1] or '0', 0) & 0xffff)
         elif op in ('beqz', 'bnez'):
             w = ((4 if op == 'beqz' else 5) << 26) | (_r(a[0]) << 21) | tgt(a[1])
+        elif op in ('beq', 'bne'):
+            w = ((4 if op == 'beq' else 5) << 26) | (_r(a[0]) << 21) | (_r(a[1]) << 16) | tgt(a[2])
+        elif op in ('blez', 'bgtz'):
+            w = ((6 if op == 'blez' else 7) << 26) | (_r(a[0]) << 21) | tgt(a[1])
+        elif op == 'bal':  # bgezal zero: PC-relative call, needs no relocation
+            w = (1 << 26) | (0x11 << 16) | tgt(a[0])
         elif op == 'b':
             w = (4 << 26) | tgt(a[0])
+        elif op == 'lui':
+            w = (15 << 26) | (_r(a[0]) << 16) | (int(a[1], 0) & 0xffff)
+        elif op == 'sltiu':
+            w = (11 << 26) | (_r(a[1]) << 21) | (_r(a[0]) << 16) | (int(a[2], 0) & 0xffff)
+        elif op == 'jalr':
+            w = (_r(a[0]) << 21) | (31 << 11) | 9
+        elif op == '.word':
+            w = int(a[0], 0)
         else:
             raise ValueError('mips.asm: unknown op %r' % s)
         out += struct.pack('<I', w)

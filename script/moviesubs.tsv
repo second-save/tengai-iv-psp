@@ -1,0 +1,4 @@
+# movie	start	end	English   (tools/moviesubs.py; seconds from the movie start; one line each, <= 480 px)
+# g0001 = NEW GAME opening (Alaska). Heard (whisper, over music): 諦めるな！ 死んでも！ / レッドベアー！ - confirm by ear
+g0001	54.8	57.4	Never give up! Even if it kills you!
+g0001	57.4	59.6	Red Bear!

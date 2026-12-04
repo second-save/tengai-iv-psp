@@ -232,7 +232,21 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     that 2-byte steps per 16 px make VWF English jump a few px each step; check it in Smith's office (area 5).
   - The bottom-left roulette wheel in scene 243 is a prop; NPCs wander, so routes need a re-check after changes.
 
+- 2026-12-04 (session 12): **movie subtitles.** User report: Red Bear's voice at NEW GAME is not subtitled. It is
+  the opening anime movie `g0001.pmf`; the original subtitles none of its movies. `tools/moviesubs.py` adds
+  subtitles at runtime (docs/re §Movies); `script/moviesubs.tsv` has the opening's two lines (54.8-57.4 s "Never
+  give up! Even if it kills you!", 57.4-59.6 s "Red Bear!"; whisper heard 諦めるな！死んでも！/ レッドベアー！ over
+  music: **user to confirm by ear**). Test `test_movie_subs`. `tools/pmfaudio.py` pulls a movie's audio.
+  `mips.py` gained bal/beq/bne/blez/bgtz/lui/sltiu/jalr; `peek.py` reads VRAM addresses.
+  - Transcripts of all 74 movies: `work/movies/*.srt` (whisper large-v3; many are hallucinations over music).
+    Real speech seen in: g0026 (Yumemi's dream: "兄さん…僕たちは選ばれたんだ"), g0004 (hero song: "愛と根性と努力の
+    男 / それは誰だ？ それは俺だ！"), ep_the_end (legend narration: has Japanese burnt into the video). Unchecked:
+    g0006/7/13/16/22/24/25/27/28/30/31/32 and the short i*/kw* clips. Identical-size clips (i165e001..007) can't be
+    told apart by the size key.
+
 ## Next
+0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,
+   add rows to `script/moviesubs.tsv`. One line per subtitle, <= 480 px.
 Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,
 zodiac, 御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
 3. See the stock-market ticker (Smith, area 5 S293-S300) and the minigame art (sumo, robo, lottery, market legend,

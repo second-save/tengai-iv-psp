@@ -70,14 +70,46 @@ class Formats(unittest.TestCase):
                 script.boot_rows(files['BOOT.BIN']) if name == script.BOOT else
                 script.rows(files['BOOT.BIN'], name, files[name]) + script.prx_rows(files[script.prx_name(name)]))}
             build.GFX, gfx = '/nonexistent', build.GFX  # text only: redrawn textures change the archives too
+            build.SUBS, subs = '/nonexistent', build.SUBS  # and movie subtitles append code to BOOT.BIN
             repl = build.replacements(files)
         finally:
-            script.load, build.GFX = orig, gfx
+            script.load, build.GFX, build.SUBS = orig, gfx, subs
         self.assertEqual(set(repl), {build.SYSDIR + 'BOOT.BIN', build.SYSDIR + 'EBOOT.BIN'})
         diff = [i for i, (a, b) in enumerate(zip(files['BOOT.BIN'], repl[build.SYSDIR + 'BOOT.BIN'])) if a != b]
         vwf_ranges = build.vwf.ranges()
         self.assertTrue(all((i - build.CODE) // 4 * 4 in build.BOOT_PATCHES
                             or any(a <= i - build.CODE < b for a, b in vwf_ranges) for i in diff))
+
+    def test_movie_subs(self):
+        """A subtitle line lands past the segment end: the hooks bal into the stub, the table row carries the
+        movie's size key and timing, the bitmap has ink of both colours (seen in VRAM: work/qa/subs4/vid.png)."""
+        import struct
+        import tempfile
+        import moviesubs
+        import prxtext
+        orig = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
+        boot = bytearray(orig)
+        build.patch_code(boot)
+        with tempfile.NamedTemporaryFile('w', suffix='.tsv', delete=False) as t:
+            t.write('g0001\t1\t2\tRed Bear!\n')
+        try:
+            new = moviesubs.apply(bytes(boot), orig, ISO, t.name)
+        finally:
+            os.unlink(t.name)
+        off, _, memsz = prxtext._ph(new, True)
+        old_mem = prxtext._ph(bytes(boot), True)[2]
+        base = (old_mem + 15) & ~15
+        self.assertGreater(memsz, base)
+        for at, target in ((0x55808, moviesubs.CAVE[0]), (0x57498, 0x49810)):
+            w = struct.unpack_from('<I', new, build.CODE + at)[0]
+            self.assertEqual(w >> 16, 0x0411, hex(at))  # bal
+            self.assertEqual(at + 4 + (((w & 0xffff) ^ 0x8000) - 0x8000) * 4, target)
+        blob = new[off + base:]
+        row = blob.index(b'115a000\0')
+        name, a, b, w, h, bmp = struct.unpack_from('<8s4HI', blob, row)
+        self.assertEqual((a, b, h), (30, 60, 18))
+        px = blob[bmp - base:bmp - base + (w + 3) // 4 * h]
+        self.assertEqual({p >> s & 3 for p in px for s in (0, 2, 4, 6)}, {0, 1, 2})
 
     def test_vwf_font(self):
         boot = bytearray(build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN'])

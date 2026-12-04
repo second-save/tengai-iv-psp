@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arc  # noqa: E402
 import check_rom  # noqa: E402
 import iso9660  # noqa: E402
+import moviesubs  # noqa: E402
 import relocs  # noqa: E402
 import script  # noqa: E402
 import tex  # noqa: E402
@@ -19,6 +20,7 @@ import vwf  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GFX = os.path.join(ROOT, 'gfx', 'en')
+SUBS = moviesubs.TSV  # movie subtitles (tools/moviesubs.py)
 GFX_FILES = ['onmem.bin']  # archives with a BOOT.BIN TOC whose textures get redrawn
 MINI_FILES = ['sumou.bin', 'takara.bin', 'robo.bin', 'money.bin', 'face.bin']  # one pack per file, no TOC
 ISO = os.path.join(ROOT, 'rom', 'tengai4_jp.iso')
@@ -68,6 +70,7 @@ def replacements(files):
     boot = bytearray(files['BOOT.BIN'])
     patch_code(boot)
     boot = bytearray(script.apply_boot(boot))  # after the reloc check: moving strings rewrites relocated words
+    boot = bytearray(moviesubs.apply(boot, files['BOOT.BIN'], ISO, SUBS))  # last: its blob goes past the segment end
     repl = {}
     for name in (n for n in script.AREAS if n in files):
         secs = script.apply(files['BOOT.BIN'], name, files[name])

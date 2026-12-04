@@ -1,6 +1,6 @@
 """Read RAM from a PPSSPP state: peek.py ISO STATE CODEOFF:SIZE.. [--frames N] [--out F.bin]
 
-Addresses are BOOT.BIN code offsets (RAM = 0x08804000 + off) unless they are >= 0x08000000 (raw RAM).
+Addresses are BOOT.BIN code offsets (RAM = 0x08804000 + off) unless they are >= 0x04000000 (raw VRAM/RAM).
 Prints a hex dump of each range after running N frames (default 1). --out saves the last range raw.
 """
 import argparse
@@ -29,7 +29,7 @@ def main():
         r.run_to(a.frames)
         for rg in a.ranges:
             off, size = (int(x, 0) for x in rg.split(':'))
-            addr = off if off >= 0x08000000 else LOAD + off
+            addr = off if off >= 0x04000000 else LOAD + off
             data = r.ws.mem(addr, size)
             print('== %08x (code %x) +%x' % (addr, addr - LOAD, size))
             for i in range(0, size, 16):
