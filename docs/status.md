@@ -264,6 +264,16 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,
    add rows to `script/moviesubs.tsv`. One line per subtitle, <= 480 px.
+   Battle voices too (user report 2026-12-04: lines spoken in battle are not translated, e.g. Seiya joining in the
+   Death Skeleton fight in Yumemi's dream, area 1 S212..S241; AI debug string B182be4 "narration CALL", code
+   0xec40c). User confirmed: voice, no text (also none in the original). docs/re §Voices: 667 voice-only clips,
+   ~590 with speech (battle cheers/heals/incantations/art calls, Eden prologue narration, Atlanta TV/radio,
+   picture-book girl). Transcripts (whisper large-v3, unchecked): `work/voice/NNNN.wav.txt` (gitignored, regen:
+   cut clips by the 0x10d72c table). Plan: (1) hook 0x4dda0 for file 0x3f (moviesubs cave, rewritten to 2-3 word
+   entries) to note clip + start; (2) at the swap 0x1afc (stub in the 0xb504 padding) enqueue a GE list that
+   draws the line as untextured sprite runs (black outline, white), then re-send the enable states it touched from
+   the libgu bitmask 0x186850+0x44; time with sceKernelLibcClock (stub 0xff1c4); (3) `script/voicesubs.tsv`
+   (clip, start, end, English), lines listen-checked.
 Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,
 zodiac, 御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
 3. See the stock-market ticker (Smith, area 5 S293-S300) and the minigame art (sumo, robo, lottery, market legend,

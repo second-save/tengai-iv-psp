@@ -132,6 +132,25 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   the decoded frame in VRAM carries the line (`work/qa/subs4/vid.png`). The headless emulator draws movie frames
   scrambled in bands (video and text alike); real PPSSPP draws the video fine.
 
+## Voices (session 13)
+- `voice.bin` (file-table index 0x3f) = 3417 ATRAC3plus RIFF clips, 2048-aligned, no header. Offsets/sizes are a
+  BOOT table at code 0x10d72c ((u32 off, u32 size) x 3417); getters 0xb6678(file, n) = offset, 0xb6d10 = size.
+  ffmpeg decodes a clip cut out with its RIFF size.
+- An event message's msg_id (`evsec`, 4th word) is its clip number. 2750 clips are event lines; the other 667 are
+  voice-only (no text in the original): battle cheers/heals/revives per character (2470..2557+), incantations,
+  art call-outs, the Eden prologue narration (2285..2295), Atlanta TV/radio (1862..1864, up to 173 s), the
+  picture-book girl (1525..1592). Many of 2870..3035 are grunts (whisper hallucinates "ご視聴ありがとう…").
+- Stream request 0x4dda0(file, n, buf): queue entry in 0x1937b0 (stride 0x50: +0x6e file, +0x70 n). Voice players:
+  0xb3188(n) (event lines) and 0xb4ff0(n) (voice-only: battle AI 0xe3770/0xe38a8/0xe3958, tables 0xcc200/0xcc330;
+  seen: Blizzard fight plays 0xb47 from 0xe37c8). Battle message queue 0x223424 (70-byte entries, text +0x9e,
+  count byte 0x223a34; formatter 0xf06b0) is not shown for plain attacks.
+- Frames: libgu (Sony) struct 0x186850 (+0x14 VRAM base, +0x24 psm 3 = 8888, +0x28 fbw 512, +0x2c draw / +0x30
+  display offset, +0x44 enabled-state bitmask, +0x48 context with list write pointer at +8). sceGuEnable 0x1c7c,
+  sceGuDisable 0x1cd4, set-state 0x3188 (jump table 0x1040c8, pspsdk state numbers), swap 0x1aa0 -> SetFrameBuf at
+  0x1b08 (battle and boot). Free padding for stubs: 0xb504..0xb53c (15 words; 0xb500 is a delay slot),
+  0x9824..0x983c (7 words). Writing pixels from the CPU into a GE-drawn frame would not show in PPSSPP's
+  hardware renderers: an overlay has to be GE drawing.
+
 ## Boot route
 - Title: cursor starts on CONTINUE; `up` then `circle` = NEW GAME. `tools/routes/` holds the route;
   `play.py work/play/mt --route` replays to the first dialogue (~frame 4300).
