@@ -70,10 +70,11 @@ class Formats(unittest.TestCase):
                 script.boot_rows(files['BOOT.BIN']) if name == script.BOOT else
                 script.rows(files['BOOT.BIN'], name, files[name]) + script.prx_rows(files[script.prx_name(name)]))}
             build.GFX, gfx = '/nonexistent', build.GFX  # text only: redrawn textures change the archives too
-            build.SUBS, subs = '/nonexistent', build.SUBS  # and movie subtitles append code to BOOT.BIN
+            build.SUBS, subs = '/nonexistent', build.SUBS  # and movie/voice subtitles append code to BOOT.BIN
+            build.VSUBS, vsubs = '/nonexistent', build.VSUBS
             repl = build.replacements(files)
         finally:
-            script.load, build.GFX, build.SUBS = orig, gfx, subs
+            script.load, build.GFX, build.SUBS, build.VSUBS = orig, gfx, subs, vsubs
         self.assertEqual(set(repl), {build.SYSDIR + 'BOOT.BIN', build.SYSDIR + 'EBOOT.BIN'})
         diff = [i for i, (a, b) in enumerate(zip(files['BOOT.BIN'], repl[build.SYSDIR + 'BOOT.BIN'])) if a != b]
         vwf_ranges = build.vwf.ranges()
@@ -110,6 +111,20 @@ class Formats(unittest.TestCase):
         self.assertEqual((a, b, h), (30, 60, 18))
         px = blob[bmp - base:bmp - base + (w + 3) // 4 * h]
         self.assertEqual({p >> s & 3 for p in px for s in (0, 2, 4, 6)}, {0, 1, 2})
+
+    def test_voice_subs(self):
+        """The shipped voice lines fit (apply asserts widths and rows), the swap hook bals into the cave, and
+        Diamond Dust's clip has a table row (seen on screen: work/qa/vs3/f014115.png)."""
+        import struct
+        import voicesubs
+        orig = build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN']
+        boot = bytearray(orig)
+        build.patch_code(boot)
+        new = voicesubs.apply(bytes(boot), orig, ISO)
+        w = struct.unpack_from('<I', new, build.CODE + voicesubs.HOOK)[0]
+        self.assertEqual(w >> 16, 0x0411)  # bal
+        self.assertEqual(voicesubs.HOOK + 4 + (((w & 0xffff) ^ 0x8000) - 0x8000) * 4, voicesubs.CAVE[0])
+        self.assertIn(struct.pack('<2H', 2989, 1), new[len(boot):])
 
     def test_vwf_font(self):
         boot = bytearray(build.read_files(ISO, ['BOOT.BIN'])['BOOT.BIN'])

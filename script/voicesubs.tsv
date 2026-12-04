@@ -1,0 +1,289 @@
+# clip	start	end	English	Japanese heard   (tools/voicesubs.py; voice.bin clip; seconds from the clip start, end "-" = clip end; \n = 2nd row)
+# Whisper transcripts, corrected by name/context; not yet checked by ear. Not subtitled yet: grunts and single kana, songs (1864, 2879, 2881, 2885), unclear clips (2535, 2887, 2985, enemy calls 2669-2697).
+2007	0	-	Dad told me to give you this.\nHe said you'd have to figure out how to use it.	お父さんがこれ渡すようにって　使い方は自分で考えてくれって
+2008	0	-	Well, see you!	それじゃあ、またね！
+2013	0	-	The battle's about to begin! Don't touch that dial!	さあバトルが始まるよ！チャンネルはそのまま！
+2470	0	-	Yumemi, use me as your shield!	夢見殿、拙者を盾にしてくだされ！
+2471	0	-	Ah, here we go, here we go... the famous bamboo blind! Hup!	あ、さて、あ、さて、さては南京玉すだれ…あ、よいしょ。
+2472	0	-	Hai! Even a master's hand lets water slip! Dowa-dowa-dowaa!	はーい！上手の手から水が漏れる！ドワドワドワー！
+2473	0	-	Ten thousand strengths in one, for the Holy Mother Maia!\nBanzai Attack!	万の力を一つに込めて聖母マイアに贈ります　万歳アタック
+2474	0	-	Raijin! I'll heal your wounds!	雷神！あなたの傷、私が治す！
+2475	0	-	Zengo, hang in there!	禅剛さん、頑張って！
+2476	0	-	Kamon, don't overdo it!	火門さん、無理しないで！
+2477	0	-	Yuno, let me help!	夕能さん、手助けします！
+2478	0	-	Seiya, this is from my heart!	星夜さん、私の気持ちです！
+2479	0	-	Bob, don't be reckless!	ボブさん、無茶しないで！
+2480	0	-	I won't lose!	私、負けない！
+2481	0	-	Everyone, hang in there!	みんな、頑張って！
+2482	0	-	Please, Raijin, come back to yourself!	お願い、雷神、元に戻って！
+2483	0	-	Zengo, pull yourself together!	禅剛さん、気を確かに！
+2484	0	-	Kamon, go back to normal!	火門さん、正常に戻って！
+2485	0	-	Yuno, hold on!	夕能さん、しっかり！
+2486	0	-	Ace, calm down!	エースさん、落ち着いて！
+2487	0	-	Seiya, wake up!	星夜さん、目を覚まして！
+2488	0	-	Bob, get a grip on yourself!	ボブさん、自分を取り戻して！
+2489	0	-	I have to pull myself together!	私、しっかりしなくちゃ！
+2490	0	-	Everyone, don't give up!	みんな、くじけないで！
+2491	0	-	Please, I don't want to hurt you!	お願い、傷つけたくないの！
+2492	0	-	In the name of God, I command you!\nCreatures of darkness, begone!	神の名において命じます！闇の者よ、帰りなさい！
+2493	0	-	In the name of God, I give my blessing!\nHoly light, lend us your power!	神の名において祝福します　聖なる光よその力に
+2494	0	-	Holy power asleep in my heart...\nshine upon the creatures of darkness!	私の心に眠る聖なる力よ　闇のものに光を
+2495	0	-	You who live for battle alone,\nmay God's mercy grant you rest and peace...	戦いに明け暮れし者よ　神の慈悲による安息と安らぎを
+2496	0	-	Raijin! Yuno not let you die!	雷神、お前、死なさない！
+2497	0	-	Zengo, you too much trouble!	禅剛、世話焼かせるな！
+2498	0	-	Kamon! Like that, you break!	火門！そのままでは壊れてしまう！
+2499	0	-	Yumemi, push too hard, not good!	夢見、無理する、良くない！
+2500	0	-	Ace, you take fight too easy!	エース、戦い、甘く見すぎ！
+2501	0	-	Seiya, trust friends!	星夜、仲間信じろ！
+2502	0	-	Bob, control yourself!	ボブ、自分制御しろ！
+2503	0	-	Yuno still not ready. Sorry.	夕能、まだ未熟。すまない。
+2504	0	-	Everyone, squeeze out power of heart!	みんな、心の力、振り絞る！
+2505	0	-	Raijin, watch enemy attack well!	雷神、よく敵の攻撃見ろ！
+2506	0	-	Zengo, your guard too loose!	禅剛、お前、脇甘い！
+2507	0	-	Kamon! Moves too straight!	火門！動き、直線的すぎる！
+2508	0	-	Yumemi, no look away from fight!	夢見、戦いから目を背けるな！
+2509	0	-	Ace, you too cocky!	エース、調子乗りすぎ！
+2510	0	-	Seiya, let friends guard back!	星夜、仲間に背中預けろ！
+2511	0	-	Bob, look around more!	ボブ、もっと周り見ろ！
+2512	0	-	Yuno is warrior. Yuno endure!	夕能、戦士、こらえる！
+2513	0	-	Enemy strong! Everyone, endure!	敵強いぞ！みんなこらえろ！
+2514	0	-	Raijin, put power in!	雷神、力入れろ！
+2515	0	-	Zengo, you no be scared!	禅剛、お前、怯えるな
+2516	0	-	Kamon! Fire up!	火門！気合い入れろ！
+2517	0	-	Yumemi, train power!	夢見、力鍛えろ！
+2518	0	-	Ace, fight serious!	エース、真面目に戦え！
+2519	0	-	Seiya, too skinny! Get muscle!	星夜、痩せすぎ！筋肉つけろ！
+2520	0	-	Bob, calm down, watch enemy!	ボブ、落ち着いて、相手見ろ！
+2521	0	-	You strong! Yuno bring out sleeping power!	お前強い！夕能、眠ってる力出す！
+2522	0	-	Everyone, show power with guts!	みんな、力、気合で出せ！
+2523	0	-	God of battle, give Yuno\nstrength of great warrior!	戦いの神よ、夕能に偉大なる戦士の力を！
+2524	0	-	Will of great nature,\nturn wounded fury on enemy!	偉大なる大自然の意志よ　傷つけられた怒り、敵に！
+2525	0	-	Yuno sings... Water Dragon, come!	夕能　歌う　水の龍　来たれ
+2526	0	-	Live with earth, die with earth.\nYou who break nature's law, hear!	大地と共に生き、大地と共に死す。自然の掟、破る者、聞け！
+2527	0	-	I can't have you dying on me now.	今、あなたに死なれては困ります
+2528	0	-	Science Ninja Art: Replica!	科学忍法　レプリカ
+2529	0	-	Science Ninja Art: Firebird!	科学忍法　ファイヤーバード
+2530	0	-	Hey, Yuno! Get a grip!\nA woman's face is her life!	てめえ夕能！しっかりしろ！顔は女の命だろうが！
+2531	0	-	Wind, blow for me! Sturm und Drang!	風よ俺のために吹け！シュトゥルム・ウント・ドラング！
+2532	0	-	You or me, who walks away?\nLife's one thrilling gamble!	俺とお前どちらが生き残るか　人生ってのは刺激の多いギャンブルだ
+2533	0	-	Wow-wow-wow! You scoundrels!\nRemember the name of the great Ace!	ワウワウワウワウ！この悪党ども！エース様のお名前を素直に頂戴しやがれ！
+2534	0	-	Kick, kick, step, step, runner... BANG!	キック　キック　ステップ　ステップ　ランナー　ガーン
+2536	0	-	Ride the unicorn,\ntake the Valkyrie's bow in hand!	ユニコーンに乗りし、戦乙女の弓をその手に
+2537	0	-	Judge who comes on the Nightmare,\ntip the scales fairly!	ナイトメアで来たりし、審判官よ　天秤の傾きを公平に
+2538	0	-	What belongs, back where it belongs.\nWhite robes to those at rest.	あるべきものは、あるべき場所へ。安らぐ者には、白き衣を。
+2539	0	-	Thunder Wave!	雷鳴波
+2540	0	-	Thunder King Wave!	雷王波
+2541	0	-	Raijin Wave!	雷神波
+2542	0	-	Thunderclap Wave!	雷轟波
+2543	0	-	Lightning Wave!	雷電波
+2544	0	-	Spirit Light Wave!	霊光波
+2545	0	-	Little Nap!	ささやかな眠り
+2546	0	-	Heaven's Wrath!	天空の怒り
+2547	0	-	Holy Prayer!	聖なる祈り
+2548	0	-	Joy of Light!	光ある喜び
+2549	0	-	Wrath of the Earth!	大地の怒り
+2550	0	-	Wheel of Fate!	運命の輪
+2551	0	-	Roulette!	ルーレット
+2552	0	-	Pinpoint!	ピンポイント
+2553	0	-	Double!	ダブル
+2554	0	-	Sonic!	ソニック
+2555	0	-	Smoke!	スモーク
+2556	0	-	Miss!	ミス
+2557	0	-	Ouch!	アウチ
+2558	0	-	Rodeo!	ロデオ
+2559	0	-	Voice!	ボイス
+2560	0	-	Hurricane!	ハリケーン
+2561	0	-	Lucky!	ラッキー
+2562	0	-	Rope!	ロープ
+2563	0	-	War God's Drum!	戦神の太鼓
+2564	0	-	Echo of the Earth!	大地の響き
+2565	0	-	Water Dragon Song!	水龍の歌
+2566	0	-	White Hawk Dance!	白鷹の舞
+2567	0	-	Rainbow Radiance!	虹の輝き
+2568	0	-	War God's Descent!	戦神降臨
+2569	0	-	Replica!	レプリカ
+2570	0	-	Firebird!	ファイヤーバード
+2571	0	-	Tamasudare!	玉すだれ
+2572	0	-	Banzai!	バンザイ
+2573	0	-	Kanjincho!	勧進帳
+2574	0	-	Mind's Eye Blade!	心眼刀
+2575	0	-	Loach Scoop!	どぜうすくい
+2576	0	-	Belly Trick!	腹芸
+2577	0	-	Police Lanterns!	御用提灯
+2578	0	-	Lion Dance!	獅子舞
+2579	0	-	Firemen's Show!	出初式
+2580	0	-	A Man's Pocket!	男のフトコロ
+2581	0	-	Yamato Spirit!	大和魂
+2582	0	-	Fart Grab!	にぎりっぺ
+2583	0	-	Inari Sushi!	いなりずし
+2584	0	-	Love Earpick!	恋の耳かき
+2585	0	-	Plum Kokeshi!	梅こけし
+2586	0	-	Water Trick!	水芸
+2587	0	-	Paper Cut!	紙切り
+2588	0	-	Kaiju!	怪獣
+2589	0	-	Tower!	塔
+2590	0	-	Festival!	祭
+2591	0	-	Snow!	雪
+2592	0	-	First Seal!	第１の封印
+2593	0	-	First Seal!	第１の封印
+2595	0	-	Second Seal!	第２の封印
+2596	0	-	Third Seal!	第３の封印
+2597	0	-	Third Seal!	第３の封印
+2598	0	-	Fourth Seal!	第４の封印
+2599	0	-	Fourth Seal!	第４の封印
+2600	0	-	Fifth Seal!	第５の封印
+2601	0	-	Fifth Seal!	第５の封印
+2602	0	-	Sixth Seal!	第６の封印
+2603	0	-	Sixth Seal!	第６の封印
+2604	0	-	Hunters of Love!	愛の狩人
+2605	0	-	The Getaway!	ゲッタウェイ
+2606	0	-	Red Sun!	レッドサン
+2607	0	-	Stargate!	スターゲイト
+2608	0	-	East of Eden!	エデンの東
+2609	0	-	Gone with the Wind!	風と共に去りぬ
+2610	0	-	Butch & Sundance!	明日に向って撃て
+2611	0	-	Beauty & the Beast!	美女と野獣
+2612	0	-	Bonnie and Clyde!	俺達に明日はない
+2613	0	-	The Shining!	シャイニング
+2629	0	-	Diamond Dust!	ダイヤモンドダスト
+2630	0	-	X-Blizzard!	Ｘブリザード
+2631	0	-	Fire Love!	ファイヤーラブ
+2632	0	-	Fire Love!	ファイヤーラブ
+2633	0	-	Endless Love!	エンドレスラブ
+2634	0	-	Endless Love!	エンドレスラブ
+2635	0	-	Deadly Love!	デットリーラブ
+2636	0	-	Deadly Love!	デットリーラブ
+2637	0	-	Silver Screen!	シルバースクリーン
+2638	0	-	Cinema Illusion!	シネマイリュージョン
+2640	0	-	Magic Spice!	マジックスパイス
+2641	0	-	Happy Hour!	ハッピーアワー
+2642	0	-	Meat Press!	ミートプレス
+2643	0	-	Blood Kiss!	血の接吻
+2644	0	-	Blood Pact!	血の密約
+2645	0	-	Sweet Scent!	甘い香り
+2646	0	-	Death Petals!	死の花びら
+2647	0	-	Dark Bullet!	闇の弾丸
+2648	0	-	Reaper Hook!	死神フック
+2649	0	-	Hellfire!	地獄の炎
+2650	0	-	Roaring Engine!	吠えるエンジン
+2651	0	-	Brain Reform!	頭脳改革
+2652	0	-	Missile of the Day!	日替ミサイル定食
+2653	0	-	Monday!	月曜日
+2654	0	-	Tuesday!	火曜日
+2655	0	-	Wednesday!	水曜日
+2656	0	-	Thursday!	木曜日
+2657	0	-	Friday!	金曜日
+2658	0	-	Saturday!	土曜日
+2659	0	-	Sunday!	日曜日
+2660	0	-	Tele-Beam!	テレビーム
+2661	0	-	Sandstorm!	サンドストーム
+2663	0	-	Apollo's Dream!	アポロンの夢
+2664	0	-	Apollo's Dream!	アポロンの夢
+2665	0	-	Wings of Icarus!	イカロスの翼
+2666	0	-	Wings of Icarus!	イカロスの翼
+2667	0	-	Night of the Muse!	ミューズの夜
+2668	0	-	Night of the Muse!	ミューズの夜
+2673	0	-	Rock!	グー
+2674	0	-	Scissors!	チョキ
+2675	0	-	Paper!	パー
+2676	0	-	Toot Poo!	おならプー
+2680	0	-	Beast Roar!	百獣の雄叫び
+2681	0	-	Beast Fist!	百獣の拳
+2682	0	-	Beast Summon!	獣魔召喚
+2830	0	-	Hakkeyoi!	はっけよーい！
+2832	0	-	The winning move: push-out!\nRaijin wins by push-out!	ただいまの決まり手　押し出し　押し出して雷神の勝ち
+2833	0	-	The winning move: push-out!\nRaijin is pushed out and loses!	ただいまの決まり手　押し出し　押し出されて雷神の負け
+2834	0	-	The time is ripe.	時は満ちている
+2836	0	-	The time has come!	時は満ちたり
+2837	0	-	The time had come, and yet...	時は満ちたのに
+2838	0	-	The time has come.	時は満ちた
+2839	0	-	The time has come!	時は満ちたり
+2840	0	-	Inserting the energy shaft.\nAll maintenance crew, evacuate immediately.	エネルギーシャフトを挿入します。整備員は直ちに退避してください。
+2841	0	-	Inserting the energy shaft.\nAll maintenance crew, evacuate immediately.	エネルギーシャフトを挿入します。整備員は直ちに退避してください。
+2842	0	-	Inserting the energy shaft.\nAll maintenance crew, evacuate immediately.	エネルギーシャフトを挿入します。整備員は直ちに退避してください。
+2843	0	-	Jaaackpot!	大当たりー
+2844	0	-	Jackpot!	大当たりー！
+2845	0	-	Jackpot!	大当たり！
+2861	0	-	As you wish.	仰せのままに
+2878	0	-	It okay, not scary. Animals, friends.\nYou friend. We no lie. You friend, you friend.	大丈夫　怖くない　動物友達　お前友達　私たち嘘つかない　お前友達
+2910	0	-	Thunder Wave!	雷鳴波
+2912	0	-	Thunder Wave!	雷鳴波
+2913	0	-	Thunder King Wave!	雷王波
+2915	0	-	Thunder King Wave!	雷王波
+2916	0	-	Raijin Wave!	雷神波
+2919	0	-	Thunderclap Wave!	雷轟波
+2921	0	-	Thunderclap Wave!	雷轟波
+2922	0	-	Lightning Wave!	雷電波
+2925	0	-	Spirit Light Wave!	霊光波
+2926	0	-	Little Nap!	ささやかな眠り
+2927	0	-	Heaven's Wrath!	天空の怒り
+2929	0	-	Heaven's Wrath!	天空の怒り
+2930	0	-	Holy Prayer!	聖なる祈り
+2931	0	-	Joy of Light!	光ある喜び
+2934	0	-	Wrath of the Earth!	大地の怒り
+2935	0	-	Roulette! Pinpoint!	ルーレット！ピンポイント
+2936	0	-	Roulette! Double!	ルーレット！ダブル
+2937	0	-	Roulette! Sonic!	ルーレット！ソニック
+2938	0	-	Roulette! Smoke!	ルーレット！スモーク
+2939	0	-	Miss!	ミス
+2940	0	-	Roulette! Ouch!	ルーレット！アウチ
+2944	0	-	Lucky!	ラッキー
+2946	0	-	War God's Drum!	戦神の太鼓
+2947	0	-	Echo of the Earth!	大地の響き
+2948	0	-	Water Dragon Song!	水龍の歌
+2949	0	-	White Hawk Dance!	白鷹の舞
+2950	0	-	Rainbow Radiance!	虹の輝き
+2952	0	-	Replica!	レプリカ
+2953	0	-	Firebird!	ファイヤーバード
+2954	0	-	Tamasudare!	玉すだれ
+2963	0	-	Fart Grab!	にぎりっぺ
+2965	0	-	Love Earpick!	恋の耳かき
+2972	0	-	First Seal!	第１の封印
+2973	0	-	Second Seal!	第２の封印
+2974	0	-	Third Seal!	第３の封印
+2975	0	-	Fourth Seal!	第４の封印
+2976	0	-	Fifth Seal!	第５の封印
+2977	0	-	Sixth Seal!	第６の封印
+2978	0	-	Hunters of Love!	愛の狩人
+2979	0	-	The Getaway!	ゲッタウェイ
+2980	0	-	Red Sun!	レッドサン
+2981	0	-	Stargate!	スターゲイト
+2982	0	-	East of Eden!	エデンの東
+2983	0	-	Gone with the Wind!	風と共に去りぬ
+2984	0	-	Butch & Sundance!	明日に向って撃て
+2986	0	-	Bonnie and Clyde!	俺達に明日はない
+2987	0	-	The Shining!	シャイニング
+2989	0	-	Diamond Dust!	ダイヤモンドダスト
+2990	0	-	X-Blizzard!	Ｘブリザード
+2991	0	-	Fire Love!	ファイヤーラブ
+2992	0	-	Endless Love!	エンドレスラブ
+2994	0	-	Silver Screen!	シルバースクリーン
+2995	0	-	Cinema Illusion!	シネマイリュージョン
+2997	0	-	Magic Spice!	マジックスパイス
+2998	0	-	Happy Hour!	ハッピーアワー
+2999	0	-	Meat Press!	ミートプレス
+3001	0	-	Blood Pact!	血の密約
+3002	0	-	Sweet Scent!	甘い香り
+3003	0	-	Death Petals!	死の花びら
+3004	0	-	Dark Bullet!	闇の弾丸
+3005	0	-	Reaper Hook!	死神フック
+3006	0	-	Hellfire!	地獄の炎
+3007	0	-	Roaring Engine!	吠えるエンジン
+3008	0	-	Brain Reform!	頭脳改革
+3009	0	-	Missile of the Day: Monday!	日替わりミサイル定食　月曜日
+3010	0	-	Missile of the Day: Tuesday!	日替わりミサイル定食　火曜日
+3011	0	-	Missile of the Day: Wednesday!	日替わりミサイル定食　水曜日
+3012	0	-	Missile of the Day: Thursday!	日替わりミサイル定食　木曜日
+3013	0	-	Missile of the Day: Friday!	日替わりミサイル定食　金曜日
+3014	0	-	Missile of the Day: Saturday!	日替わりミサイル定食　土曜日
+3015	0	-	Missile of the Day: Sunday!	日替わりミサイル定食　日曜日
+3016	0	-	Tele-Beam!	テレビーム
+3017	0	-	Sandstorm!	サンドストーム
+3019	0	-	Apollo's Dream!	アポロンの夢
+3020	0	-	Wings of Icarus!	イカロスの翼
+3021	0	-	Night of the Muse!	ミューズの夜
+3023	0	-	Scissors!	チョキ
+3025	0	-	Toot Poo!	おならプー
+3029	0	-	Beast Roar!	百獣の雄叫び
+3030	0	-	Beast Fist!	百獣の拳
+3031	0	-	Beast Summon!	獣魔召喚

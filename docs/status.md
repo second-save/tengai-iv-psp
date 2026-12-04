@@ -269,11 +269,15 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    0xec40c). User confirmed: voice, no text (also none in the original). docs/re §Voices: 667 voice-only clips,
    ~590 with speech (battle cheers/heals/incantations/art calls, Eden prologue narration, Atlanta TV/radio,
    picture-book girl). Transcripts (whisper large-v3, unchecked): `work/voice/NNNN.wav.txt` (gitignored, regen:
-   cut clips by the 0x10d72c table). Plan: (1) hook 0x4dda0 for file 0x3f (moviesubs cave, rewritten to 2-3 word
-   entries) to note clip + start; (2) at the swap 0x1afc (stub in the 0xb504 padding) enqueue a GE list that
-   draws the line as untextured sprite runs (black outline, white), then re-send the enable states it touched from
-   the libgu bitmask 0x186850+0x44; time with sceKernelLibcClock (stub 0xff1c4); (3) `script/voicesubs.tsv`
-   (clip, start, end, English), lines listen-checked.
+   cut clips by the 0x10d72c table; `work/voice/match.json` = transcript vs on-screen text).
+   **Done (session 14):** overlay `tools/voicesubs.py` (docs/re §Voices), test `test_voice_subs`, 287 lines in
+   `script/voicesubs.tsv` (column 5 = the Japanese heard): Yumemi/Yuno/Zengo/Seiya/Ace battle lines 2470-2538, all
+   art/spell/Seal call-outs (BOOT English names), weekday missiles, sumo, "the time has come", energy shaft,
+   jackpot, misc. Seen: "Diamond Dust!" in the Blizzard fight. Lines skipped because the text is already on screen:
+   Eden prologue 2285-2295, Atlanta news/ad 1862-1863 (S202-S214). **Still to do:** listen-check the transcripts
+   (whisper only; e.g. 2471-2473 Zengo, 2531-2538 Ace/others are guesses); the song after S217 (1864, timed lines),
+   songs 2879/2881/2885; unclear clips 2535, 2887, 2985, enemy calls 2669-2697; the picture-book girl 1525-1592 vs
+   her S text; not tested in PPSSPP's hardware renderer (headless is software); field/menu after a line unseen.
 Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,
 zodiac, 御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
 3. See the stock-market ticker (Smith, area 5 S293-S300) and the minigame art (sumo, robo, lottery, market legend,

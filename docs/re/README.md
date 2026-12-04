@@ -150,6 +150,12 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   0x1b08 (battle and boot). Free padding for stubs: 0xb504..0xb53c (15 words; 0xb500 is a delay slot),
   0x9824..0x983c (7 words). Writing pixels from the CPU into a GE-drawn frame would not show in PPSSPP's
   hardware renderers: an overlay has to be GE drawing.
+- Overlay (`tools/voicesubs.py`): no hook on 0x4dda0. At the swap (0x1afc -> `bal` a far trampoline in 0xb504) a
+  routine past the segment end scans the newest 16 ring entries for the newest file-0x3f clip that has lines
+  (key = ring index << 16 | clip; clips without lines, e.g. a grunt queued with an art call-out, are ignored),
+  stamps the start with sceKernelLibcClock, and enqueues a GE list (sceGeListEnQueue + DrawSync) drawing 1-px
+  sprite runs (black dilated outline, then white) into the display buffer [+0x30]; it then re-sends TME ZTE ABE
+  ATE STE CTE LOE from the +0x44 bitmask. Seen: Blizzard's "Diamond Dust!" (clip 2989, work/qa/vs3/f014115.png).
 
 ## Boot route
 - Title: cursor starts on CONTINUE; `up` then `circle` = NEW GAME. `tools/routes/` holds the route;
