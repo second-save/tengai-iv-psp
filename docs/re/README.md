@@ -131,6 +131,12 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   stub in the VWF cave 0x497ec; the routine and pre-rendered 2-bit lines live past BOOT.BIN's segment end. Checked:
   the decoded frame in VRAM carries the line (`work/qa/subs4/vid.png`). The headless emulator draws movie frames
   scrambled in bands (video and text alike); real PPSSPP draws the video fine.
+- Session 14: the key is the **sector** (`disc0:/sce_lbn0x%x_size0x%x`, digits after the first 'x' up to '_'):
+  sizes repeat (kw64 = kw65, i165e001..007). Lines can have 2+ rows; `box=Y` adds a table row with bitmap 0 that
+  the routine fills black from y=Y to the bottom (no bitmap, so no RAM cost), drawn before the line: it hides
+  Japanese burnt into the video (opening g0032 lyrics, ending legend ep_the_end). Seen in VRAM: g0032 at 24 s
+  (state after 7200 idle frames from boot; frame pointer [0x1c5544] = 0x04374000). BOOT.BIN's heap starts right
+  after its segment (RAM past the blob is in use), so keep blobs small.
 
 ## Voices (session 13)
 - `voice.bin` (file-table index 0x3f) = 3417 ATRAC3plus RIFF clips, 2048-aligned, no header. Offsets/sizes are a

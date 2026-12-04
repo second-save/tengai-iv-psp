@@ -83,7 +83,7 @@ class Formats(unittest.TestCase):
 
     def test_movie_subs(self):
         """A subtitle line lands past the segment end: the hooks bal into the stub, the table row carries the
-        movie's size key and timing, the bitmap has ink of both colours (seen in VRAM: work/qa/subs4/vid.png)."""
+        movie's sector key and timing, the bitmap has ink of both colours (seen in VRAM: work/qa/subs4/vid.png)."""
         import struct
         import tempfile
         import moviesubs
@@ -106,7 +106,7 @@ class Formats(unittest.TestCase):
             self.assertEqual(w >> 16, 0x0411, hex(at))  # bal
             self.assertEqual(at + 4 + (((w & 0xffff) ^ 0x8000) - 0x8000) * 4, target)
         blob = new[off + base:]
-        row = blob.index(b'115a000\0')
+        row = blob.index(b'84e0\0\0\0\0')
         name, a, b, w, h, bmp = struct.unpack_from('<8s4HI', blob, row)
         self.assertEqual((a, b, h), (30, 60, 18))
         px = blob[bmp - base:bmp - base + (w + 3) // 4 * h]

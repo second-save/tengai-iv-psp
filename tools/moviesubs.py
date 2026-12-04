@@ -1,12 +1,15 @@
 """Subtitles for the anime movies (.pmf): the original never subtitles them (docs/re/README.md §Movies).
 
-script/moviesubs.tsv: movie <TAB> start <TAB> end <TAB> English    (times in seconds from the movie start, or m:ss.s)
+script/moviesubs.tsv: movie <TAB> start <TAB> end <TAB> English [<TAB> box=Y]    (times in seconds from the movie
+start, or m:ss.s; "\\n" = next row; box=Y paints a black box from y=Y to the bottom under the line, from code
+(no bitmap): it hides Japanese burnt into the video)
 
 How: each line is pre-rendered with the game's ASCII font (white, 1 px black outline, 2 bits a pixel) into a blob
 appended to BOOT.BIN's segment. Two hooks call a routine in the blob through a stub in the spare bytes the VWF
 rewrite left at 0x497ec (all PC-relative: the blob words carry no relocations):
   - MpegFileOpen 0x57460 (at 0x57498): the game opens movies as "disc0:/sce_lbn0x<sector>_size0x<size>"; keep
-    the size digits (after the last 'x') in NAME: the movie's key (sizes are unique but for the i165e00x clips);
+    the sector digits (after the first 'x', up to '_') in NAME: the movie's key (sizes are not unique: kw64/kw65,
+    i165e001..007);
   - the decode step (at 0x55808, after a good sceMpegAvcDecode): if a line of this movie is due at the displayed
     frame count 0x1c5558, write its pixels into the decoded frame [0x1c5544] (VRAM, 8888, 512 px stride),
     centred, 12 px above the bottom.
@@ -118,7 +121,6 @@ LOOP:
   lhu t4, 12(s4)
   lhu t5, 14(s4)
   lw t6, 16(s4)
-  addu t6, t6, s0
   addiu t0, zero, 480
   subu t0, t0, t4
   srl t0, t0, 1
@@ -129,7 +131,9 @@ LOOP:
   sll t1, t1, 2
   addu s5, s3, t1
   move t2, t5
+  beqz t6, FILL
   move v1, zero
+  addu t6, t6, s0
 ROW:
   move t3, s5
   move t8, t4
@@ -168,6 +172,22 @@ RR:
 NEXT:
   b LOOP
   addiu s4, s4, 20
+FILL:
+  addiu t2, t2, {bottom}
+FR:
+  move t3, s5
+  move t8, t4
+FC:
+  sw s6, 0(t3)
+  addiu t8, t8, -1
+  bnez t8, FC
+  addiu t3, t3, 4
+  addiu s5, s5, 2048
+  addiu t2, t2, -1
+  bnez t2, FR
+  nop
+  b LOOP
+  addiu s4, s4, 20
 OPEN:
   sw zero, 0(s1)
   sw zero, 4(s1)
@@ -179,14 +199,16 @@ SCAN:
   addiu t3, zero, 0x78
   bne t2, t3, SCAN
   addiu t1, t1, 1
-  b SCAN
   move t0, t1
 COPY:
   move t3, s1
   addiu t4, zero, 8
+  addiu t5, zero, 0x5f
 CL:
   lbu t2, 0(t0)
   beqz t2, OD
+  nop
+  beq t2, t5, OD
   nop
   sb t2, 0(t3)
   addiu t0, t0, 1
@@ -225,22 +247,26 @@ def load(path=TSV):
         return []
     with open(path, encoding='utf-8', newline='') as f:
         rows = [r for r in csv.reader(f, delimiter='\t') if r and not r[0].startswith('#')]
-    return [(m, round(_secs(a) * FPS), round(_secs(b) * FPS), en) for m, a, b, en in rows]
+    return [(m, round(_secs(a) * FPS), round(_secs(b) * FPS), en.replace('\\n', '\n'),
+             int(box[0][4:]) if box else None) for m, a, b, en, *box in rows]
 
 
 def render(text, f):
-    """(w, h, 2-bit pixels, 4 a byte low bits first, rows byte-aligned): 0 clear, 1 black outline, 2 white."""
-    w = vwf.width(text.encode('ascii'), f) + 2
-    h = 18
+    """(w, h, 2-bit pixels, 4 a byte low bits first, rows byte-aligned): 0 clear, 1 black outline, 2 white.
+    "\\n" splits rows, each centred."""
+    rows = [r.encode('ascii') for r in text.split('\n')]
+    w = max(vwf.width(r, f) for r in rows) + 2
+    h = 18 * len(rows)
     ink = [[0] * w for _ in range(h)]
-    x = 1
-    for c in text.encode('ascii'):
-        g = f[(c - 0x20) * 16:(c - 0x20) * 16 + 16]
-        for y in range(16):
-            for b in range(8):
-                if g[y] & (0x80 >> b):
-                    ink[y + 1][x + b] = 2
-        x += f[vwf.WIDTHS + c - 0x20]
+    for r, row in enumerate(rows):
+        x = 1 + (w - 2 - vwf.width(row, f)) // 2
+        for c in row:
+            g = f[(c - 0x20) * 16:(c - 0x20) * 16 + 16]
+            for y in range(16):
+                for b in range(8):
+                    if g[y] & (0x80 >> b):
+                        ink[18 * r + y + 1][x + b] = 2
+            x += f[vwf.WIDTHS + c - 0x20]
     for y in range(h):
         for x in range(w):
             if ink[y][x] != 2 and any(ink[yy][xx] == 2 for yy in (y - 1, y, y + 1) for xx in (x - 1, x, x + 1)
@@ -254,10 +280,10 @@ def render(text, f):
 
 
 def keys(iso):
-    """{movie: key}: the file size in lowercase hex, as the game's open path spells it."""
+    """{movie: key}: the file's sector in lowercase hex, as the game's open path spells it."""
     import iso9660
     with open(iso, 'rb') as f:
-        return {os.path.basename(p)[:-4]: '%x' % ln for p, _, ln, _ in iso9660.listing(f) if p.endswith('.pmf')}
+        return {os.path.basename(p)[:-4]: '%x' % lba for p, lba, _, _ in iso9660.listing(f) if p.endswith('.pmf')}
 
 
 def apply(boot, orig, iso, path=TSV):
@@ -269,9 +295,8 @@ def apply(boot, orig, iso, path=TSV):
     if not subs:
         return bytes(boot)
     key = keys(iso)
-    for m in {s[0] for s in subs}:
-        assert list(key.values()).count(key[m]) == 1, 'moviesubs: %s has the same size as another movie' % m
-    subs = [(key[m], a, b, en) for m, a, b, en in subs]
+    assert len(set(key.values())) == len(key), 'moviesubs: two movies share a sector'
+    subs = [(key[m], a, b, en, box) for m, a, b, en, box in subs]
     rel = relocs.relocs(bytes(boot))
     for off in list(HOOKS) + list(range(*CAVE, 4)):
         assert off not in rel, 'moviesubs: relocated word at %x' % off
@@ -282,15 +307,20 @@ def apply(boot, orig, iso, path=TSV):
     base = (memsz + 15) & ~15                  # blob vaddr: past .bss
     name_at, entry = base, base + 8
     probe = mips.asm(ROUTINE.format(**{k: '0' for k in (
-        'e1_hi e1_lo name_hi name_lo frame_hi frame_lo buf_hi buf_lo table_hi table_lo y_base'.split())}), entry)
+        'e1_hi e1_lo name_hi name_lo frame_hi frame_lo buf_hi buf_lo table_hi table_lo y_base bottom'.split())}),
+        entry)
     table = (entry + len(probe) + 3) & ~3
-    bmp_at = table + 20 * len(subs) + 4
+    bmp_at = table + 20 * (len(subs) + sum(s[4] is not None for s in subs)) + 4
     rows, bmps = bytearray(), bytearray()
-    for movie, a, b, en in subs:
+    for movie, a, b, en, box in subs:
         assert len(movie) <= 8 and a < b, (movie, a, b)
         w, h, px = render(en, f)
         assert w <= 480, 'moviesubs: %r is %d px wide (max 480)' % (en, w)
-        rows += movie.encode('ascii').ljust(8, b'\0') + struct.pack('<4HI', a, b, w, h, bmp_at + len(bmps))
+        name = movie.encode('ascii').ljust(8, b'\0')
+        if box is not None:  # a black box from y=box to the bottom, under the line: hides text burnt into the video
+            assert 272 - BOTTOM - h >= box >= 0, (en, box)
+            rows += name + struct.pack('<4HI', a, b, min(480, max(w + 16, 400)), 272 - BOTTOM - box, 0)
+        rows += name + struct.pack('<4HI', a, b, w, h, bmp_at + len(bmps))
         bmps += px
     rows += bytes(4)
     e1 = entry + 4 * (ROUTINE.split('E1:')[0].count('\n  '))
@@ -298,6 +328,7 @@ def apply(boot, orig, iso, path=TSV):
     for n, v in (('e1', e1), ('name', name_at), ('frame', FRAME_NO), ('buf', FRAME_BUF), ('table', table)):
         k[n + '_hi'], k[n + '_lo'] = _hl(v)
     k['y_base'] = str(272 - BOTTOM)
+    k['bottom'] = str(BOTTOM)
     code = mips.asm(ROUTINE.format(**k), entry)
     assert len(code) == len(probe)
     blob = bytearray(bmp_at - base) + bmps

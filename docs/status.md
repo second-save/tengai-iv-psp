@@ -278,6 +278,22 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    (whisper only; e.g. 2471-2473 Zengo, 2531-2538 Ace/others are guesses); the song after S217 (1864, timed lines),
    songs 2879/2881/2885; unclear clips 2535, 2887, 2985, enemy calls 2669-2697; the picture-book girl 1525-1592 vs
    her S text; not tested in PPSSPP's hardware renderer (headless is software); field/menu after a line unseen.
+   **Session 15** (user: "keep going with the songs and picture-book girl; the video that blocked progression is not
+   subtitled; all videos need to be subtitled"):
+   - Picture-book girl: nothing to add, every voice-only clip of hers is on-screen text (area_14 S174-S217, E13/E19).
+   - Songs subtitled with whisper segment times: TV Man's "It's All Dark, Ma!" (1864, after S217), Candy's song
+     (2880), the chocolate "fat" song (2881). On screen already: anthem 2879 (area_03 S145-S149), TV song 2883 (area_10
+     S193-S198), Chief Bull 2878 (S237, removed), un-deux-trois chant 2885 (S85-S86).
+   - Movies (`script/moviesubs.tsv`): g0002 (Red Bear's "born alone, die alone", the Ice Palace movie) + story
+     movies g0004 g0006 g0007 g0016 g0017 g0022 g0024 g0025 g0026 g0027 g0028 g0030 g0031, the opening lyrics g0032
+     and the ending legend ep_the_end (boxed over the burnt-in Japanese), art cut-ins i*/kw* (call-out names, the
+     weekday missiles i165e001..007). moviesubs: sector key, multi-row lines, `box=Y`.
+   - **Open**: listen-check every movie line (whisper only; most uncertain: g0016 "Come in!", g0017, g0025, g0030
+     "We did it!", g0004 "primeval wonder"); no speech found / unclear: g0003 g0013 (robot song, lyrics garbled) g0015
+     ("か、カレン"?) g0020 g0031 end, kw69 kw90 kw91 i177e001; music only: g0000 g0008-g0011 g0014 g0018 g0029 g0033
+     kw50 i159 i161 i185* i200. Opening staff credits (Japanese, burnt in, various places) stay. Art cut-ins: if the
+     game also plays the voice clip, its voice subtitle and the movie line would overlap (not seen).
+     Workdir: `work/movies/v2` (VAD), `v3` (no VAD, best), `v4` (low VAD); `work/voice/v2` (songs).
 Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,
 zodiac, 御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
 3. See the stock-market ticker (Smith, area 5 S293-S300) and the minigame art (sumo, robo, lottery, market legend,

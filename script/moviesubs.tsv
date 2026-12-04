@@ -2,3 +2,143 @@
 # g0001 = NEW GAME opening (Alaska). Heard (whisper, over music): 諦めるな！ 死んでも！ / レッドベアー！ - confirm by ear
 g0001	54.8	57.4	Never give up! Even if it kills you!
 g0001	57.4	59.6	Red Bear!
+# g0002 = Red Bear's past (Ice Palace, before the Blizzard fight). Red Bear: 人は孤独に生まれ、孤独に死ぬ (Scar Wolf quotes it, area_02 S128)
+g0002	15.6	20.6	We are born alone, and we die alone.
+# Story movies. Heard by whisper (two passes), corrected by context; times = whisper segments: listen-check.
+# g0004 = MANTO (old-film parody, hero song)
+g0004	12.0	16.0	Now that primeval wonder will save this land!
+g0004	16.0	20.5	The man of love, guts and hard work!
+g0004	22.0	24.0	Who is he?
+g0004	24.0	26.5	It's me!
+g0004	28.0	30.5	The great me!
+# g0006 = Raijin and Yumemi meet again
+g0006	16.0	19.0	Raijin! Is it really you, Raijin?!
+g0006	19.0	21.0	You've gotten big, Yumemi!
+g0006	21.0	23.0	Raijin!
+g0006	23.0	26.0	Come on, I'm not a kid anymore!
+g0006	26.0	28.0	Hmph.
+# g0007 = MANTO II
+g0007	16.0	20.0	Help! Manto!
+# g0016 = the Skull Plan fires on Tombstone (Houston base)
+g0016	0.0	3.5	This is awful... This is too awful!
+g0016	5.0	7.5	Houston here! Report the experiment's results!
+g0016	8.0	12.5	A complete success! Tombstone has been wiped out!
+g0016	19.0	22.5	Excellent! We'll report to Lord Karube at once!
+g0016	27.0	30.0	Malfunction in the main control unit!
+g0016	30.0	33.0	Houston here! The experiment has failed!
+g0016	33.0	36.0	Houston here! Come in! Come in!
+# g0017
+g0017	0.5	5.0	Mr. President! I need to speak with you!
+# g0022 = Yumemi's dream: her brother
+g0022	0.0	5.0	Ngh... it hurts... Yumemi...
+g0022	5.0	6.5	Where are you, big brother?
+g0022	6.5	10.0	I want to see you...
+g0022	10.0	14.0	I'm right here! Look this way, big brother!
+g0022	14.0	20.0	Yumemi... Yumemi... I missed you...
+# g0024 = Gone with the Fire (Cinema Illusion parody)
+g0024	27.0	29.5	Scarlett, dance with me next, won't you?
+g0024	29.5	31.0	No, with me!
+g0024	31.0	37.0	Oh my, what a dilemma. They're both so handsome...
+g0024	55.0	59.5	I won't lose! I swear it by the dark god!
+g0024	59.5	61.5	V for victory!
+# g0025 = the hard-working girl and the bat
+g0025	14.5	18.0	Working without rest from morning till night...
+g0025	18.0	22.0	Will happiness ever come to someone like me?
+g0025	22.0	24.0	Mr. Bat...
+g0025	28.0	32.5	Darkness! The darkness that will save us has come!
+g0025	38.0	40.0	Wow!
+# g0026 = Yumemi's dream: her brother, Sanetomo, Delacroix
+g0026	0.0	4.0	Big brother! Big brother! Where are you?!
+g0026	4.0	7.0	Yumemi, over here!
+g0026	7.0	12.0	Come... Come on, Yumemi.
+g0026	12.0	14.0	We've been chosen.
+g0026	14.0	18.0	We're going to be reborn,
+g0026	18.0	21.0	breaking out of the tiny shell called "human."
+g0026	21.0	24.0	What do you mean, big brother?
+g0026	24.0	28.5	I'll be waiting... for that day to come.
+g0026	30.0	35.0	How do you do. I am Sanetomo,
+g0026	35.0	38.0	the guide of your soul.
+g0026	38.0	41.0	Please, tell me... What about my brother?
+g0026	41.0	43.0	You will understand in time.
+g0026	43.0	49.5	But before that, you too must make a pact with us.
+g0026	60.0	62.0	It's no use.
+g0026	62.0	68.0	Those who bear the brand cannot escape us.
+g0026	68.0	72.0	The promised time draws near.
+g0026	72.0	77.0	Delacroix, I leave the rest to you.
+g0026	77.0	79.5	Leave it to me, Sanetomo.
+# g0027 = Yumemi's dream
+g0027	0.0	3.0	You must unite your hearts.
+g0027	3.0	8.0	The wish to save someone is what saves them.
+g0027	8.0	11.0	But how...?
+g0027	11.0	13.5	Yumemi!
+# g0028 = Yumemi's dream (repeat of g0026's question); silent after 21 s
+g0028	0.0	2.0	Please, tell me... What about my brother?
+g0028	2.0	4.0	You will understand in time.
+g0028	4.0	11.0	But before that, you too must make a pact with us.
+# g0030 = victory, New York
+g0030	11.0	12.0	We did it!
+g0030	12.0	15.0	We saved America!
+g0030	15.0	17.0	No, it took everyone's strength!
+g0030	17.0	23.0	Everything that lives on this land: humans, animals,\nthe Fire Clan, every living thing...
+g0030	23.0	28.0	The pulse of every life barely saved this world!
+g0030	28.0	32.0	Indeed! All kinds of lives joined together,\nand so we won!
+g0030	32.0	38.0	Right! We'll rise above our conflicts,\nand someday a new world will come!
+g0030	38.0	40.0	Yes!
+# g0031
+g0031	6.0	8.5	Yumemi! Yumemi!
+# g0032 = title opening: lyrics burnt into the video, boxed over (times read off the frames). Staff credits stay.
+g0032	15.0	29.5	Just chant the magic spell, and you'll know right away	box=242
+g0032	29.6	36.4	Towns we've never seen, towns we're yet to visit	box=242
+g0032	36.4	46.8	People we've never met, people we're yet to meet	box=242
+g0032	46.8	53.7	With every adventure, another dream shines	box=242
+g0032	53.7	61.0	And dreams are there to make come true	box=242
+g0032	61.0	68.2	The morning you set out, come on, lift your head	box=242
+g0032	68.2	75.9	Keep looking down, and you'll never see the sky	box=242
+g0032	79.4	86.6	Blow your sorrow away with your tears	box=242
+g0032	86.6	95.5	Let's build a rainbow of smiles	box=242
+g0032	95.5	100.5	A tomorrow that's different from today	box=242
+g0032	100.5	108.7	let's carve it out ourselves	box=242
+# Art cut-ins: the call-out (names as the battle shows them, script/boot.csv)
+i142e001	0.5	4.0	Fool Art in USA!
+i158e301	0.5	4.0	X Blizzard!
+i162e001	0.4	3.8	Meat Press!
+i163e001	0.5	3.5	Death Petals!
+i164e001	0.2	3.9	Hellfire!
+i165e001	0.2	5.9	Missile of the Day: Monday!
+i165e002	0.2	5.9	Missile of the Day: Tuesday!
+i165e003	0.2	5.9	Missile of the Day: Wednesday!
+i165e004	0.2	5.9	Missile of the Day: Thursday!
+i165e005	0.2	5.9	Missile of the Day: Friday!
+i165e006	0.2	5.9	Missile of the Day: Saturday!
+i165e007	0.2	5.9	Missile of the Day: Sunday!
+i172e001	0.5	4.0	Big Bang!
+i174e001	0.2	2.9	News Flash!
+i175e001	0.2	2.5	Night of the Muse!
+i176e001	0.5	4.0	Beast Summon!
+kw16	0.2	2.2	White Hawk Dance!
+kw25	0.2	1.5	Rodeo!
+kw38	0.5	3.2	Second Seal!
+kw39	0.5	2.6	Third Seal!
+kw40	0.5	2.2	Fourth Seal!
+kw42	0.5	3.6	Sixth Seal!
+kw59	0.2	2.5	Hunters of Love!
+kw60	0.2	1.6	The Getaway!
+kw61	0.2	1.4	Red Sun!
+kw62	0.2	1.6	Stargate!
+kw63	0.2	1.6	Gone with the Wind!
+kw64	0.2	2.0	Butch & Sundance!
+kw65	0.2	2.5	Beauty & the Beast!
+kw66	0.2	2.4	Bonnie and Clyde!
+kw67	0.2	2.0	The Shining!
+kw68	0.5	2.5	East of Eden!
+# ep_the_end = the legend after the credits: Japanese burnt into the video (= area_12 S136-S146), boxed over
+ep_the_end	0.5	1.8	The Fourth Apocalypse...	box=200
+ep_the_end	3.8	13.2	Long ago, in the heavens, there was a paradise called\nEden. And there was a clan that guarded it.	box=186
+ep_the_end	15.2	23.8	In those days, the earth was wrapped in darkness.\nA race called the Chaos lived there.	box=186
+ep_the_end	25.6	36.6	Pitying the Chaos, who had no eyes, no nose, no\nmouth, the clan stole the Fire of Eden from paradise\nand sent it down to earth.	box=186
+ep_the_end	38.4	51.2	The Fire of Eden lit the darkness with its dazzling\nlight. The Chaos whose hearts it opened\nbecame humans.	box=186
+ep_the_end	53.0	66.4	But the fire also held an evil power of destruction.\nThe Chaos whose hearts it twisted became demons.	box=186
+ep_the_end	68.2	77.4	For stealing the Fire of Eden, the clan was cast out\nof paradise, and came to be called the Fire Clan.	box=186
+ep_the_end	83.5	85.7	Far away from Eden...	box=200
+ep_the_end	87.7	91.9	to build a true paradise on this earth...	box=196
+ep_the_end	93.5	96.9	the clan fights on...	box=200

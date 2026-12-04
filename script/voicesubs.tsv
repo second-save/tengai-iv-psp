@@ -1,5 +1,5 @@
 # clip	start	end	English	Japanese heard   (tools/voicesubs.py; voice.bin clip; seconds from the clip start, end "-" = clip end; \n = 2nd row)
-# Whisper transcripts, corrected by name/context; not yet checked by ear. Not subtitled yet: grunts and single kana, songs (1864, 2879, 2881, 2885), unclear clips (2535, 2887, 2985, enemy calls 2669-2697).
+# Whisper transcripts, corrected by name/context; not yet checked by ear. Song times = whisper segments. Not subtitled: grunts and single kana; clips whose words are on screen (Eden 2285-2295, Atlanta news/ad 1862-1863, anthem 2879 = area_03 S145-S149, TV song 2883 = area_10 S193-S198, Chief Bull 2878 = area_03 S237, the picture-book girl 1525-1592 = area_14 S174-S217/E13/E19, un-deux-trois chant 2885 = S85-S86); unclear clips (2535, 2887, 2985, enemy calls 2669-2697).
 2007	0	-	Dad told me to give you this.\nHe said you'd have to figure out how to use it.	お父さんがこれ渡すようにって　使い方は自分で考えてくれって
 2008	0	-	Well, see you!	それじゃあ、またね！
 2013	0	-	The battle's about to begin! Don't touch that dial!	さあバトルが始まるよ！チャンネルはそのまま！
@@ -146,7 +146,7 @@
 2612	0	-	Bonnie and Clyde!	俺達に明日はない
 2613	0	-	The Shining!	シャイニング
 2629	0	-	Diamond Dust!	ダイヤモンドダスト
-2630	0	-	X-Blizzard!	Ｘブリザード
+2630	0	-	X Blizzard!	Ｘブリザード
 2631	0	-	Fire Love!	ファイヤーラブ
 2632	0	-	Fire Love!	ファイヤーラブ
 2633	0	-	Endless Love!	エンドレスラブ
@@ -205,7 +205,40 @@
 2844	0	-	Jackpot!	大当たりー！
 2845	0	-	Jackpot!	大当たり！
 2861	0	-	As you wish.	仰せのままに
-2878	0	-	It okay, not scary. Animals, friends.\nYou friend. We no lie. You friend, you friend.	大丈夫　怖くない　動物友達　お前友達　私たち嘘つかない　お前友達
+# TV Man's song (Atlanta radio, after area_10 S217; the intro 0-14 s is S215-S217 on screen)
+1864	19.0	25.0	People go through life\nwith their hearts full of scars.	人は心にたくさんの傷をつくって生きてゆくもの
+1864	26.4	31.1	But you know, Ma... I get it, I do...	でもね　おっかさん　わかっちゃいるけど
+1864	31.1	38.6	I get it, but some nights\nI just want to cry.	わかっちゃいるけど　泣きたい夜もあるんです
+1864	55.7	69.0	It's been a while, dear.\nYou haven't changed at all.	久しぶりね　あなた　変わってないのね
+1864	69.0	82.4	Just the two of us, back where we used to be,\nlistening to our old records...	思い出の場所で二人　懐かしいレコード聴きながら
+1864	82.4	95.4	The same words, the same ways,\nthe same kindness...	同じ言葉　同じしぐさ　同じ優しさ
+1864	95.4	108.4	Oh, you never change, do you, dear.	ああ　変わらないのね　あなた
+1864	112.4	125.4	The same words, the same ways,\nthe same kindness...	同じ言葉　同じしぐさ　同じ優しさ
+1864	125.4	138.4	Oh, you never change, do you, dear.	ああ　変わらないのね　あなた
+1864	141.4	148.5	What heals a sad heart\nis the darkness that covers all.	悲しい心を癒すのは　全てを覆う暗黒の闇
+1864	148.5	153.7	That's right, Ma! That's right, Ma!	そうよ　おっかさん　そうよ　おっかさん
+1864	153.7	160.0	The darkness from before I was born.	あたしが生まれる前の闇
+# Candy's song (idol singer, Montana)
+2880	26.0	34.4	The taste Adam and Eve\nhave only just discovered...	アダムとイヴが今初めて知った味
+2880	34.4	43.2	I'll melt your body away.	あなたの身体　溶かしてあげる
+2880	43.2	49.0	Since every day's so ordinary,	平凡な毎日だから
+2880	49.0	54.7	just a little pinch of spice...	ほんの少しスパイス (heard: 若干スイカスパイス)
+2880	54.7	59.4	It fills your whole mouth,\nthe forbidden taste...	お口いっぱい広がる　禁断の味
+2880	59.4	63.4	My candy!	あたしのキャンディー
+2880	63.4	69.4	Burn up all the dirty stuff, and it's OK!	汚いもの燃やしちゃえばOK
+2880	69.4	74.4	Forget all the bad stuff, and it's OK!	嫌なことは忘れちゃえばOK
+2880	74.4	83.4	'Cause rules like those\nare rules for slaves.	だからこのルールは　奴隷のルール
+2880	83.4	89.5	So take it back:\nthe law of the beast!	だから取り戻してよ　獣のルール
+# the chocolate song (fat)
+2881	14.0	21.3	Come now, eat up. Sweet chocolate...	さあ　おたべ　甘いチョコレート
+2881	21.3	27.5	Every bite makes you fatter,	ひとくちごとに　デブになる
+2881	27.5	33.7	every bite brings you closer to God!	ひとくちごとに　神に近くなる
+2881	35.5	45.3	Fat! That's the ultimate body! Fat!	デブ　それこそ　究極の肉体　デブ
+2881	46.8	56.1	Beautiful and strong,\na perfectly round figure!	美しく　強い　球の体型
+2881	62.4	73.9	Layer on layer of fat!\nDrown in my rippling chest!	重なる脂肪は…　波打つ胸で溺れなさい
+2881	73.9	92.9	Store up your happiness, more and more!\nBecome a slave to your appetite, more!	あなた　幸せを蓄えてもっと　食欲の奴隷になってもっと
+2881	92.9	102.9	Thin Socrates may starve to death,\nbut look: the fat pig survives!	痩せたソクラテスが餓死しても　ほら太った豚が生き残る
+2881	102.9	114.5	Caviar, truffles, foie gras, wine and fat!\nEat more of the good stuff!	キャビア　トリュフ　フォアグラ　ワイン＆デブ　おいしいものをもっと食べなさい
 2910	0	-	Thunder Wave!	雷鳴波
 2912	0	-	Thunder Wave!	雷鳴波
 2913	0	-	Thunder King Wave!	雷王波
@@ -254,7 +287,7 @@
 2986	0	-	Bonnie and Clyde!	俺達に明日はない
 2987	0	-	The Shining!	シャイニング
 2989	0	-	Diamond Dust!	ダイヤモンドダスト
-2990	0	-	X-Blizzard!	Ｘブリザード
+2990	0	-	X Blizzard!	Ｘブリザード
 2991	0	-	Fire Love!	ファイヤーラブ
 2992	0	-	Endless Love!	エンドレスラブ
 2994	0	-	Silver Screen!	シルバースクリーン
