@@ -16,6 +16,13 @@ B11e0ac,ぐげごばー,Gubbagob
 B11e0b8,ぬぺぬぺっ,Squishy
 B11e0c4,はぐはぐっ,Nomnom
 B11e0f0,（未登録）,(Not set)
+B11e10c,日,Sun
+B11e110,月,Mon
+B11e114,火,Tue
+B11e118,水,Wed
+B11e11c,木,Thu
+B11e120,金,Fri
+B11e124,土,Sat
 B11e52c,%sに　かかっていた{x0D}毒の効果が　消えました。,The poison on %s{x0D}has worn off.
 B11e558,%sに　かかっていた{x0D}酸の効果が　消えました。,The acid on %s{x0D}has worn off.
 B11e584,%sの風邪が　治りました。,%s's cold is cured.
@@ -428,12 +435,18 @@ B1217c0,闇の壁をも切り裂く剣,Cuts even the wall of darkness
 B1217d8,愛妻弁当,Loving Lunch
 B1217e4,禅剛の妻の愛情が詰まっている弁当,Lunch full of Zengo's wife's love
 B121efc,毛皮,Fur
+B121f04,牙,Fang
 B121f08,クリスタル,Crystal
+B121f14,種,Seed
 B121f18,ルビー,Ruby
 B121f20,時計,Clock
+B121f28,羽,Feather
+B121f2c,歯,Tooth
 B121f30,真珠,Pearl
+B121f38,胆,Gall
 B121f3c,サファイア,Sapphire
 B121f48,パラライト,Paralite
+B121f54,骨,Bone
 B121f58,歯車,Gear
 B121f60,黒メノウ,Onyx
 B121f6c,アクアマリン,Aquamarine
@@ -680,8 +693,11 @@ B123568,梅こけし,Plum Kokeshi
 B123574,敵１体を倒す,Defeats one foe
 B123584,怪獣,Kaiju
 B12358c,ゴジラ、全体攻撃,A giant monster hits all
+B1235a0,塔,Tower
 B1235a4,東京タワー、相手の素早さＵＰ,Tokyo Tower: foe speed up
+B1235c4,祭,Festival
 B1235c8,みこし、攻撃１ターン休み,Mikoshi: skip one attack turn
+B1235e4,雪,Snow
 B1235e8,雪だるま、戦闘中、攻撃力２５％低下,Snowman: attack -25％ in battle
 B123dc0,雷神たち,Raijin's party
 B123dcc,雷神,Raijin
@@ -1183,12 +1199,18 @@ B15a3a8,%sの攻撃で%dのダメージを受けた,%s's attack did %d damage
 B15a3c8,%sは祭り気分でのんきに寝ている,%s is napping in a festive mood
 B15a3e8,特に弱点はないようだ,"No particular weakness, it seems"
 B15a4ec,　　　　毛皮√,                  Fur√
+B15a4fc,　　　　　牙√,                Fang√
 B15a50c,　クリスタル√,            Crystal√
+B15a51c,　　　　　種√,                Seed√
 B15a52c,　　　ルビー√,                Ruby√
 B15a53c,　　　　時計√,               Clock√
+B15a54c,　　　　　羽√,           Feather√
+B15a55c,　　　　　歯√,              Tooth√
 B15a56c,　　　　真珠√,                Pearl√
+B15a57c,　　　　　胆√,                   Gall√
 B15a58c,　サファイア√,          Sapphire√
 B15a59c,　パラライト√,            Paralite√
+B15a5ac,　　　　　骨√,                Bone√
 B15a5bc,　　　　歯車√,                Gear√
 B15a5cc,　　黒メノウ√,                Onyx√
 B15a5dc,アクアマリン√,      Aquamarine√
@@ -1197,6 +1219,14 @@ B15a5fc,ダイヤモンド√,           Diamond√
 B15a60c,　　　マン桃√,       Man Peach√
 B15a61c,　　アンバー√,              Amber√
 B15a6d0,なし,None
+B15a6d8,火,Fire
+B15a6dc,光,Light
+B15a6e0,雷,Thunder
+B15a6e4,水,Water
+B15a6e8,風,Wind
+B15a6ec,地,Earth
+B15a6f0,闇,Dark
+B15a6f4,打,Hit
 B15a71c,フレアフォックス,Flare Fox
 B15a730,テイルズ,Tails
 B15a73c,ビックフット,Bigfoot

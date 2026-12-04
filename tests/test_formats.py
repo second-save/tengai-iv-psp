@@ -77,7 +77,7 @@ class Formats(unittest.TestCase):
         self.assertEqual(set(repl), {build.SYSDIR + 'BOOT.BIN', build.SYSDIR + 'EBOOT.BIN'})
         diff = [i for i, (a, b) in enumerate(zip(files['BOOT.BIN'], repl[build.SYSDIR + 'BOOT.BIN'])) if a != b]
         vwf_ranges = build.vwf.ranges()
-        self.assertTrue(all((i - build.CODE) // 4 * 4 in build.BOOT_PATCHES
+        self.assertTrue(all((i - build.CODE) // 4 * 4 in build.BOOT_PATCHES or build.SAVE_BLOCK[0] <= i < build.SAVE_BLOCK[1]
                             or any(a <= i - build.CODE < b for a, b in vwf_ranges) for i in diff))
 
     def test_movie_subs(self):

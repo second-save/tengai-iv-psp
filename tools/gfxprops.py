@@ -112,6 +112,17 @@ def lottery(im, f):
         ts.text_image(0, 0, text, 'sans-b', fill=c, tracking=1, spacing=-3, canvas=im, box=(x0 + 1, y0, w - 2, h))
 
 
+def torai(im, f):
+    """Torai's intro card: the yellow plaque 都来 (his name, two big black kanji) -> TORAI stacked the same way."""
+    from collections import Counter
+    yellow = lambda c: c[0] > 200 and c[1] > 200 and c[2] < 120
+    for y in range(40, 233):  # flat along a row inside its 2 px rim, shaded top to bottom: commonest yellow per row
+        ref = Counter(c for x in range(95, 191) for c in [im.getpixel((x, y))] if yellow(c)).most_common(1)[0][0]
+        im.paste(ref, (97, y, 189, y + 1))
+    for i, c in enumerate('TORAI'):
+        fit_ink(im, (100, 45 + 37 * i, 86, 36), c, 'impact', (7, 7, 7, 255), width=0, stretch=2.6)
+
+
 def fit_ink(im, box, text, font_name, fill, line=None, width=2, stretch=1.0, spacing=0):
     """Draw text so its ink fills box (x, y, w, h) as far as the aspect allows (stretch > 1 lets it widen), centred,
     with an outline `width` px wide in `line` added after scaling."""
@@ -322,7 +333,7 @@ def face_header(lines, rects):
 
 # (file, section, entry) -> drawing function(im, font)
 DRAW = {('area_01.bin', 8, 14): caption('1893   New Orleans, Louisiana'), ('area_02.bin', 8, 7): caption('1899   Alaska'),
-        ('area_03.bin', 151, 0): bath,
+        ('area_02.bin', 95, 6): torai, ('area_03.bin', 151, 0): bath,
         ('area_04.bin', 108, 0): lottery, ('area_04.bin', 108, 1): lottery,
         **{('sumou.bin', 0, e + 10): sumo(s) for e, s in enumerate(['FIGHT!', 'STILL IN!!', 'WIN', 'LOSE',
                                                                     'THIS BOUT'])},

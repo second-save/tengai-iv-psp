@@ -101,7 +101,12 @@ BOOT = 'boot.bin'
 BOOT_UNRESOLVED = (0x5ad3c, 0x6d1fc, 0x6dcd8, 0x6dd20, 0x6dd64, 0x6e2b0)
 BOOT_KEEP = (0x105af0, 0x123da8, 0x149090, 0x149098, 0x1490a8, 0x1490b4, 0x14ac58, 0x14ac80)
 BOOT_FALSE_LO = (0x5c73c, 0x5c744, 0x60c40, 0x60c48)
-BOOT_OPTS = dict(unresolved_ok=BOOT_UNRESOLVED, keep=BOOT_KEEP, false_lo=BOOT_FALSE_LO)
+# BOOT_SHORT: one-character strings (prxtext.strings `short`): weekdays, loot names 牙 種 羽 歯 胆 骨 and their sell-list
+# entries (full-width spaces + name + √), the 塔 / 祭 / 雪 items, the element names after なし (weakness display).
+BOOT_SHORT = (tuple(range(0x11e10c, 0x11e128, 4)) + (0x121f04, 0x121f14, 0x121f28, 0x121f2c, 0x121f38, 0x121f54)
+              + (0x1235a0, 0x1235c4, 0x1235e4) + (0x15a4fc, 0x15a51c, 0x15a54c, 0x15a55c, 0x15a57c, 0x15a5ac)
+              + tuple(range(0x15a6d8, 0x15a6f8, 4)))
+BOOT_OPTS = dict(unresolved_ok=BOOT_UNRESOLVED, keep=BOOT_KEEP, false_lo=BOOT_FALSE_LO, short=BOOT_SHORT)
 
 
 def boot_rows(boot):

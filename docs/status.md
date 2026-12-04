@@ -244,6 +244,23 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     g0006/7/13/16/22/24/25/27/28/30/31/32 and the short i*/kw* clips. Identical-size clips (i165e001..007) can't be
     told apart by the size key.
 
+- 2026-12-04 (session 13): user playtest report (Alaska, screenshots + PPSSPP save zip `tengai4_en.psp.sav`,
+  unpacked in `work/usersav/`; load route: title, circle = CONTINUE, down x4 = newest slot, circle x3).
+  - **One-character strings** were never extracted (`prxtext._is_text` wants 2 Japanese chars): loot 牙 種 羽 歯 胆 骨
+    (Fang Seed Feather Tooth Gall Bone) and their sell-list `√` entries, weekdays, items 塔 祭 雪, element names
+    火 光 雷 水 風 地 闇 打. Hand-checked list `script.BOOT_SHORT` (prxtext `short=`); 30 rows added to boot.csv.
+    Seen: LOOT list "Fang".
+  - **Save screen** (system dialog) text is UTF-8 in BOOT file 0x151054..0x151330 (title, 15 chapter areas,
+    "<name> Level", play time, full-width digits): `build.SAVE_TEXT`, overwritten in place. Old saves keep their
+    Japanese details until saved again. Not yet seen in the dialog.
+  - Status screen "NEXTEXP" (game's own English, onmem 03_03) -> "NEXT LV" from the texture's own letters
+    (`gfxmenu.texture_03`). Seen. Torai's intro card `area_02_095_06` 都来 plaque -> TORAI (`gfxprops.torai`).
+  - **Black screen after Seiya's line in the Ice Palace (scene 50, E202.11): not reproduced.** From the user's own
+    save, headless (interpreter and `-j` JIT) plays movie `g0002.pmf` (25 s, Blizzard's flashback, identical to the
+    JP file, same sector) and goes on to the Blizzard battle; the JP ISO does the same. The subtitle hooks only
+    record the name there. States: `work/states/user_s4*.ppst` (pre-boss room), `user_movie.ppst` (in the movie).
+    Asked the user: how long they waited, audio, fast-forward, PPSSPP settings; and to try the JP ISO there.
+
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,
    add rows to `script/moviesubs.tsv`. One line per subtitle, <= 480 px.

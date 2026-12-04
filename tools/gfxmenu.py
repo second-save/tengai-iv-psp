@@ -359,6 +359,11 @@ def texture_03(im, f):
         fill_rows(im, 262, y0 + 3, 62, 16)
         for x, y in centre(caps_pts(0, 0, s), 248, y0, 84, 22):
             im.putpixel((x, y), INK)
+    # the game's own "NEXTEXP" label (10 px letter cells from x 337; LEVEL 32 rows above) -> "NEXT LV" (user ruling)
+    cell = lambda x, y: im.crop((x, y, x + 10, y + 13))
+    blank_, l_, v_ = cell(407, 96), cell(337, 64), cell(357, 64)
+    for x, c in ((377, blank_), (387, blank_), (397, blank_), (382, l_), (392, v_)):  # half-cell word gap
+        im.paste(c, (x, 96))
 
 
 def texture_logo(im, f):

@@ -42,6 +42,28 @@ BOOT_PATCHES = {0x197b8: (0x24052520, 0x3405a200), 0x19864: (0x24030040, 0x34030
                 0x186094: (0x40814081, 0x20202020), 0x186098: (0x40814081, 0x20202020),
                 0x18609c: (0x00004081, 0x00002020)}
 CODE = 0x54  # BOOT.BIN file offset of code offset 0
+# Save screen (PSP system dialog) text: UTF-8 strings in BOOT file 0x151054..0x151330, read through pointer tables,
+# so they are overwritten in place (English is shorter). Title, the area per chapter, "<name> Level", play time.
+SAVE_BLOCK = (0x151000, 0x151340)
+SAVE_TEXT = [('天外魔境　第四の黙示録', 'Tengai Makyou: The Apocalypse IV'),
+             ('ニューオリンズ　1893', 'New Orleans 1893'), ('アラスカ', 'Alaska'), ('モンタナ', 'Montana'),
+             ('カリフォルニア', 'California'), ('アリゾナ', 'Arizona'), ('テキサス', 'Texas'), ('メキシコ', 'Mexico'),
+             ('ミネソタ', 'Minnesota'), ('ソルトレイク', 'Salt Lake'), ('ミシガン', 'Michigan'),
+             ('フロリダ', 'Florida'), ('ルイジアナ', 'Louisiana'), ('ニューヨーク', 'New York'),
+             ('メリーランド', 'Maryland'), ('ビマーナ', 'Vimana'), ('アラモ', 'Alamo'),
+             ('トータルプレイ時間　', 'Play Time ')] + [
+    (jp + '　' * (4 - len(jp)) + 'レベル', en + '  Level') for jp, en in
+    (('雷神', 'Raijin'), ('夢見', 'Yumemi'), ('エース', 'Ace'), ('夕能', 'Yuno'), ('火門', 'Kamon'),
+     ('禅剛', 'Zengo'), ('星夜', 'Seiya'), ('ボブ', 'Bob'), ('ベア', 'Bear'))] + [
+    (chr(0xff10 + d), str(d)) for d in range(10)]  # full-width digits of the level and play time
+
+
+def patch_save_text(boot):
+    for jp, en in SAVE_TEXT:
+        old, new = jp.encode('utf-8') + b'\0', en.encode('ascii')
+        i = boot.find(b'\0' + old, *SAVE_BLOCK) + 1
+        assert i and boot.find(b'\0' + old, i, SAVE_BLOCK[1]) < 0 and len(new) < len(old), jp
+        boot[i:i + len(old)] = new.ljust(len(old), b'\0')
 
 
 def patch_code(boot):
@@ -49,6 +71,7 @@ def patch_code(boot):
     for off, (old, new) in BOOT_PATCHES.items():
         assert struct.unpack_from('<I', boot, CODE + off)[0] == old, 'code %x: not the original instruction' % off
         struct.pack_into('<I', boot, CODE + off, new)
+    patch_save_text(boot)
     vwf.apply(boot)
     # the PRX loader rewrites relocated words at load time: a patch must leave every one of them as it was
     hit = [o for o in relocs.relocs(orig) if boot[CODE + o:CODE + o + 4] != orig[CODE + o:CODE + o + 4]]

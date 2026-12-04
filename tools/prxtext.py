@@ -128,8 +128,9 @@ def _refs(prx, unresolved_ok, false_lo=()):
     return r
 
 
-def strings(prx, unresolved_ok=(), keep=(), false_lo=()):
-    """keep: vaddrs that look like text but are data (never listed, never moved)."""
+def strings(prx, unresolved_ok=(), keep=(), false_lo=(), short=()):
+    """keep: vaddrs that look like text but are data (never listed, never moved). short: one-character strings checked
+    by hand (the text test wants two Japanese characters: single ones are mostly code noise)."""
     base = _ph(prx)[0]
     rng = _data(prx)
     out = []
@@ -137,7 +138,7 @@ def strings(prx, unresolved_ok=(), keep=(), false_lo=()):
         if va not in keep and any(a <= va < e for a, e in rng):
             end = prx.find(b'\0', base + va)
             b = prx[base + va:end]
-            if b and _is_text(b):
+            if b and (_is_text(b) or va in short):
                 out.append((va, b))
     return out
 
@@ -160,11 +161,11 @@ def choices(prx):
     return out
 
 
-def slots(prx, unresolved_ok=(), keep=(), false_lo=()):
+def slots(prx, unresolved_ok=(), keep=(), false_lo=(), short=()):
     """{vaddr: size}: each string's bytes, its NUL and the NUL padding after it (up to the next string or data)."""
     base = _ph(prx)[0]
     out = {}
-    for va, b in strings(prx, unresolved_ok, keep, false_lo):
+    for va, b in strings(prx, unresolved_ok, keep, false_lo, short):
         n = len(b) + 1
         while prx[base + va + n] == 0 and (va + n) % 4:
             n += 1
@@ -172,11 +173,11 @@ def slots(prx, unresolved_ok=(), keep=(), false_lo=()):
     return out
 
 
-def apply(prx, new, unresolved_ok=(), keep=(), false_lo=()):
+def apply(prx, new, unresolved_ok=(), keep=(), false_lo=(), short=()):
     """new: {vaddr: bytes} (no NUL). Strings that fit stay where they are; the rest go into the slack of the pool."""
     prx = bytearray(prx)
     base = _ph(prx)[0]
-    sl = slots(prx, unresolved_ok, keep, false_lo)
+    sl = slots(prx, unresolved_ok, keep, false_lo, short)
     r = _refs(prx, unresolved_ok, false_lo)
     inner = {t for t in r for va, n in sl.items() if va < t < va + n}
     assert not inner, 'references into the middle of a string: %s' % [hex(t) for t in inner]
