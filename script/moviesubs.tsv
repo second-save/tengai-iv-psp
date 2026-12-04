@@ -98,6 +98,21 @@ g0032	79.4	86.6	Blow your sorrow away with your tears	box=242
 g0032	86.6	95.5	Let's build a rainbow of smiles	box=242
 g0032	95.5	100.5	A tomorrow that's different from today	box=242
 g0032	100.5	108.7	let's carve it out ourselves	box=242
+# g0032 staff credits (burnt in at various places; times measured from the frames, boxes cover each shot's text)
+g0032	15.0	20.4	Executive Producer\nHidetoshi Endo	area=125,88,210,100
+g0032	22.2	27.2	Original Story\nP.H. Chada	area=16,112,200,76
+g0032	29.4	35.8	Planning & Supervision: Oji Hiroi	area=92,176,316,40
+g0032	36.6	44.2	Illustrator\nTorajiro Tsujino	area=245,22,225,78
+g0032	36.6	44.2	Scenario\nYutaka Nagayama	area=18,148,170,76
+g0032	47.0	53.2	Insert Song "For Every Adventure"\nLyrics: Yutaka Nagayama\nMusic: Toshiyuki Sasakawa\nArrangement: Takayuki Negishi\nVocals: Tomo Sakurai	area=105,58,265,162
+g0032	54.2	59.2	Raijin\nTomokazu Seki	area=160,92,165,88
+g0032	61.4	68.2	Yumemi\nTomo Sakurai	area=275,22,195,76
+g0032	61.4	68.2	Zengo\nToshihiko Nakajima	area=280,128,190,76
+g0032	68.8	75.6	Ace\nKappei Yamaguchi	area=14,22,190,76
+g0032	68.8	75.6	Yuno\nHiroko Kasahara	area=14,135,220,76
+g0032	79.4	84.4	Red Bear\nShuichiro Moriyama	area=98,94,245,80
+g0032	86.6	91.4	Sanetomo: Leo Morimoto	area=92,128,295,48
+g0032	95.4	99.4	Director: Makoto Kawaguchi	area=140,108,320,52
 # Art cut-ins: the call-out (names as the battle shows them, script/boot.csv)
 i142e001	0.5	4.0	Fool Art in USA!
 i158e301	0.5	4.0	X Blizzard!

@@ -291,7 +291,8 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
    - **Open**: listen-check every movie line (whisper only; most uncertain: g0016 "Come in!", g0017, g0025, g0030
      "We did it!", g0004 "primeval wonder"); no speech found / unclear: g0003 g0013 (robot song, lyrics garbled) g0015
      ("か、カレン"?) g0020 g0031 end, kw69 kw90 kw91 i177e001; music only: g0000 g0008-g0011 g0014 g0018 g0029 g0033
-     kw50 i159 i161 i185* i200. Opening staff credits (Japanese, burnt in, various places) stay. Art cut-ins: if the
+     kw50 i159 i161 i185* i200. Opening staff credits: English in black boxes (`area=X,Y,W,H`, times measured from
+     the frames), seen in VRAM at 17/25/40/50/64/72/97 s. Art cut-ins: if the
      game also plays the voice clip, its voice subtitle and the movie line would overlap (not seen).
      Workdir: `work/movies/v2` (VAD), `v3` (no VAD, best), `v4` (low VAD); `work/voice/v2` (songs).
 Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,

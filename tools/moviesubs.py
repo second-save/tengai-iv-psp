@@ -1,8 +1,9 @@
 """Subtitles for the anime movies (.pmf): the original never subtitles them (docs/re/README.md §Movies).
 
-script/moviesubs.tsv: movie <TAB> start <TAB> end <TAB> English [<TAB> box=Y]    (times in seconds from the movie
-start, or m:ss.s; "\\n" = next row; box=Y paints a black box from y=Y to the bottom under the line, from code
-(no bitmap): it hides Japanese burnt into the video)
+script/moviesubs.tsv: movie <TAB> start <TAB> end <TAB> English [<TAB> box=Y | area=X,Y,W,H]    (times in seconds
+from the movie start, or m:ss.s; "\\n" = next row; box=Y paints a black box from y=Y to the bottom under the line,
+area= a black box at that rectangle with the line centred in it; boxes come from code (no bitmap); they hide
+Japanese burnt into the video)
 
 How: each line is pre-rendered with the game's ASCII font (white, 1 px black outline, 2 bits a pixel) into a blob
 appended to BOOT.BIN's segment. Two hooks call a routine in the blob through a stub in the spare bytes the VWF
@@ -121,11 +122,8 @@ LOOP:
   lhu t4, 12(s4)
   lhu t5, 14(s4)
   lw t6, 16(s4)
-  addiu t0, zero, 480
-  subu t0, t0, t4
-  srl t0, t0, 1
-  addiu t1, zero, {y_base}
-  subu t1, t1, t5
+  lhu t0, 20(s4)
+  lhu t1, 22(s4)
   sll t1, t1, 9
   addu t1, t1, t0
   sll t1, t1, 2
@@ -171,9 +169,8 @@ RR:
   nop
 NEXT:
   b LOOP
-  addiu s4, s4, 20
+  addiu s4, s4, 24
 FILL:
-  addiu t2, t2, {bottom}
 FR:
   move t3, s5
   move t8, t4
@@ -187,7 +184,7 @@ FC:
   bnez t2, FR
   nop
   b LOOP
-  addiu s4, s4, 20
+  addiu s4, s4, 24
 OPEN:
   sw zero, 0(s1)
   sw zero, 4(s1)
@@ -247,8 +244,8 @@ def load(path=TSV):
         return []
     with open(path, encoding='utf-8', newline='') as f:
         rows = [r for r in csv.reader(f, delimiter='\t') if r and not r[0].startswith('#')]
-    return [(m, round(_secs(a) * FPS), round(_secs(b) * FPS), en.replace('\\n', '\n'),
-             int(box[0][4:]) if box else None) for m, a, b, en, *box in rows]
+    return [(m, round(_secs(a) * FPS), round(_secs(b) * FPS), en.replace('\\n', '\n'), opt[0] if opt else '')
+            for m, a, b, en, *opt in rows]
 
 
 def render(text, f):
@@ -296,7 +293,7 @@ def apply(boot, orig, iso, path=TSV):
         return bytes(boot)
     key = keys(iso)
     assert len(set(key.values())) == len(key), 'moviesubs: two movies share a sector'
-    subs = [(key[m], a, b, en, box) for m, a, b, en, box in subs]
+    subs = [(key[m], a, b, en, opt) for m, a, b, en, opt in subs]
     rel = relocs.relocs(bytes(boot))
     for off in list(HOOKS) + list(range(*CAVE, 4)):
         assert off not in rel, 'moviesubs: relocated word at %x' % off
@@ -307,28 +304,35 @@ def apply(boot, orig, iso, path=TSV):
     base = (memsz + 15) & ~15                  # blob vaddr: past .bss
     name_at, entry = base, base + 8
     probe = mips.asm(ROUTINE.format(**{k: '0' for k in (
-        'e1_hi e1_lo name_hi name_lo frame_hi frame_lo buf_hi buf_lo table_hi table_lo y_base bottom'.split())}),
-        entry)
+        'e1_hi e1_lo name_hi name_lo frame_hi frame_lo buf_hi buf_lo table_hi table_lo'.split())}), entry)
     table = (entry + len(probe) + 3) & ~3
-    bmp_at = table + 20 * (len(subs) + sum(s[4] is not None for s in subs)) + 4
+    bmp_at = table + 24 * (len(subs) + sum(bool(s[4]) for s in subs)) + 4
     rows, bmps = bytearray(), bytearray()
-    for movie, a, b, en, box in subs:
+    for movie, a, b, en, opt in subs:  # row: key[8], first, end, w, h, bitmap (0 = black box), x, y
         assert len(movie) <= 8 and a < b, (movie, a, b)
         w, h, px = render(en, f)
         assert w <= 480, 'moviesubs: %r is %d px wide (max 480)' % (en, w)
         name = movie.encode('ascii').ljust(8, b'\0')
-        if box is not None:  # a black box from y=box to the bottom, under the line: hides text burnt into the video
-            assert 272 - BOTTOM - h >= box >= 0, (en, box)
-            rows += name + struct.pack('<4HI', a, b, min(480, max(w + 16, 400)), 272 - BOTTOM - box, 0)
-        rows += name + struct.pack('<4HI', a, b, w, h, bmp_at + len(bmps))
+        x, y = (480 - w) // 2, 272 - BOTTOM - h
+        if opt:  # a black box under the line: hides text burnt into the video
+            kind, _, v = opt.partition('=')
+            if kind == 'box':  # box=Y: from y=Y to the bottom, centred
+                bw = min(480, max(w + 16, 400))
+                bx, by, bh = (480 - bw) // 2, int(v), 272 - int(v)
+            else:  # area=X,Y,W,H: that rectangle, the line centred in it
+                assert kind == 'area', opt
+                bx, by, bw, bh = map(int, v.split(','))
+                x, y = bx + (bw - w) // 2, by + (bh - h) // 2
+            assert 0 <= bx and bx + bw <= 480 and 0 <= by and by + bh <= 272 and by <= y and y + h <= by + bh, (en, opt)
+            rows += name + struct.pack('<4HI2H', a, b, bw, bh, 0, bx, by)
+        assert 0 <= x and x + w <= 480 and 0 <= y and y + h <= 272, (en, x, y)
+        rows += name + struct.pack('<4HI2H', a, b, w, h, bmp_at + len(bmps), x, y)
         bmps += px
     rows += bytes(4)
     e1 = entry + 4 * (ROUTINE.split('E1:')[0].count('\n  '))
     k = {}
     for n, v in (('e1', e1), ('name', name_at), ('frame', FRAME_NO), ('buf', FRAME_BUF), ('table', table)):
         k[n + '_hi'], k[n + '_lo'] = _hl(v)
-    k['y_base'] = str(272 - BOTTOM)
-    k['bottom'] = str(BOTTOM)
     code = mips.asm(ROUTINE.format(**k), entry)
     assert len(code) == len(probe)
     blob = bytearray(bmp_at - base) + bmps

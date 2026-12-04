@@ -136,7 +136,8 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   the routine fills black from y=Y to the bottom (no bitmap, so no RAM cost), drawn before the line: it hides
   Japanese burnt into the video (opening g0032 lyrics, ending legend ep_the_end). Seen in VRAM: g0032 at 24 s
   (state after 7200 idle frames from boot; frame pointer [0x1c5544] = 0x04374000). BOOT.BIN's heap starts right
-  after its segment (RAM past the blob is in use), so keep blobs small.
+  after its segment (RAM past the blob is in use), so keep blobs small. Table rows are 24 bytes: key[8], first and
+  end frame, w, h, bitmap (0 = black box), x, y (u16); `area=X,Y,W,H` boxes the opening's staff credits in place.
 
 ## Voices (session 13)
 - `voice.bin` (file-table index 0x3f) = 3417 ATRAC3plus RIFF clips, 2048-aligned, no header. Offsets/sizes are a
