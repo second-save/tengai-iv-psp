@@ -189,6 +189,8 @@ def lint(boot, prxs=None):
         return sum(width(o, f) for o in opts) + width(CHOICE_SEP, f) * (len(opts) - 1)
     for p in sorted(glob.glob(os.path.join(script.SCRIPT, '*.csv'))):
         name = os.path.basename(p).replace('.csv', '.bin')
+        if name in script.GAMES:  # minigame widgets, not the event box (script.apply_prx checks their length)
+            continue
         tr = script.load(name)
         prx = (prxs or {}).get(script.prx_name(name))
         for lst in prxtext.choices(prx) if prx else []:

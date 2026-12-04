@@ -22,6 +22,11 @@ import textsec  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT = os.path.join(ROOT, 'script')
 AREAS = ['area_%02d.bin' % i for i in range(1, 15)]
+# Minigame modules with text (script/<game>.csv, M ids; module = prx_name). Their strings are pointer-table entries
+# drawn through a widget whose text buffer is 0x40 bytes (money 0xfba8): English must fit the Japanese byte length.
+# Except money's news: a ticker that copies a 22-byte window of the string at a time (money 0xd710), any length.
+GAMES = ['money.bin', 'bj.bin', 'roulette.bin', 'poker.bin']
+TICKER = ('money.bin', 0x144e8, 0x14974)  # first and last news string
 MARKERS = 0  # build.py --markers[=N]: every line becomes "[id]" padded with dots to N chars, plus its {w} marks
 
 
@@ -127,6 +132,9 @@ def apply_prx(name, prx, prefix='M', opts={}):
         for code in (b'\xff', b'%', b'\x03', b'\x0d'):
             assert b.count(code) == orig.count(code), '%s %s: keep the %r codes (%d)' % (
                 name, id_, code, orig.count(code))
+        if name in GAMES and not (name == TICKER[0] and TICKER[1] <= va <= TICKER[2]):
+            assert len(b) <= len(orig), '%s %s: %d bytes, the Japanese has %d (widget buffer)' % (
+                name, id_, len(b), len(orig))
         new[va] = b
     return prxtext.apply(prx, new, **opts)
 
@@ -178,12 +186,12 @@ def extract(iso):
             return f.read(ent[n][1])
         boot = read('BOOT.BIN')
         os.makedirs(SCRIPT, exist_ok=True)
-        for name in AREAS:
+        for name in AREAS + GAMES:
             old = load(name)
             with open(path(name), 'w', encoding='utf-8', newline='') as out:
                 w = csv.writer(out, lineterminator='\n')
                 w.writerow(['id', 'jp', 'en'])
-                for id_, jp in rows(boot, name, read(name)) + prx_rows(read(prx_name(name))):
+                for id_, jp in (rows(boot, name, read(name)) if name in AREAS else []) + prx_rows(read(prx_name(name))):
                     w.writerow([id_, jp, old.get(id_, ('', ''))[1]])
         old = load(BOOT)
         with open(path(BOOT), 'w', encoding='utf-8', newline='') as out:

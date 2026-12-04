@@ -219,15 +219,26 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     (no warp route to the minigames).
   - No duplicate copies of the redrawn area textures elsewhere in the area archives (md5 scan).
 
+- 2026-12-04 (session 11): **minigame module text translated** (`script/money.csv`, `bj.csv`, `roulette.csv`,
+  `poker.csv`; `script.GAMES`, extracted and built like the area modules). Every string is a pointer-table entry.
+  Widget text goes through vsprintf into a 0x40-byte buffer (money 0xfba8, BOOT alloc 0x4dcb4 of 0x64 bytes,
+  x/y at +0x40), so the build asserts English <= the Japanese byte length, except money's news: a **ticker** (money
+  0xd710) that copies a 22-byte window of the string, scrolls it 1 px a frame and steps 2 bytes every 16 px.
+  The "　　" inside the news strings are gaps between headlines (English: 8 spaces). `vwf.lint` skips these CSVs.
+  - Seen in-game: casino scene 243 (`work/states/casino_en.ppst`). Blackjack dealer (red dress, right): route in
+    `work/qa/casino/bj` ("Bet / Quit", help line, "D-pad: change the amount / Circle: OK"). Roulette croupier (top
+    right table): `work/qa/casino/r6` ("How much will you bet? $000000", "Straight Bet (36-1)"). Text is VWF and
+    centred right. Poker not seen (needs more than $100; same widget code). Stock-market ticker **not seen**: risk
+    that 2-byte steps per 16 px make VWF English jump a few px each step; check it in Smith's office (area 5).
+  - The bottom-left roulette wheel in scene 243 is a prop; NPCs wander, so routes need a re-check after changes.
+
 ## Next
-**NOW (user said "go for it" 2026-12-03): translate the minigame module text, then see the minigames in-game.**
 Map props in Japanese-themed places (bathhouse banners, sumo hall, Chinatown, 王, 馬鹿, 和/中華, MEAT shop,
 zodiac, 御用 lanterns) stay Japanese for now, and so does the face.bin kana input grid (needs an input decision).
-3. Minigame module text (`*_dbg.prx`: money 15 slots, bj 8, roulette 23, poker 5; `prxtext.py` lists them).
-   **Check money first**: its news strings run into each other padded with full-width spaces (0x14540: 34 bytes
-   + "　　" then the next line), so the code may index them by fixed offsets, not pointers: read the code before
-   moving anything. Then add a `script/minigames.csv` (ids `<game>:M<vaddr>`), build via `script.apply_prx`.
-   Test in-game: casino (area 5), stock market, sumo, robo, lottery; warp scene ids in `tools/debug/scenes.tsv`.
+3. See the stock-market ticker (Smith, area 5 S293-S300) and the minigame art (sumo, robo, lottery, market legend,
+   name entry). Each minigame starts from a scene NPC; warp scene ids in `tools/debug/scenes.tsv`. Lottery: scene
+   227 (area 4). Static route to a direct launcher not found (BOOT file table: minigame modules are entries 0x24..0x34,
+   prx/bin pairs; loader 0x901bc via async queue 0x4e278).
 -2. CLOSED 2026-11-30, not a translation bug: the mansion-exit ghost layer / stuck pinky-promise picture / missing
    actors at the altar (user reports 2026-11-27 and 11-30, Batocera and Mac PPSSPP 1.20.4) came from playing with
    PPSSPP fast-forward (Tab held) and VSync off. The user hit the same on the JP ISO; at normal speed the chain plays

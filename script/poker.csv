@@ -1,0 +1,6 @@
+id,jp,en
+M1bbb8,ゲームを続ける,Keep Playing
+M1bbc8,ゲームをやめる,Quit
+M1bbd8,このままポーカーを続行します,Continue the poker game
+M1bbf8,ポーカーを終了します(EXIT),Quit poker (EXIT)
+M1bc14,所持金が不足しているプレイヤーがいます　ゲームを終了します,A player is short of money. The game is over.

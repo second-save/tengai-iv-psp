@@ -87,6 +87,10 @@ def replacements(files):
         if data != files[name]:
             repl[DATA + name] = data
             arc.put_toc(boot, name, ents)
+    for prx in (script.prx_name(n) for n in script.GAMES if script.prx_name(n) in files):
+        data = script.apply_prx(prx.replace('_dbg.prx', '.bin'), files[prx])
+        if data != files[prx]:
+            repl[DATA + prx] = data
     for name in (n for n in MINI_FILES if n in files):
         data = tex.put_pngs([files[name]], name.split('.')[0], GFX)[0]
         if data != files[name]:
@@ -105,7 +109,7 @@ def main():
     out = args[0] if args else os.path.join(ROOT, 'build', 'tengai4_en.iso')
     check_rom.check()
     repl = replacements(read_files(ISO, ['BOOT.BIN'] + script.AREAS + [script.prx_name(n) for n in script.AREAS]
-                                   + GFX_FILES + MINI_FILES))
+                                   + GFX_FILES + MINI_FILES + [script.prx_name(n) for n in script.GAMES]))
     write_iso(repl, out)
     print('%s: %d files replaced' % (out, len(repl)))
 

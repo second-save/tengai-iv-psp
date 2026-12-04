@@ -1,0 +1,9 @@
+id,jp,en
+M18608,ベット,Bet
+M18610,前回と同額をベット,Rebet
+M18624,ゲームをやめる,Quit
+M18634,ベット金額を入力してからゲームを開始します(BET),Enter your bet and start the game (BET)
+M18664,前回と同額をベットしてゲームを開始します(REBET),Bet the same as last time and start (REBET)
+M18694,ブラックジャックを終了します(EXIT),Leave the blackjack table (EXIT)
+M186b8,方向キー上下左右で金額増減／○ボタンで決定,D-pad: change the amount / Circle: OK
+M186e4,残り20枚以下なのでシャッフルします,20 cards or fewer left: shuffling
