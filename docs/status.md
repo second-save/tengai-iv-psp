@@ -261,6 +261,34 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     record the name there. States: `work/states/user_s4*.ppst` (pre-boss room), `user_movie.ppst` (in the movie).
     Asked the user: how long they waited, audio, fast-forward, PPSSPP settings; and to try the JP ISO there.
 
+- 2026-12-05 (session 16): user report: **black screen after Candy's Deadly Love** (area 3, Candy's dressing room).
+  Save zip `tengai4_en.psp.sav` unpacked in `work/usersav2/`; newest slot = down x6 in the load list. States:
+  `work/states/candy_in.ppst` (room), `candy_battle.ppst`/`candy_b2.ppst` (in the fight), `candy_predl.ppst`
+  (Candy HP poked to 60, just before Deadly Love). Talk to Candy: from the room state `120 -;18 up;30 -;10 circle`;
+  dialogue needs 10-frame circle presses (emu.py `--mash` 6-frame taps do not advance it). Candy's HP is u16 at
+  RAM 0x08a2691c (450 max); she casts Deadly Love when her HP is low: it is a **cut-in movie** (scrambled in headless).
+  **Not reproduced headless**: the movie plays, the fight goes on, Candy is beaten, the post-battle talk starts
+  (`work/qa/candy/hp60`); no warnings in the full PPSSPP log (`work/qa/candy/log1`); movie files at the JP
+  sectors; RAM fine. Headless on macOS has no hardware renderer (`--graphics=gles|vulkan`: "not supported").
+  A web report says the machine-translated release (no hooks of ours) also goes black but keeps running there,
+  and save + reload gets past it: likely a PPSSPP hardware-renderer issue with this game's movies (sceMpegBase CSC
+  into VRAM 0x04374000), same family as the Ice Palace report. Asked the user to try the JP ISO at that point and
+  their graphics settings. **User: the JP ISO plays it fine in their PPSSPP**, so it is our patch.
+  Headless with `--cpu=jit|ir|jit-ir` plays through too: hardware-renderer only. The movie is shown as a texture
+  (CSC into 0x04374000, game draws it into 0x04000000/0x04088000; SetFrameBuf never points at the movie buffer).
+  The voice overlay enqueued no GE list during the movie (log1: only the game's list 0x0899ce80). Register use at
+  both moviesubs hooks checked (all dead there). Bisect builds for the user (scratchpad `variant.py`, OFF=voice|movie):
+  `build/test_novoice.iso` (no voicesubs), `build/test_nomovie.iso` (no moviesubs); both load the user's save.
+  **Closed, not a patch bug:** all builds play it in PPSSPP on the Mac; the user plays on iPhone 12 with **Manic Emu**,
+  which also breaks other games. Both movie black screens (Ice Palace, Deadly Love) came from it. Advice: the
+  official PPSSPP iOS app. In the READMEs' known issues.
+- 2026-12-06 (session 16): **v1.0 release.** `build.py` signs EBOOT.BIN (sign_np tag 2, as the collection repo;
+  BOOT.BIN stays the plain ELF): needs `tools/build_sign_np.sh` once. Signed build boots to the first dialogue.
+  README filled in; `docs/screenshots/` 1_title, 2_dialogue, 3_battle, 4_dialogue.gif (Candy, from the user's
+  save). Patch `dist/v1.0/TengaiMakyou4_EN_v1.0.xdelta` (xdelta3 -9 -B 1319403520, 4.2 MB, re-applied and
+  compared), zip = patch + README.txt. Visual QA: `work/qa/release/manifest.tsv` (14 sheets: new game to the park,
+  load + Candy dialogue + battle), all ok. Not tested on real PSP/Vita.
+
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,
    add rows to `script/moviesubs.tsv`. One line per subtitle, <= 480 px.

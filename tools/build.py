@@ -1,12 +1,14 @@
 """Build the English ISO: script/*.csv into the area archives, TOCs re-pointed in BOOT.BIN, the patched BOOT.BIN
-written as a plain-ELF EBOOT.BIN (PPSSPP only; release signs it), all swapped into a copy of the Japanese ISO.
+signed into EBOOT.BIN (sign_np, built by tools/build_sign_np.sh), all swapped into a copy of the Japanese ISO.
 
   build.py [--markers[=N]] [OUT]  -> build/tengai4_en.iso   (--markers: every line shows its script id, dot-padded
                                                              to N chars to test line widths)
 """
 import os
 import struct
+import subprocess
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arc  # noqa: E402
@@ -160,7 +162,25 @@ def write_iso(repl, out):
                 at = boot.find(key)
                 assert at > 0 and boot.find(key, at + 1) < 0, p + ': file table entry not found once'
                 boot[at:at + 8] = struct.pack('<2I', *new[p])
-        iso9660.patch(out, out, {SYSDIR + 'BOOT.BIN': bytes(boot), SYSDIR + 'EBOOT.BIN': bytes(boot)})
+        # BOOT.BIN stays a plain ELF (as the original ships it); EBOOT.BIN is the same ELF signed for a PSP / Vita
+        iso9660.patch(out, out, {SYSDIR + 'BOOT.BIN': bytes(boot), SYSDIR + 'EBOOT.BIN': sign(bytes(boot))})
+
+
+SIGN_NP = os.environ.get('SIGN_NP') or os.path.join(ROOT, 'work', 'src', 'sign_np', 'sign_np')  # tools/build_sign_np.sh
+
+
+def sign(elf):
+    """Plain ELF -> signed ~PSP EBOOT.BIN for a real PSP / Vita. sign_np cannot make the original's UMD tag
+    (0xC0CB167C); tag 2 (0xD9160BF0) is the one tengai-makyou-collection-psp ships with."""
+    with tempfile.TemporaryDirectory() as d:
+        src, out = os.path.join(d, 'in.elf'), os.path.join(d, 'EBOOT.BIN')
+        with open(src, 'wb') as f:
+            f.write(elf)
+        subprocess.run([SIGN_NP, '-elf', src, out, '2'], check=True, stdout=subprocess.DEVNULL)
+        with open(out, 'rb') as f:
+            b = f.read()
+    assert b[:4] == b'~PSP' and b[0xD0:0xD4] == bytes.fromhex('f00b16d9'), 'sign_np output is not a tag-2 ~PSP file'
+    return b
 
 
 if __name__ == '__main__':
