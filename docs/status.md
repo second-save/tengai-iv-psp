@@ -318,6 +318,15 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     BOOT before testing overlays.
     **v1.0.2 released** with it: `dist/v1.0.2/` (xdelta SHA-1 3814a9a5…, patched ISO CRC32 400e07c7, SHA-1
     ff12033a…); QA gate waived (hotfix: one subtitle).
+  - User: players on **real hardware** (incl. PSP Street) say v1.0.1/v1.0.2 fix nothing. Found: moviesubs wrote
+    the subtitle pixels through cached VRAM (0x04174000) with no writeback, so on a PSP they sit in the write-back
+    dcache and the GE shows the frame without them (or with scraps, later). PPSSPP has no dcache. Fix: write
+    through the uncached alias (| 0x40000000), as voicesubs already does for its GE list and vertices. Checked
+    headless: `work/states/intro_rb3.ppst`, frame read swizzled shows "Never give up! Even if it kills you!"
+    clean. Reviewed for other hardware-only causes, none found: voicesubs (uncached list/vertices, list in the
+    loaded segment), the decode hook (runs after sceMpegAvcDecode reports a frame), LibcClock (global us).
+    Signed EBOOT.BIN carries the same code as BOOT.BIN. **Not tested on hardware**; unknown which symptoms the
+    players see (movie subtitles only, or Red Bear's black-screen line too).
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,

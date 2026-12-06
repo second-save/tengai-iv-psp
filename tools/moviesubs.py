@@ -15,7 +15,9 @@ rewrite left at 0x497ec (all PC-relative: the blob words carry no relocations):
     frame count 0x1c5558, write its pixels into the decoded frame [0x1c5544] (VRAM, 8888, 512 px stride),
     centred, 12 px above the bottom. The game decodes into the VRAM mirror 0x04374000 (bit 0x00200000), where the
     frame is stored swizzled (4 px x 8 row tiles; PPSSPP's MediaEngine writes it so and its hardware renderers read
-    it so): there each pixel goes to its swizzled offset, written through the plain VRAM address.
+    it so): there each pixel goes to its swizzled offset, written through the plain VRAM address. Writes go through
+    the uncached alias (| 0x40000000): a real PSP's write-back data cache would otherwise keep them from the GE
+    (PPSSPP has no cache, so it can't show this).
 """
 import csv
 import os
@@ -100,6 +102,8 @@ E1:
   lui t7, 0x20
   and s7, s3, t7
   subu s3, s3, s7
+  lui t7, 0x4000
+  or s3, s3, t7
   lui s4, {table_hi}
   addiu s4, s4, {table_lo}
   addu s4, s4, s0
