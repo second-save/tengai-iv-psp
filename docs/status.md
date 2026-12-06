@@ -304,6 +304,8 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     = area_01 S0's line, played with no text box (stream ring entry during the black, `work/states/rb_black.ppst`).
     Two rows for clip 0 in `script/voicesubs.tsv` (S0's English, split at 5.0 s as heard). Seen headless:
     `work/qa/rb_black3`. Other event lines played without a text box may exist: none known.
+    **v1.0.2 released** with it: `dist/v1.0.2/` (xdelta SHA-1 3814a9a5…, patched ISO CRC32 400e07c7, SHA-1
+    ff12033a…); QA gate waived (hotfix: one subtitle).
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,

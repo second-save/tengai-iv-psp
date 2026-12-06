@@ -1,6 +1,6 @@
 # Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse IV (PSP) English translation
 
-**v1.0.1 (2026-12-06).** Unofficial English fan translation of **Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse
+**v1.0.2 (2026-12-06).** Unofficial English fan translation of **Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse
 IV** (PSP, Hudson Soft / Red Company, 2006): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
