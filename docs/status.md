@@ -304,6 +304,18 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     = area_01 S0's line, played with no text box (stream ring entry during the black, `work/states/rb_black.ppst`).
     Two rows for clip 0 in `script/voicesubs.tsv` (S0's English, split at 5.0 s as heard). Seen headless:
     `work/qa/rb_black3`. Other event lines played without a text box may exist: none known.
+  - **Voice with no box, all areas** (user: find more like S0). Event voice player BOOT 0xb3188 (NID 0x2d62c3ed)
+    and 0xb4ff0 (NID 0x087c9fa4); a boxed message plays its msg_id clip itself unless byte 0x190df8 is set
+    (setter 0x193b0, NID 0x1eb2c13c: silent box, voice played by the script). So a direct constant-clip call with
+    no setter nearby = voice with no box. Scan (scratchpad `vonly.py`, `silent.py`): modules of areas 1-3, 6, 7, 9,
+    11, 12, 14 and 13 BOOT sites. Speech found: E7.0 (done), **area_02 E94.2 clip 143** (Torai over his intro card,
+    added; seen `work/qa/e94g` f001515..: states `work/states/e94_battle12.ppst` + Fat Pike HP poke 0x08a2691c=1),
+    and two **unverified**: area_06 E55.0 (clip 1117 also holds E55.1; 1118 is empty) and area_07 E109.15 (clip
+    1246, 37 s over E109.15-19, the reggae scene; that function sets the silent flag). BOOT's direct calls (104,
+    892-895, 1600, 1743, 2874 = E7.24-26, 3037 = E187.26) set the silent flag right after: boxed. Shouts/grunts,
+    the 1893/1899 caption narration (2700/2701), the Yuno chant 1824-1829 skipped. Runtime-table calls in area_12
+    0x6ec8 and area_14 0x24514 not resolved. Savestates carry BOOT: re-make warp bases after a build that changes
+    BOOT before testing overlays.
     **v1.0.2 released** with it: `dist/v1.0.2/` (xdelta SHA-1 3814a9a5…, patched ISO CRC32 400e07c7, SHA-1
     ff12033a…); QA gate waived (hotfix: one subtitle).
 
