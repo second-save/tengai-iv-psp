@@ -288,6 +288,16 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   save). Patch `dist/v1.0/TengaiMakyou4_EN_v1.0.xdelta` (xdelta3 -9 -B 1319403520, 4.2 MB, re-applied and
   compared), zip = patch + README.txt. Visual QA: `work/qa/release/manifest.tsv` (14 sheets: new game to the park,
   load + Candy dialogue + battle), all ok. Not tested on real PSP/Vita.
+- 2026-12-06 (session 17): user report (`Tengai4.jpg`; PPSSPP on Odin Portal, Windows and iPhone): **movie
+  subtitles garbled** (Red Bear's lines at the end of the NEW GAME opening: noise blocks every 64 px), and the next
+  line ("Red Bear!") missing. Cause: the game decodes into VRAM mirror 0x04374000 (bit 0x00200000); current PPSSPP's
+  MediaEngine writes the frame there **swizzled** (4 px x 8 row tiles) and its hardware renderers read it swizzled.
+  moviesubs wrote linear pixels. Fix: the routine writes each pixel (and the black boxes) at its swizzled offset
+  when the buffer has that bit, through the plain VRAM address (docs/re §Movies). The headless binary is older: its
+  decoder writes linear (hence its scrambled movies), so headless shots can't show this; check the RAM frame read
+  swizzled instead (scratchpad `frame.py`: `work/states/intro_rb2.ppst` = new build in Red Bear's line, clean).
+  "Red Bear!" now ends at 60.6 s (the shout runs to ~60.5 s; the movie is silent after). The stock PPSSPP app's
+  debugger screenshot fails on macOS ("Could not download output"), and fork states don't load in stock 1.20.4.
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,

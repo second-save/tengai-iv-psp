@@ -1,7 +1,7 @@
 # movie	start	end	English   (tools/moviesubs.py; seconds from the movie start; one line each, <= 480 px)
 # g0001 = NEW GAME opening (Alaska). Heard (whisper, over music): 諦めるな！ 死んでも！ / レッドベアー！ - confirm by ear
 g0001	54.8	57.4	Never give up! Even if it kills you!
-g0001	57.4	59.6	Red Bear!
+g0001	57.4	60.6	Red Bear!
 # g0002 = Red Bear's past (Ice Palace, before the Blizzard fight). Red Bear: 人は孤独に生まれ、孤独に死ぬ (Scar Wolf quotes it, area_02 S128)
 g0002	15.6	20.6	We are born alone, and we die alone.
 # Story movies. Heard by whisper (two passes), corrected by context; times = whisper segments: listen-check.

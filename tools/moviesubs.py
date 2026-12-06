@@ -13,7 +13,9 @@ rewrite left at 0x497ec (all PC-relative: the blob words carry no relocations):
     i165e001..007);
   - the decode step (at 0x55808, after a good sceMpegAvcDecode): if a line of this movie is due at the displayed
     frame count 0x1c5558, write its pixels into the decoded frame [0x1c5544] (VRAM, 8888, 512 px stride),
-    centred, 12 px above the bottom.
+    centred, 12 px above the bottom. The game decodes into the VRAM mirror 0x04374000 (bit 0x00200000), where the
+    frame is stored swizzled (4 px x 8 row tiles; PPSSPP's MediaEngine writes it so and its hardware renderers read
+    it so): there each pixel goes to its swizzled offset, written through the plain VRAM address.
 """
 import csv
 import os
@@ -67,7 +69,7 @@ FL:
 # on open (the instruction the hook replaced). Constants {name} are code offsets, made absolute with s0 = load base.
 ROUTINE = """
 ENTRY:
-  addiu sp, sp, -32
+  addiu sp, sp, -40
   sw ra, 0(sp)
   sw s0, 4(sp)
   sw s1, 8(sp)
@@ -76,6 +78,7 @@ ENTRY:
   sw s4, 20(sp)
   sw s5, 24(sp)
   sw s6, 28(sp)
+  sw s7, 32(sp)
   bal E1
   nop
 E1:
@@ -94,6 +97,9 @@ E1:
   addiu t0, t0, {buf_lo}
   addu t0, t0, s0
   lw s3, 0(t0)
+  lui t7, 0x20
+  and s7, s3, t7
+  subu s3, s3, s7
   lui s4, {table_hi}
   addiu s4, s4, {table_lo}
   addu s4, s4, s0
@@ -122,18 +128,14 @@ LOOP:
   lhu t4, 12(s4)
   lhu t5, 14(s4)
   lw t6, 16(s4)
-  lhu t0, 20(s4)
+  lhu s5, 20(s4)
   lhu t1, 22(s4)
-  sll t1, t1, 9
-  addu t1, t1, t0
-  sll t1, t1, 2
-  addu s5, s3, t1
   move t2, t5
   beqz t6, FILL
   move v1, zero
   addu t6, t6, s0
 ROW:
-  move t3, s5
+  move t0, s5
   move t8, t4
 COL:
   lbu v0, 0(t6)
@@ -145,9 +147,11 @@ COL:
   move a3, s6
   move a3, t9
 PUT:
+  bal PA
+  nop
   sw a3, 0(t3)
 ADV:
-  addiu t3, t3, 4
+  addiu t0, t0, 1
   addiu v1, v1, 2
   addiu a2, zero, 8
   bne v1, a2, NB
@@ -163,7 +167,7 @@ NB:
   addiu t6, t6, 1
   move v1, zero
 RR:
-  addiu s5, s5, 2048
+  addiu t1, t1, 1
   addiu t2, t2, -1
   bnez t2, ROW
   nop
@@ -172,19 +176,42 @@ NEXT:
   addiu s4, s4, 24
 FILL:
 FR:
-  move t3, s5
+  move t0, s5
   move t8, t4
 FC:
+  bal PA
+  nop
   sw s6, 0(t3)
   addiu t8, t8, -1
   bnez t8, FC
-  addiu t3, t3, 4
-  addiu s5, s5, 2048
+  addiu t0, t0, 1
+  addiu t1, t1, 1
   addiu t2, t2, -1
   bnez t2, FR
   nop
   b LOOP
   addiu s4, s4, 24
+PA:
+  beqz s7, LIN
+  srl t3, t1, 3
+  sll t3, t3, 14
+  srl t7, t0, 2
+  sll t7, t7, 7
+  addu t3, t3, t7
+  andi t7, t1, 7
+  sll t7, t7, 4
+  addu t3, t3, t7
+  andi t7, t0, 3
+  sll t7, t7, 2
+  addu t3, t3, t7
+  jr ra
+  addu t3, t3, s3
+LIN:
+  sll t3, t1, 9
+  addu t3, t3, t0
+  sll t3, t3, 2
+  jr ra
+  addu t3, t3, s3
 OPEN:
   sw zero, 0(s1)
   sw zero, 4(s1)
@@ -223,8 +250,9 @@ DONE:
   lw s4, 20(sp)
   lw s5, 24(sp)
   lw s6, 28(sp)
+  lw s7, 32(sp)
   jr ra
-  addiu sp, sp, 32
+  addiu sp, sp, 40
 """
 
 

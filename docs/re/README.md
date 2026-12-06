@@ -138,6 +138,11 @@ existing reloc slots). `work/boot_code.bin` = BOOT.BIN[0x54:]; disassemble with
   (state after 7200 idle frames from boot; frame pointer [0x1c5544] = 0x04374000). BOOT.BIN's heap starts right
   after its segment (RAM past the blob is in use), so keep blobs small. Table rows are 24 bytes: key[8], first and
   end frame, w, h, bitmap (0 = black box), x, y (u16); `area=X,Y,W,H` boxes the opening's staff credits in place.
+- Session 17: the frame buffer is in the **VRAM mirror** 0x04200000-0x043fffff (0x04374000), where frames are
+  stored swizzled (16-byte x 8-row tiles: pixel x,y at (y>>3)*16384 + (x>>2)*128 + (y&7)*16 + (x&3)*4 for 512 px
+  8888). Current PPSSPP's MediaEngine writes so and its hardware renderers read so; linear CPU writes there show
+  as noise every 64 px. The routine swizzles when the buffer has bit 0x00200000 and writes through the plain
+  address. The repo's headless binary predates that: it decodes linear, so its movies look scrambled.
 
 ## Voices (session 13)
 - `voice.bin` (file-table index 0x3f) = 3417 ATRAC3plus RIFF clips, 2048-aligned, no header. Offsets/sizes are a
