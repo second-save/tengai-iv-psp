@@ -339,6 +339,8 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     (size 0x1b4), new code ignores it and still takes it with the real size 0xb2e0; the new base's NEW GAME run
     picked up the real clip 0. Warp tests: `vlog.py` (requests per warp), `cyc.py` (in/out loop: the stale slot
     rarely sits in the 16-slot window at a frame swap, hence "sometimes"). Old-code vars 0x26fdc0, new 0x26fdd0.
+    **v1.0.4** packaged: `dist/v1.0.4/` (xdelta SHA-1 da0df9ed…, patched ISO CRC32 6aa96c4e, SHA-1 eec21657…);
+    QA gate waived (hotfix).
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,
