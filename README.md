@@ -64,7 +64,7 @@ python -X utf8 tools/check.py                          # tests + text lint
 
 If you enjoy this translation, you can support my work on Ko-fi:
 
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/second-save)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/second_save)
 
 ## Licence
 
