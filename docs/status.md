@@ -327,6 +327,8 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     loaded segment), the decode hook (runs after sceMpegAvcDecode reports a frame), LibcClock (global us).
     Signed EBOOT.BIN carries the same code as BOOT.BIN. **Not tested on hardware**; unknown which symptoms the
     players see (movie subtitles only, or Red Bear's black-screen line too).
+    **v1.0.3 released** with it and E94.2: `dist/v1.0.3/` (xdelta SHA-1 b1558d38…, patched ISO CRC32 e5a7915a,
+    SHA-1 17fffa7f…); QA gate waived (hotfix).
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,
