@@ -300,6 +300,10 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   debugger screenshot fails on macOS ("Could not download output"), and fork states don't load in stock 1.20.4.
   User confirmed the fix in PPSSPP. **v1.0.1 released**: `dist/v1.0.1/` (xdelta SHA-1 9cb73ccd…, patched ISO CRC32
   ce46f26a, SHA-1 98b8782c…); QA gate waived for this build (hotfix, no new tour).
+  - User: Red Bear speaks unsubtitled over the black screen after the "1893 New Orleans" caption. It is voice clip 0
+    = area_01 S0's line, played with no text box (stream ring entry during the black, `work/states/rb_black.ppst`).
+    Two rows for clip 0 in `script/voicesubs.tsv` (S0's English, split at 5.0 s as heard). Seen headless:
+    `work/qa/rb_black3`. Other event lines played without a text box may exist: none known.
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,

@@ -1,5 +1,7 @@
 # clip	start	end	English	Japanese heard   (tools/voicesubs.py; voice.bin clip; seconds from the clip start, end "-" = clip end; \n = 2nd row)
-# Whisper transcripts, corrected by name/context; not yet checked by ear. Song times = whisper segments. Not subtitled: grunts and single kana; clips whose words are on screen (Eden 2285-2295, Atlanta news/ad 1862-1863, anthem 2879 = area_03 S145-S149, TV song 2883 = area_10 S193-S198, Chief Bull 2878 = area_03 S237, the picture-book girl 1525-1592 = area_14 S174-S217/E13/E19, un-deux-trois chant 2885 = S85-S86); unclear clips (2535, 2887, 2985, enemy calls 2669-2697).
+# Whisper transcripts, corrected by name/context; not yet checked by ear. Song times = whisper segments. Not subtitled: grunts and single kana; clips whose words are on screen (Eden 2285-2295, Atlanta news/ad 1862-1863, anthem 2879 = area_03 S145-S149, TV song 2883 = area_10 S193-S198, Chief Bull 2878 = area_03 S237, the picture-book girl 1525-1592 = area_14 S174-S217/E13/E19, un-deux-trois chant 2885 = S85-S86); clip 0 = area_01 S0, Red Bear over a black screen after the 1893 caption, no text box; unclear clips (2535, 2887, 2985, enemy calls 2669-2697).
+0	0	5.0	Listen up, Raijin!\nThis is the Village of the Prophecy!	いいか、雷神。ここが予言の村だ。
+0	5.0	-	Stay alert, and don't let those kids\npast the fence!	気をつけろ。子供たちを柵の外へ出してはいかんぞ。
 2007	0	-	Dad told me to give you this.\nHe said you'd have to figure out how to use it.	お父さんがこれ渡すようにって　使い方は自分で考えてくれって
 2008	0	-	Well, see you!	それじゃあ、またね！
 2013	0	-	The battle's about to begin! Don't touch that dial!	さあバトルが始まるよ！チャンネルはそのまま！
