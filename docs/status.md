@@ -298,6 +298,8 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
   swizzled instead (scratchpad `frame.py`: `work/states/intro_rb2.ppst` = new build in Red Bear's line, clean).
   "Red Bear!" now ends at 60.6 s (the shout runs to ~60.5 s; the movie is silent after). The stock PPSSPP app's
   debugger screenshot fails on macOS ("Could not download output"), and fork states don't load in stock 1.20.4.
+  User confirmed the fix in PPSSPP. **v1.0.1 released**: `dist/v1.0.1/` (xdelta SHA-1 9cb73ccd…, patched ISO CRC32
+  ce46f26a, SHA-1 98b8782c…); QA gate waived for this build (hotfix, no new tour).
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,

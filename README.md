@@ -1,6 +1,6 @@
 # Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse IV (PSP) English translation
 
-**v1.0 (2026-12-06).** Unofficial English fan translation of **Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse
+**v1.0.1 (2026-12-06).** Unofficial English fan translation of **Tengai Makyou: Daiyon no Mokushiroku - The Apocalypse
 IV** (PSP, Hudson Soft / Red Company, 2006): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -29,7 +29,7 @@ helps most.
 
 Known issues: subtitles were timed and transcribed with speech recognition and checked by context, so a few lines may
 be slightly off. Saves made with the Japanese game or an older build show Japanese in the PSP save dialog until saved
-again. Tested in PPSSPP (Mac); not yet on a real PSP or Vita. On iPhone, Manic Emu went black at some movies (they play
+again. Tested in PPSSPP (Mac, Windows, Android, iPhone); not yet on a real PSP or Vita. On iPhone, Manic Emu went black at some movies (they play
 fine in PPSSPP): use the official PPSSPP app. See [Issues](../../issues).
 
 ## What's here
