@@ -329,6 +329,16 @@ the VWF is designed but not written. Phase 2 (debug tool) not started.
     players see (movie subtitles only, or Red Bear's black-screen line too).
     **v1.0.3 released** with it and E94.2: `dist/v1.0.3/` (xdelta SHA-1 b1558d38…, patched ISO CRC32 e5a7915a,
     SHA-1 17fffa7f…); QA gate waived (hotfix).
+  - User: in Anchorage, going in/out of igloos sometimes shows Red Bear's clip-0 line from nowhere (from a save).
+    Cause: stream ring slots are shared by four request routines (type at +0x6c: 0x4dda0 = 1 file+clip, 0x4df40 =
+    6, 0x4e0dc, 0x4e278); only 0x4dda0 writes the file field +0x6e, the others keep the slot's old one (0x4e278
+    also the old clip). A slot that once held a voice request, reused by another type with n = 0, read as voice
+    clip 0; with a different stored key the overlay restarted it. The stream thread writes each request's size at
+    +0x74 (0x4e7a0) and clears the type when done (0x4f5b8). Fix: an entry counts only if +0x74 = the clip's size
+    in CLIP_TABLE. Checked (scratchpad `stale.py`, idle in scene 53): old code restarts clip 0 on a fake stale slot
+    (size 0x1b4), new code ignores it and still takes it with the real size 0xb2e0; the new base's NEW GAME run
+    picked up the real clip 0. Warp tests: `vlog.py` (requests per warp), `cyc.py` (in/out loop: the stale slot
+    rarely sits in the 16-slot window at a frame swap, hence "sometimes"). Old-code vars 0x26fdc0, new 0x26fdd0.
 
 ## Next
 0. Subtitle the other voiced movies: listen-check each transcript (whisper alone is unreliable), time the lines,

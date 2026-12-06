@@ -8,7 +8,9 @@ How: one hook at the frame swap (0x1afc, sceGuSwapBuffers before sceDisplaySetFr
 past BOOT.BIN's segment through a trampoline in alignment padding (0xb504). Each frame the routine
   - looks for the newest voice.bin request (file 0x3f) in the stream ring 0x1937b0 (256 entries of 0x50 bytes,
     write index at +8, file at +0x6e, clip at +0x70); a new one (ring index or clip changed) starts its lines, timed
-    with sceKernelLibcClock;
+    with sceKernelLibcClock. Only the voice request routine 0x4dda0 writes the file field: other request types
+    reuse a slot and keep its old file (and sometimes clip), so an entry counts only once the stream thread has
+    stored its size (+0x74) and that size is the clip's own (CLIP_TABLE);
   - when a line is due, builds it once as untextured sprite runs (1 px rows) from the game's VWF font in RAM: a
     dilated black pass (outline) then white;
   - queues a small GE list on the finished frame (FBP = the buffer about to be shown) that turns off the states that
@@ -110,10 +112,20 @@ LK:
   lhu t8, 0(t7)
   beq t8, t9, NEXT
   nop
-  beq t8, t5, KEY
+  beq t8, t5, SZ
   nop
   b LK
   addiu t7, t7, 8
+SZ:
+  sll t4, t5, 3
+  lui t8, {csize_hi}
+  addiu t8, t8, {csize_lo}
+  addu t8, t8, t4
+  addu t8, t8, s0
+  lw t8, 0(t8)
+  lw t4, 0x74(t3)
+  bne t4, t8, NEXT
+  nop
 KEY:
   sll t6, t1, 16
   or t6, t6, t5
@@ -563,7 +575,7 @@ def apply(boot, orig, iso, path=TSV):
     assert maxv < 0x8000
     off, filesz, memsz = prxtext._ph(bytes(boot), True)
     base = (memsz + 15) & ~15
-    names = 'e1 vars ring tab clock font vbuf list enq sync'.split()
+    names = 'e1 vars ring tab clock font vbuf list enq sync csize'.split()
     probe = mips.asm(ROUTINE.format(widths=vwf.WIDTHS, voice_file=VOICE_FILE, maxv=maxv,
                                     **{n + s: '0' for n in names for s in ('_hi', '_lo')}), base)
     vars_at = base
@@ -584,7 +596,8 @@ def apply(boot, orig, iso, path=TSV):
     e1 = entry + 4 * (ROUTINE.split('E1:')[0].count('\n  '))
     k = {'widths': vwf.WIDTHS, 'voice_file': VOICE_FILE, 'maxv': maxv}
     for n, v in (('e1', e1), ('vars', vars_at), ('ring', RING), ('tab', table), ('clock', CLOCK),
-                 ('font', vwf.FONT), ('vbuf', vbuf_at), ('list', list_at), ('enq', ENQUEUE), ('sync', DRAWSYNC)):
+                 ('font', vwf.FONT), ('vbuf', vbuf_at), ('list', list_at), ('enq', ENQUEUE), ('sync', DRAWSYNC),
+                 ('csize', CLIP_TABLE + 4)):
         k[n + '_hi'], k[n + '_lo'] = _hl(v)
     code = mips.asm(ROUTINE.format(**k), entry)
     assert len(code) == len(probe)
